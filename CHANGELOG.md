@@ -275,6 +275,27 @@ All notable changes to Marmot are documented in this file. The format follows
   out-of-plane stretch increment ΔF_33 (`addToOutOfPlaneStretchIncrement`, `outOfPlaneStretchIncrement`) and return
   the out-of-plane stress τ_33 and tangents (`OutOfPlaneTangents`, `MarmotOutOfPlaneTangents.h`); plane strain is
   unchanged.
+- `elements/CohesiveInterfaceElement` with the cohesive interfaces `CILINE2` (2D, 4 nodes), `CITRI3` (3D, 6 nodes)
+  and `CIQUAD4` (3D, 8 nodes): zero-thickness interface for discrete crack models, local frame, total jump, nodal
+  integration with the closed Newton-Cotes rule `newtonCotesExactToDegree( 1 )`, whose points are the nodes of the
+  linear face; `CILINE2G`, `CITRI3G` and `CIQUAD4G` with the Gauss rule `gaussExactToDegree( 2 )`.
+- `Marmot::Materials::MaterialCohesive` and `Marmot::Registry::MaterialCohesiveFactory` in `MarmotMechanicsCore`:
+  base class and factory of cohesive traction-separation laws, `computeTraction( Response&, Tangents&,
+  const Increment& )` with the recoverable and dissipated energy per unit area in the response; the element
+  integrates them to its internal energy.
+- Explicit time integration for `elements/CohesiveInterfaceElement`: `computeKernelsExplicit`, lumped and
+  consistent inertia of an artificial interface mass (half on each face; the consistent inertia is integrated exactly
+  with `gaussExactToDegree( 2p )` also for the nodal elements, the lumped one with the rule of the element), and
+  `computeCriticalTimeStepForExplicitDynamics` from that mass and `MaterialCohesive::getMaximumStiffness()`. Two new
+  virtuals of the cohesive material base:
+  - `MaterialCohesive::getMaximumStiffness()`, the counterpart of `MaterialHypoElastic::getMaximumWaveSpeed()`: by
+    default the largest diagonal entry of the tangent at the current state for zero jump and time increments (so that
+    an Impl-Ex material extrapolates nothing), evaluated on a copy of it;
+  - `MaterialCohesive::getMassPerArea( stateVars )` (pure virtual), the counterpart of
+    `MaterialHypoElastic::getDensity()`: the mass per unit area of the interface. As for the bulk elements, the mass
+    comes from the material, not from an element property, and only the inertia asks for it, so implicit static
+    analyses need none.
+- The triangular interface geometry `GeometryInterfaceElement<3, 6>` (EnSight shape `penta6`).
 
 ### Changed
 - `StressMeasures::FirstOrder::KirchhoffStressAndTangentFromPK2( PK2, dPK2_dC, F )`: the Kirchhoff stress and its
@@ -456,6 +477,11 @@ All notable changes to Marmot are documented in this file. The format follows
   `stableTimeIncrement`; the test helper `Testing::exactCriticalTimeStepOfTheElement`, was
   `stableTimeIncrementOfTheElement`). **Breaking** for code that calls the two functions. The momentum buffer of
   `Particle::computeLumpedMomentum` is named `pLumped` (was `mLumped`, the name of the mass buffer).
+- **Breaking**: `GeometryInterfaceElement::getSideCoordinates`, `surfaceJacobian` and `evaluateAt` select the
+  surface by the new `InterfaceSurface` (`Bottom`, `Top` and `Mid`, the mid-surface `(x_bottom + x_top) / 2`) instead
+  of an `int` side index; the default stays the bottom side. Calls with an explicit side index `0` or `1` become
+  `InterfaceSurface::Bottom` or `InterfaceSurface::Top`. `InterfaceFiniteElement` is adapted; its results are
+  unchanged.
 
 ### Deprecated
 - `BoundaryElement::computeSurfaceNormalVectorialLoadVectorForAxisymmetricElements()`: construct the boundary element
