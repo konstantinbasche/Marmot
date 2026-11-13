@@ -296,6 +296,17 @@ All notable changes to Marmot are documented in this file. The format follows
     comes from the material, not from an element property, and only the inertia asks for it, so implicit static
     analyses need none.
 - The triangular interface geometry `GeometryInterfaceElement<3, 6>` (EnSight shape `penta6`).
+- `materials/CohesiveFrictionalCrack` (`COHESIVEFRICTIONALCRACK`): cohesive-frictional traction-separation law with
+  crack dilatancy for concrete (Gudžulić & Meschke 2025). For implicit solvers (`computeTraction`) it is integrated by
+  the implicit-explicit (Impl-Ex) scheme of Oliver et al. (2008), as used by Gudžulić & Meschke: damage, frictional
+  slip and the tangential jump of the dilatancy are extrapolated from the two previous increments, and the contact
+  indicator is frozen at the last converged increment, which gives a symmetric, positive semi-definite tangent in
+  softening (analytical). For explicit time integration
+  (`computeTractionExplicit`) the traction is that of the implicitly integrated internal variables for the current
+  jump, without extrapolation, with the contact indicator of the current jump and without a tangent.
+  The mass per unit area of the interface is an optional material parameter (`materialProperties[11]`), returned by
+  `getMassPerArea()` for the inertia and the critical time step of explicit time integration; like the density of
+  `LINEARELASTIC`, it throws if it was not given, which implicit static analyses never ask for.
 
 ### Changed
 - `StressMeasures::FirstOrder::KirchhoffStressAndTangentFromPK2( PK2, dPK2_dC, F )`: the Kirchhoff stress and its
