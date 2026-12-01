@@ -199,7 +199,7 @@
         <qualifiedname>Marmot::Math::Tensors::I2xI2</qualifiedname>
         <initializer>= Initialize_I2xI2()</initializer>
         <briefdescription>
-<para>Fourth-order tensor <formula id="5">$I_{ijkl} = \delta_{ij}\delta_{kl}$</formula>. </para>
+<para>Fourth-order tensor <formula id="45">$I_{ijkl} = \delta_{ij}\delta_{kl}$</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -215,7 +215,7 @@
         <qualifiedname>Marmot::Math::Tensors::Isym</qualifiedname>
         <initializer>= Initialize_Isym()</initializer>
         <briefdescription>
-<para>Symmetric fourth-order identity tensor <formula id="7">$ I_{ijkl}^{sym}=\frac{1}{2}(\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}) $</formula>. </para>
+<para>Symmetric fourth-order identity tensor <formula id="47">$ I_{ijkl}^{sym}=\frac{1}{2}(\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}) $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -231,7 +231,7 @@
         <qualifiedname>Marmot::Math::Tensors::Iskew</qualifiedname>
         <initializer>= Initialize_Iskew()</initializer>
         <briefdescription>
-<para>Skew-symmetric part of the fourth-order identity tensor  <formula id="9">$I_{ijkl}^{skew}=\frac{1}{2}(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk}) $</formula>. </para>
+<para>Skew-symmetric part of the fourth-order identity tensor  <formula id="49">$I_{ijkl}^{skew}=\frac{1}{2}(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk}) $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -247,7 +247,7 @@
         <qualifiedname>Marmot::Math::Tensors::IFourthOrder</qualifiedname>
         <initializer>= Initialize_IFourthOrder()</initializer>
         <briefdescription>
-<para>Fourth-order identity tensor <formula id="10">$ I_{ijkl} = \delta_{ik}\delta_{jl} $</formula>. </para>
+<para>Fourth-order identity tensor <formula id="50">$ I_{ijkl} = \delta_{ik}\delta_{jl} $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -263,7 +263,7 @@
         <qualifiedname>Marmot::Math::Tensors::IFourthOrderTranspose</qualifiedname>
         <initializer>= Initialize_IFourthOrderTranspose()</initializer>
         <briefdescription>
-<para>Transposed fourth-order identity tensor <formula id="11">$ I_{ijkl}^{T} = \delta_{il}\delta_{jk} $</formula>. </para>
+<para>Transposed fourth-order identity tensor <formula id="51">$ I_{ijkl}^{T} = \delta_{il}\delta_{jk} $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -279,7 +279,7 @@
         <qualifiedname>Marmot::Math::Tensors::dDeviatoricStress_dStress</qualifiedname>
         <initializer>= Initialize_dDeviatoricStress_dStress()</initializer>
         <briefdescription>
-<para>Derivative of the deviatoric stress with respect to stress   <formula id="13">$ \frac{\partial
+<para>Derivative of the deviatoric stress with respect to stress   <formula id="53">$ \frac{\partial
 s_{ij}}{\partial\sigma_{kl}} =
 \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\delta_{kl} $</formula>. </para>
         </briefdescription>
@@ -297,10 +297,10 @@ s_{ij}}{\partial\sigma_{kl}} =
         <qualifiedname>Marmot::Math::Tensors::LeviCivita3D</qualifiedname>
         <initializer>= Initialize_LeviCivita3D()</initializer>
         <briefdescription>
-<para>3D Levi-Civita permutation tensor <formula id="14">$E_{ijk}$</formula>. </para>
+<para>3D Levi-Civita permutation tensor <formula id="54">$E_{ijk}$</formula>. </para>
         </briefdescription>
         <detaileddescription>
-<para>A fully antisymmetric third-order tensor defined as        <formula id="15">\[  E_{ijk} =
+<para>A fully antisymmetric third-order tensor defined as        <formula id="55">\[  E_{ijk} =
   \begin{cases}
     +1 &amp; \text{if } (i,j,k) \text{ is an even permutation of } (1,2,3), \\
     -1 &amp; \text{if } (i,j,k) \text{ is an odd permutation of } (1,2,3), \\
@@ -320,10 +320,10 @@ s_{ij}}{\partial\sigma_{kl}} =
         <qualifiedname>Marmot::Math::Tensors::LeviCivita2D</qualifiedname>
         <initializer>= Initialize_LeviCivita2D()</initializer>
         <briefdescription>
-<para>2D Levi-Civita permutation tensor <formula id="18">$\varepsilon_{ij}$</formula>. </para>
+<para>2D Levi-Civita permutation tensor <formula id="58">$\varepsilon_{ij}$</formula>. </para>
         </briefdescription>
         <detaileddescription>
-<para>A fully antisymmetric second-order tensor defined as        <formula id="17">\[  E_{ij} =
+<para>A fully antisymmetric second-order tensor defined as        <formula id="57">\[  E_{ij} =
   \begin{cases}
     +1 &amp; \text{if } (i,j) = (1,2), \\
     -1 &amp; \text{if } (i,j) = (2,1), \\
@@ -346,7 +346,7 @@ s_{ij}}{\partial\sigma_{kl}} =
 <para>Second-order identity tensor. </para>
         </briefdescription>
         <detaileddescription>
-<para><formula id="19">$ I_{ij} = \delta_{ij} $</formula>.    </para>
+<para><formula id="59">$ I_{ij} = \delta_{ij} $</formula>.    </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
@@ -354,6 +354,233 @@ s_{ij}}{\partial\sigma_{kl}} =
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
+      <memberdef kind="function" id="_marmot_math_8h_1afa2db36fbdc16a1a58380b4857428bc7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double Marmot::Math::Tensors::makeReal</definition>
+        <argsstring>(const double &amp;value)</argsstring>
+        <name>makeReal</name>
+        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
+        <param>
+          <type>const double &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Converts various scalar types to double precision floating point numbers. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Input value of various numeric types </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Converted value as double</para>
+</simplesect>
+This function converts input values of different numeric types, including:<itemizedlist>
+<listitem><para>double</para>
+</listitem><listitem><para>std::complex&lt;double&gt;</para>
+</listitem><listitem><para><ref refid="_marmot_automatic_differentiation_types_8h_1ada1f2c560f90ae6b6a8c43418644e183" kindref="member">Marmot::Math::Differentiation::Automatic::Taylor&lt; 1 &gt;</ref></para>
+</listitem><listitem><para><ref refid="_marmot_automatic_differentiation_types_8h_1a552c578729e90e5fbe101dbd0b13c175" kindref="member">Marmot::Math::Differentiation::Automatic::HyperDual</ref> numbers of any order</para>
+</listitem><listitem><para>Eigen::Matrix with elements of any type convertible to double</para>
+</listitem></itemizedlist>
+</para>
+<para>The function is overloaded and templated to handle these different types appropriately. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="199" column="12" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" declline="199" declcolumn="12"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_math_8h_1aef1b47c7411971ea7c0fa7c6cfbd47d8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double Marmot::Math::Tensors::makeReal</definition>
+        <argsstring>(const std::complex&lt; double &gt; &amp;value)</argsstring>
+        <name>makeReal</name>
+        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
+        <param>
+          <type>const std::complex&lt; double &gt; &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="200" column="12" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" declline="200" declcolumn="12"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_math_8h_1abdce1c5528229e7f274d105f11a404ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double Marmot::Math::Tensors::makeReal</definition>
+        <argsstring>(const Marmot::Math::Differentiation::Automatic::Taylor&lt; 1 &gt; &amp;value)</argsstring>
+        <name>makeReal</name>
+        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
+        <param>
+          <type>const <ref refid="_marmot_automatic_differentiation_types_8h_1ada1f2c560f90ae6b6a8c43418644e183" kindref="member">Marmot::Math::Differentiation::Automatic::Taylor</ref>&lt; 1 &gt; &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="201" column="12" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" declline="201" declcolumn="12"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_math_8h_1aa984c158b8e9e6bafa313e5444f170ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Scalar</type>
+          </param>
+          <param>
+            <type>std::enable_if_t&lt; <ref refid="_marmot_automatic_differentiation_types_8h_1a31f6537eac02c5087256c716aca242d5" kindref="member">Marmot::Math::Differentiation::Automatic::isHyperDual</ref>&lt; Scalar &gt;||<ref refid="_marmot_automatic_differentiation_types_8h_1a04a8303cd67259921a12069b3d996fea" kindref="member">Marmot::Math::Differentiation::Automatic::isVectorDual</ref>&lt; Scalar &gt;||<ref refid="_marmot_automatic_differentiation_types_8h_1af377268d4eda9f24b41a30e1cf584a15" kindref="member">Marmot::Math::Differentiation::Automatic::isHessianDual</ref>&lt; Scalar &gt;||<ref refid="_marmot_automatic_differentiation_types_8h_1a9ee987f80921c571631bdb2a8b7d0c10" kindref="member">Marmot::Math::Differentiation::Automatic::isThirdDerivativeDual</ref>&lt; Scalar &gt;, bool &gt;</type>
+            <defval>true</defval>
+          </param>
+        </templateparamlist>
+        <type>double</type>
+        <definition>double Marmot::Math::Tensors::makeReal</definition>
+        <argsstring>(const Scalar &amp;number)</argsstring>
+        <name>makeReal</name>
+        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
+        <param>
+          <type>const Scalar &amp;</type>
+          <declname>number</declname>
+        </param>
+        <briefdescription>
+<para>Converts hyper-dual numbers of any order, JacobianDual, HessianDual and ThirdDerivativeDual numbers to double precision floating point numbers. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>Scalar</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>hyper-dual, JacobianDual, HessianDual or ThirdDerivativeDual number type </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>number</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Input number </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Primal value of the number </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="215" column="12" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" bodystart="215" bodyend="218"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_math_8h_1a60ba0283b78d3cbfc4cdedb97e5bcf97" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+          <param>
+            <type>int...</type>
+            <declname>Rest</declname>
+            <defname>Rest</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Matrix&lt; double, Rest... &gt;</type>
+        <definition>Eigen::Matrix&lt; double, Rest... &gt; Marmot::Math::Tensors::makeReal</definition>
+        <argsstring>(const Eigen::Matrix&lt; T, Rest... &gt; mat)</argsstring>
+        <name>makeReal</name>
+        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
+        <param>
+          <type>const Eigen::Matrix&lt; T, Rest... &gt;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+<para>Extracts the real part of a arbitrary scalartype-valued Matrix. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>scalar type </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>Rest...</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>parameter pack for additional matrix information, e.g, dimensions </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mat</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>T-valued matrix </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>double-valued matrix </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="227" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" bodystart="227" bodyend="239"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_math_8h_1a3242077a65351ba12d46a33e30a44147" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>Eigen::VectorXd</type>
+        <definition>Eigen::VectorXd Marmot::Math::Tensors::makeReal</definition>
+        <argsstring>(Eigen::Vector&lt; T, Eigen::Dynamic &gt; in)</argsstring>
+        <name>makeReal</name>
+        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
+        <param>
+          <type>Eigen::Vector&lt; T, Eigen::Dynamic &gt;</type>
+          <declname>in</declname>
+        </param>
+        <briefdescription>
+<para>Extracts the real part of a arbitrary scalartype-valued Vector. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>T</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>scalar type </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>in</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>T-valued vector </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>double-valued vector </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="247" column="21" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" bodystart="247" bodyend="256"/>
+      </memberdef>
       <memberdef kind="function" id="_marmot_tensor_8h_1ac02a8d7d36016510aa285200b45377e2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="_marmot_typedefs_8h_1a9b15d9009f033e1b1093c4470e08b16c" kindref="member">Tensor3333d</ref></type>
         <definition>Tensor3333d Marmot::Math::Tensors::Initialize_I2xI2</definition>
@@ -361,7 +588,7 @@ s_{ij}}{\partial\sigma_{kl}} =
         <name>Initialize_I2xI2</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_I2xI2</qualifiedname>
         <briefdescription>
-<para>Initializes the fourth-order tensor <formula id="5">$I_{ijkl} = \delta_{ij}\delta_{kl}$</formula>. </para>
+<para>Initializes the fourth-order tensor <formula id="45">$I_{ijkl} = \delta_{ij}\delta_{kl}$</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -376,7 +603,7 @@ s_{ij}}{\partial\sigma_{kl}} =
         <name>Initialize_Isym</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_Isym</qualifiedname>
         <briefdescription>
-<para>Initializes the symmetric fourth-order identity tensor  <formula id="6">$I_{ijkl}^{sym}=\frac{1}{2}(\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}) $</formula>. </para>
+<para>Initializes the symmetric fourth-order identity tensor  <formula id="46">$I_{ijkl}^{sym}=\frac{1}{2}(\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}) $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -391,7 +618,7 @@ s_{ij}}{\partial\sigma_{kl}} =
         <name>Initialize_Iskew</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_Iskew</qualifiedname>
         <briefdescription>
-<para>Initializes the skew-symmetric fourth-order identity tensor <formula id="8">$ I_{ijkl}^{skew}=\frac{1}{2}(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk}) $</formula>. </para>
+<para>Initializes the skew-symmetric fourth-order identity tensor <formula id="48">$ I_{ijkl}^{skew}=\frac{1}{2}(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk}) $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -406,7 +633,7 @@ s_{ij}}{\partial\sigma_{kl}} =
         <name>Initialize_IFourthOrder</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_IFourthOrder</qualifiedname>
         <briefdescription>
-<para>Initializes the fourth-order identity tensor <formula id="10">$ I_{ijkl} = \delta_{ik}\delta_{jl} $</formula>. </para>
+<para>Initializes the fourth-order identity tensor <formula id="50">$ I_{ijkl} = \delta_{ik}\delta_{jl} $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -421,7 +648,7 @@ s_{ij}}{\partial\sigma_{kl}} =
         <name>Initialize_IFourthOrderTranspose</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_IFourthOrderTranspose</qualifiedname>
         <briefdescription>
-<para>Initializes the transposed fourth-order identity tensor <formula id="11">$ I_{ijkl}^{T} = \delta_{il}\delta_{jk} $</formula>. </para>
+<para>Initializes the transposed fourth-order identity tensor <formula id="51">$ I_{ijkl}^{T} = \delta_{il}\delta_{jk} $</formula>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
@@ -436,7 +663,7 @@ s_{ij}}{\partial\sigma_{kl}} =
         <name>Initialize_dDeviatoricStress_dStress</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_dDeviatoricStress_dStress</qualifiedname>
         <briefdescription>
-<para>Initializes the derivative tensor of deviatoric stress w.r.t. stress  <formula id="12">$ \frac{\partial
+<para>Initializes the derivative tensor of deviatoric stress w.r.t. stress  <formula id="52">$ \frac{\partial
 s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\delta_{kl} $</formula>. </para>
         </briefdescription>
         <detaileddescription>
@@ -452,10 +679,10 @@ s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\
         <name>Initialize_LeviCivita3D</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_LeviCivita3D</qualifiedname>
         <briefdescription>
-<para>Initializes the 3D Levi-Civita permutation tensor <formula id="14">$E_{ijk}$</formula>. </para>
+<para>Initializes the 3D Levi-Civita permutation tensor <formula id="54">$E_{ijk}$</formula>. </para>
         </briefdescription>
         <detaileddescription>
-<para>A fully antisymmetric third-order tensor defined as        <formula id="15">\[  E_{ijk} =
+<para>A fully antisymmetric third-order tensor defined as        <formula id="55">\[  E_{ijk} =
   \begin{cases}
     +1 &amp; \text{if } (i,j,k) \text{ is an even permutation of } (1,2,3), \\
     -1 &amp; \text{if } (i,j,k) \text{ is an odd permutation of } (1,2,3), \\
@@ -474,10 +701,10 @@ s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\
         <name>Initialize_LeviCivita2D</name>
         <qualifiedname>Marmot::Math::Tensors::Initialize_LeviCivita2D</qualifiedname>
         <briefdescription>
-<para>2D Levi-Civita permutation tensor <formula id="16">$E_{ij}$</formula>. </para>
+<para>2D Levi-Civita permutation tensor <formula id="56">$E_{ij}$</formula>. </para>
         </briefdescription>
         <detaileddescription>
-<para>A fully antisymmetric second-order tensor defined as        <formula id="17">\[  E_{ij} =
+<para>A fully antisymmetric second-order tensor defined as        <formula id="57">\[  E_{ij} =
   \begin{cases}
     +1 &amp; \text{if } (i,j) = (1,2), \\
     -1 &amp; \text{if } (i,j) = (2,1), \\
@@ -499,7 +726,7 @@ s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\
 <para>Initializes the second-order identity tensor. </para>
         </briefdescription>
         <detaileddescription>
-<para><formula id="19">$ I_{ij} = \delta_{ij} $</formula>. </para>
+<para><formula id="59">$ I_{ij} = \delta_{ij} $</formula>. </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
@@ -558,7 +785,7 @@ s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\
 <para>Constructs an aux. matrix, which helps to swap indices in Eigen::Matrices abused as higher order Tensors by multiplication. </para>
         </briefdescription>
         <detaileddescription>
-<para>The transformation is defined as:   <formula id="20">\[  T_{(ij)(kl)} \cdot P_{(kl)(lk)} = T_{(ij)(lk)}
+<para>The transformation is defined as:   <formula id="60">\[  T_{(ij)(kl)} \cdot P_{(kl)(lk)} = T_{(ij)(lk)}
 \]</formula></para>
 <para><parameterlist kind="templateparam"><parameteritem>
 <parameternamelist>
@@ -623,14 +850,14 @@ s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\
 </parameteritem>
 </parameterlist>
 <simplesect kind="return"><para>The Levi-Civita tensor:<itemizedlist>
-<listitem><para>In 2D: <formula id="16">$E_{ij}$</formula>, a second-order antisymmetric tensor with components   A fully antisymmetric second-order tensor defined as        <formula id="17">\[  E_{ij} =
+<listitem><para>In 2D: <formula id="56">$E_{ij}$</formula>, a second-order antisymmetric tensor with components   A fully antisymmetric second-order tensor defined as        <formula id="57">\[  E_{ij} =
   \begin{cases}
     +1 &amp; \text{if } (i,j) = (1,2), \\
     -1 &amp; \text{if } (i,j) = (2,1), \\
      0 &amp; \text{if } i=j.
   \end{cases}
 \]</formula> Commonly used to represent 2D cross products and rotations in tensor notation.   </para>
-</listitem><listitem><para>In 3D: <formula id="14">$E_{ijk}$</formula>, a third-order antisymmetric tensor with components   A fully antisymmetric third-order tensor defined as        <formula id="15">\[  E_{ijk} =
+</listitem><listitem><para>In 3D: <formula id="54">$E_{ijk}$</formula>, a third-order antisymmetric tensor with components   A fully antisymmetric third-order tensor defined as        <formula id="55">\[  E_{ijk} =
   \begin{cases}
     +1 &amp; \text{if } (i,j,k) \text{ is an even permutation of } (1,2,3), \\
     -1 &amp; \text{if } (i,j,k) \text{ is an odd permutation of } (1,2,3), \\
@@ -661,7 +888,7 @@ s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\
           <declname>b</declname>
         </param>
         <briefdescription>
-<para>Kronecker delta function <formula id="21">$ \delta_{ab} $</formula>. </para>
+<para>Kronecker delta function <formula id="61">$ \delta_{ab} $</formula>. </para>
         </briefdescription>
         <detaileddescription>
 <para><simplesect kind="return"><para>1 if a == b, otherwise 0. </para>
@@ -957,7 +1184,7 @@ s_{ij}}{\partial\sigma_{kl}} = \delta_{ik}\delta_{jl} - \frac{1}{3} \delta_{ij}\
 <para>Compute the dyadic (outer) product of two 3D vectors. </para>
         </briefdescription>
         <detaileddescription>
-<para>Forms a 3x3 matrix where each entry is given by <formula id="22">$ a_{ij} = b_i c_j $</formula>.</para>
+<para>Forms a 3x3 matrix where each entry is given by <formula id="62">$ a_{ij} = b_i c_j $</formula>.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>vector1</parametername>
@@ -2200,8 +2427,8 @@ This function is used to expand a displacement and/or rotation tensor in 2D to a
 </parameterlist>
 <simplesect kind="return"><para>the resulting scalar</para>
 </simplesect>
-This function computes the Einstein summation for two second order tensors A and B: <formula id="24">$ C = A_{ij} B_{ij} $</formula></para>
-<para><simplesect kind="note"><para>This function is a workaround for cases in which Fastor::to_scalar does not work. This is the case for example when T is autodiff::dual. </para>
+This function computes the Einstein summation for two second order tensors A and B: <formula id="63">$ C = A_{ij} B_{ij} $</formula></para>
+<para><simplesect kind="note"><para>This function is a workaround for cases in which Fastor::to_scalar does not work. This is the case for example when T is <ref refid="_marmot_automatic_differentiation_types_8h_1a37ea4e88d613408c6747a75c74ac2a87" kindref="member">Marmot::Math::Differentiation::Automatic::dual</ref>. </para>
 </simplesect>
 </para>
         </detaileddescription>
@@ -2259,15 +2486,13 @@ This function computes the Einstein summation for two second order tensors A and
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>a Fastor tensor of type T</para>
-</simplesect>
-<simplesect kind="note"><para>This function is a workaround for lack of casting of pointer types e.g. no cast available for autodiff::dual* and double* </para>
+<simplesect kind="return"><para>a Fastor tensor of type T </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="666" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="666" bodyend="676"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="663" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="663" bodyend="666"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a3b61516fecf79c3871cac43aaa6e31ef" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -2321,13 +2546,13 @@ This function computes the Einstein summation for two second order tensors A and
 </parameterlist>
 <simplesect kind="return"><para>a Fastor tensor of type T</para>
 </simplesect>
-<simplesect kind="note"><para>This function is a workaround for lack of casting of pointer types e.g. no cast available for autodiff::dual* and double* </para>
+<simplesect kind="note"><para>Not Fastor&apos;s TensorMap::cast, which calls a get_mem_index that TensorMap does not have (Fastor 0.6). </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="689" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="689" bodyend="699"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="678" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="678" bodyend="686"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a8e926f1ee161c26d1a0ea4bd5faa69ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -2385,9 +2610,9 @@ This function computes the Einstein summation for two second order tensors A and
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="710" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="710" bodyend="721"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="697" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="697" bodyend="700"/>
       </memberdef>
-      <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a85958476c084e4c643ddffcdf9e3fcf8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a4f68f70e7bc15b6cc898b2974d52ba3a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>typename T</type>
@@ -2398,8 +2623,8 @@ This function computes the Einstein summation for two second order tensors A and
             <defname>Rest</defname>
           </param>
         </templateparamlist>
-        <type>Fastor::Tensor&lt; autodiff::dual, Rest... &gt;</type>
-        <definition>Fastor::Tensor&lt; autodiff::dual, Rest... &gt; Marmot::Math::Tensors::makeDual</definition>
+        <type>Fastor::Tensor&lt; <ref refid="_marmot_automatic_differentiation_types_8h_1a37ea4e88d613408c6747a75c74ac2a87" kindref="member">Marmot::Math::Differentiation::Automatic::dual</ref>, Rest... &gt;</type>
+        <definition>Fastor::Tensor&lt; Marmot::Math::Differentiation::Automatic::dual, Rest... &gt; Marmot::Math::Tensors::makeDual</definition>
         <argsstring>(const Fastor::Tensor&lt; T, Rest... &gt; &amp;in)</argsstring>
         <name>makeDual</name>
         <qualifiedname>Marmot::Math::Tensors::makeDual</qualifiedname>
@@ -2408,7 +2633,7 @@ This function computes the Einstein summation for two second order tensors A and
           <declname>in</declname>
         </param>
         <briefdescription>
-<para>Construct a Fastor tensor of autodiff::dual from a Fastor tensor of arbitrary type. </para>
+<para>Construct a Fastor tensor of <ref refid="_marmot_automatic_differentiation_types_8h_1a37ea4e88d613408c6747a75c74ac2a87" kindref="member">Marmot::Math::Differentiation::Automatic::dual</ref> from a Fastor tensor of arbitrary type. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="templateparam"><parameteritem>
@@ -2437,15 +2662,15 @@ This function computes the Einstein summation for two second order tensors A and
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>a Fastor tensor of type autodiff::dual </para>
+<simplesect kind="return"><para>a Fastor tensor of type <ref refid="_marmot_automatic_differentiation_types_8h_1a37ea4e88d613408c6747a75c74ac2a87" kindref="member">Marmot::Math::Differentiation::Automatic::dual</ref> </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="732" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="732" bodyend="743"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="712" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="712" bodyend="716"/>
       </memberdef>
-      <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a71e98104955083f1e33ed600b38a7598" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a148f08b053b9bf6425d13537fb9be9d0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>size_t</type>
@@ -2458,8 +2683,8 @@ This function computes the Einstein summation for two second order tensors A and
             <defname>Rest</defname>
           </param>
         </templateparamlist>
-        <type>Fastor::Tensor&lt; autodiff::HigherOrderDual&lt; order, double &gt;, Rest... &gt;</type>
-        <definition>Fastor::Tensor&lt; autodiff::HigherOrderDual&lt; order, double &gt;, Rest... &gt; Marmot::Math::Tensors::makeHigherOrderDual</definition>
+        <type>Fastor::Tensor&lt; <ref refid="_marmot_automatic_differentiation_types_8h_1a552c578729e90e5fbe101dbd0b13c175" kindref="member">Marmot::Math::Differentiation::Automatic::HyperDual</ref>&lt; order &gt;, Rest... &gt;</type>
+        <definition>Fastor::Tensor&lt; Marmot::Math::Differentiation::Automatic::HyperDual&lt; order &gt;, Rest... &gt; Marmot::Math::Tensors::makeHigherOrderDual</definition>
         <argsstring>(const Fastor::Tensor&lt; double, Rest... &gt; &amp;in)</argsstring>
         <name>makeHigherOrderDual</name>
         <qualifiedname>Marmot::Math::Tensors::makeHigherOrderDual</qualifiedname>
@@ -2468,7 +2693,7 @@ This function computes the Einstein summation for two second order tensors A and
           <declname>in</declname>
         </param>
         <briefdescription>
-<para>Construct a Fastor tensor of autodiff::HigherOrderDual from a Fastor double tensor. </para>
+<para>Construct a Fastor tensor of hyper-dual numbers (HyperDual) from a Fastor double tensor. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="templateparam"><parameteritem>
@@ -2476,7 +2701,7 @@ This function computes the Einstein summation for two second order tensors A and
 <parametername>order</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>order of the HigherOrderDual </para>
+<para>order of the hyper-dual numbers </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -2497,13 +2722,13 @@ This function computes the Einstein summation for two second order tensors A and
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>a Fastor tensor of type autodiff::HigherOrderDual </para>
+<simplesect kind="return"><para>a Fastor tensor of hyper-dual numbers </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="754" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="754" bodyend="766"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="727" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="727" bodyend="731"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a336021d42a2218433f4c54eb7784273b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -2561,7 +2786,7 @@ This function computes the Einstein summation for two second order tensors A and
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="776" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="776" bodyend="786"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="741" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="741" bodyend="744"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1ad481a326ac492a4923c090a871580cff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -2602,11 +2827,11 @@ This function computes the Einstein summation for two second order tensors A and
 </parameterlist>
 <simplesect kind="return"><para>the symmetric part of the tensor</para>
 </simplesect>
-It actually computes <formula id="25">$ \text{sym}\, t_ij = 0.5 ( t_{ij} + t_{ji} ) $</formula> </para>
+It actually computes <formula id="64">$ \text{sym}\, t_ij = 0.5 ( t_{ij} + t_{ji} ) $</formula> </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="797" column="28" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="797" bodyend="801"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="755" column="28" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="755" bodyend="759"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1a0b055002ee2240568230db2522117125" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -2647,11 +2872,11 @@ It actually computes <formula id="25">$ \text{sym}\, t_ij = 0.5 ( t_{ij} + t_{ji
 </parameterlist>
 <simplesect kind="return"><para>the deviatoric part of the tensor</para>
 </simplesect>
-It actually computes <formula id="26">$ \text{dev} \, t_{ij} = t_{ij} - \frac{1}{3}t_{kk}\delta_{ij}$</formula> </para>
+It actually computes <formula id="65">$ \text{dev} \, t_{ij} = t_{ij} - \frac{1}{3}t_{kk}\delta_{ij}$</formula> </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="812" column="28" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="812" bodyend="818"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="770" column="28" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" bodystart="770" bodyend="776"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_fastor_tensor_basics_8h_1aa48706fff547530cdd813bf00af43821" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>FastorTensors::Tensor3333d</type>
@@ -2687,253 +2912,19 @@ It actually computes <formula id="26">$ \text{dev} \, t_{ij} = t_{ij} - \frac{1}
 </parameterlist>
 <simplesect kind="return"><para>the inverse of the input tensor </para>
 </simplesect>
-<simplesect kind="note"><para>A minor symmetric fourth order tensor is a fourth order tensor that is symmetric with respect to the first and second pair of indices, i.e. <formula id="27">$ C_{ijkl} = C_{jikl} = C_{ijlk} $</formula>. It actually computes <formula id="28">$ C^{-1}_{ijkl} $</formula> such that <formula id="29">$ C^{-1}_{ijmn} C_{mnkl} = \delta_{ik}\delta_{jl} $</formula> using Mandel notation and Fastor&apos;s inverse function for second order tensors. </para>
+<simplesect kind="note"><para>A minor symmetric fourth order tensor is a fourth order tensor that is symmetric with respect to the first and second pair of indices, i.e. <formula id="66">$ C_{ijkl} = C_{jikl} = C_{ijlk} $</formula>. It actually computes <formula id="67">$ C^{-1}_{ijkl} $</formula> such that <formula id="68">$ C^{-1}_{ijmn} C_{mnkl} = \delta_{ik}\delta_{jl} $</formula> using Mandel notation and Fastor&apos;s inverse function for second order tensors. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="830" column="30" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" declline="830" declcolumn="30"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_math_8h_1afa2db36fbdc16a1a58380b4857428bc7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>double</type>
-        <definition>double Marmot::Math::Tensors::makeReal</definition>
-        <argsstring>(const double &amp;value)</argsstring>
-        <name>makeReal</name>
-        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
-        <param>
-          <type>const double &amp;</type>
-          <declname>value</declname>
-        </param>
-        <briefdescription>
-<para>Converts various scalar types to double precision floating point numbers. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername>value</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Input value of various numeric types </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Converted value as double</para>
-</simplesect>
-This function converts input values of different numeric types, including:<itemizedlist>
-<listitem><para>double</para>
-</listitem><listitem><para>std::complex&lt;double&gt;</para>
-</listitem><listitem><para>autodiff::real</para>
-</listitem><listitem><para>autodiff::dual</para>
-</listitem><listitem><para>Eigen::Matrix with elements of any type convertible to double</para>
-</listitem></itemizedlist>
-</para>
-<para>The function is overloaded and templated to handle these different types appropriately. </para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="199" column="12" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" declline="199" declcolumn="12"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_math_8h_1aef1b47c7411971ea7c0fa7c6cfbd47d8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>double</type>
-        <definition>double Marmot::Math::Tensors::makeReal</definition>
-        <argsstring>(const std::complex&lt; double &gt; &amp;value)</argsstring>
-        <name>makeReal</name>
-        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
-        <param>
-          <type>const std::complex&lt; double &gt; &amp;</type>
-          <declname>value</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="200" column="12" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" declline="200" declcolumn="12"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_math_8h_1aa80794dc2a2e38ef0eca9a90803e91d2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>double</type>
-        <definition>double Marmot::Math::Tensors::makeReal</definition>
-        <argsstring>(const autodiff::real &amp;value)</argsstring>
-        <name>makeReal</name>
-        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
-        <param>
-          <type>const autodiff::real &amp;</type>
-          <declname>value</declname>
-        </param>
-        <briefdescription>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="201" column="12" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" declline="201" declcolumn="12"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_math_8h_1a4da29578574e6350ceeca4e5b42763e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <templateparamlist>
-          <param>
-            <type>typename T</type>
-          </param>
-          <param>
-            <type>typename G</type>
-          </param>
-        </templateparamlist>
-        <type>double</type>
-        <definition>double Marmot::Math::Tensors::makeReal</definition>
-        <argsstring>(const autodiff::detail::Dual&lt; T, G &gt; &amp;number)</argsstring>
-        <name>makeReal</name>
-        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
-        <param>
-          <type>const autodiff::detail::Dual&lt; T, G &gt; &amp;</type>
-          <declname>number</declname>
-        </param>
-        <briefdescription>
-<para>Converts autodiff::dual numbers to double precision floating point numbers. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="templateparam"><parameteritem>
-<parameternamelist>
-<parametername>T</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Underlying type of the autodiff::dual number </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername>G</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Gradient type of the autodiff::dual number </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername>number</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Input autodiff::dual number </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Converted value as double</para>
-</simplesect>
-This function converts an autodiff::dual number to a double precision floating point number. It is templated to handle dual numbers with different underlying types. </para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="213" column="12" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" bodystart="213" bodyend="216"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_math_8h_1a60ba0283b78d3cbfc4cdedb97e5bcf97" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <templateparamlist>
-          <param>
-            <type>typename T</type>
-          </param>
-          <param>
-            <type>int...</type>
-            <declname>Rest</declname>
-            <defname>Rest</defname>
-          </param>
-        </templateparamlist>
-        <type>Eigen::Matrix&lt; double, Rest... &gt;</type>
-        <definition>Eigen::Matrix&lt; double, Rest... &gt; Marmot::Math::Tensors::makeReal</definition>
-        <argsstring>(const Eigen::Matrix&lt; T, Rest... &gt; mat)</argsstring>
-        <name>makeReal</name>
-        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
-        <param>
-          <type>const Eigen::Matrix&lt; T, Rest... &gt;</type>
-          <declname>mat</declname>
-        </param>
-        <briefdescription>
-<para>Extracts the real part of a arbitrary scalartype-valued Matrix. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="templateparam"><parameteritem>
-<parameternamelist>
-<parametername>T</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>scalar type </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername>Rest...</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>parameter pack for additional matrix information, e.g, dimensions </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername>mat</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>T-valued matrix </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>double-valued matrix </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="225" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" bodystart="225" bodyend="237"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_math_8h_1a3242077a65351ba12d46a33e30a44147" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <templateparamlist>
-          <param>
-            <type>typename T</type>
-          </param>
-        </templateparamlist>
-        <type>Eigen::VectorXd</type>
-        <definition>Eigen::VectorXd Marmot::Math::Tensors::makeReal</definition>
-        <argsstring>(Eigen::Vector&lt; T, Eigen::Dynamic &gt; in)</argsstring>
-        <name>makeReal</name>
-        <qualifiedname>Marmot::Math::Tensors::makeReal</qualifiedname>
-        <param>
-          <type>Eigen::Vector&lt; T, Eigen::Dynamic &gt;</type>
-          <declname>in</declname>
-        </param>
-        <briefdescription>
-<para>Extracts the real part of a arbitrary scalartype-valued Vector. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="templateparam"><parameteritem>
-<parameternamelist>
-<parametername>T</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>scalar type </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername>in</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>T-valued vector </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>double-valued vector </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" line="245" column="21" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotMath.h" bodystart="245" bodyend="254"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" line="788" column="30" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotFastorTensorBasics.h" declline="788" declcolumn="30"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotTensor.h" line="40" column="1"/>
+    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMathCore/include/Marmot/MarmotTypedefs.h" line="87" column="3"/>
   </compounddef>
 </doxygen>

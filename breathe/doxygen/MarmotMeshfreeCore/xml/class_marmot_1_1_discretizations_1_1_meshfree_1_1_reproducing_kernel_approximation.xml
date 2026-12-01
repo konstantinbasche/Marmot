@@ -5,6 +5,119 @@
     <basecompoundref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_approximation" prot="public" virt="non-virtual">Marmot::Discretizations::Meshfree::Approximation</basecompoundref>
     <derivedcompoundref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_implicit" prot="public" virt="non-virtual">Marmot::Discretizations::Meshfree::ReproducingKernelApproximationImplicit</derivedcompoundref>
     <includes refid="_marmot_meshfree_reproducing_kernel_approximation_8h" local="no">MarmotMeshfreeReproducingKernelApproximation.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1afdeacd40fa8bce1536be2b04af69e988" prot="public" static="no">
+        <type>Eigen::Matrix&lt; double, Eigen::Dynamic, 1, Eigen::ColMajor, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a64dfbf91d03d7ca6586b9d30006ce413" kindref="member">maxSizeOfBasis</ref>, 1 &gt;</type>
+        <definition>using Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::BasisVector = Eigen::Matrix&lt; double, Eigen::Dynamic, 1, Eigen::ColMajor, maxSizeOfBasis, 1 &gt;</definition>
+        <argsstring></argsstring>
+        <name>BasisVector</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::BasisVector</qualifiedname>
+        <briefdescription>
+<para>The monomial basis <formula id="227">$ \boldsymbol{H} $</formula> (and vectors of its size), of a size up to maxSizeOfBasis. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="122" column="5" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a53e943e3ac42dd38477657a14af77321" prot="public" static="no">
+        <type>Eigen:: Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::ColMajor, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a64dfbf91d03d7ca6586b9d30006ce413" kindref="member">maxSizeOfBasis</ref>, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5137f128efc4618ff4422f1a20420274" kindref="member">maxDim</ref> &gt;</type>
+        <definition>using Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::BasisGradient = Eigen::
+     Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::ColMajor, maxSizeOfBasis, maxDim &gt;</definition>
+        <argsstring></argsstring>
+        <name>BasisGradient</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::BasisGradient</qualifiedname>
+        <briefdescription>
+<para>The gradient <formula id="177">$ \partial \boldsymbol{H} / \partial \boldsymbol{x} $</formula>, one column per dimension. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="124" column="5" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" prot="public" static="no">
+        <type>Eigen:: Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::ColMajor, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a64dfbf91d03d7ca6586b9d30006ce413" kindref="member">maxSizeOfBasis</ref>, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a64dfbf91d03d7ca6586b9d30006ce413" kindref="member">maxSizeOfBasis</ref> &gt;</type>
+        <definition>using Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::MomentMatrix = Eigen::
+     Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::ColMajor, maxSizeOfBasis, maxSizeOfBasis &gt;</definition>
+        <argsstring></argsstring>
+        <name>MomentMatrix</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::MomentMatrix</qualifiedname>
+        <briefdescription>
+<para>The moment matrix <formula id="222">$ \boldsymbol{M} $</formula> (and matrices of its size). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="127" column="5" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a1f8356097c91e500fc3f7385dfd4d50f" prot="public" static="no">
+        <type>std::array&lt; <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" kindref="member">MomentMatrix</ref>, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5137f128efc4618ff4422f1a20420274" kindref="member">maxDim</ref> &gt;</type>
+        <definition>using Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::MomentMatrixGradient = std::array&lt; MomentMatrix, maxDim &gt;</definition>
+        <argsstring></argsstring>
+        <name>MomentMatrixGradient</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::MomentMatrixGradient</qualifiedname>
+        <briefdescription>
+<para>The gradients <formula id="229">$ \boldsymbol{M}_{,i} $</formula> of the moment matrix, entry <formula id="95">$ i $</formula>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="130" column="5" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="130" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abb2c116b1fb0abf538e3ef98b65e85ea" prot="public" static="no">
+        <type>Eigen::Matrix&lt; double, Eigen::Dynamic, 1, Eigen::ColMajor, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5137f128efc4618ff4422f1a20420274" kindref="member">maxDim</ref>, 1 &gt;</type>
+        <definition>using Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::Coordinates = Eigen::Matrix&lt; double, Eigen::Dynamic, 1, Eigen::ColMajor, maxDim, 1 &gt;</definition>
+        <argsstring></argsstring>
+        <name>Coordinates</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::Coordinates</qualifiedname>
+        <briefdescription>
+<para>A point, or a difference of points, of up to maxDim coordinates. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="132" column="5" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5137f128efc4618ff4422f1a20420274" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>int</type>
+        <definition>int Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::maxDim</definition>
+        <argsstring></argsstring>
+        <name>maxDim</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::maxDim</qualifiedname>
+        <initializer>= <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function_1abdd74176e4c3b31ddea48fe027f2348d" kindref="member">KernelFunction::maxDim</ref></initializer>
+        <briefdescription>
+<para>The largest spatial dimension, that of the kernels. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="117" column="26" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a64dfbf91d03d7ca6586b9d30006ce413" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>int</type>
+        <definition>int Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::maxSizeOfBasis</definition>
+        <argsstring></argsstring>
+        <name>maxSizeOfBasis</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::maxSizeOfBasis</qualifiedname>
+        <initializer>= 20</initializer>
+        <briefdescription>
+<para>The largest monomial basis: the complete cubic basis in 3D, <formula id="353">$ \binom{3 + 3}{3} $</formula>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="119" column="26" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
     <sectiondef kind="protected-attrib">
       <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a7f8b8bad3cf448ff5c15859d61825fc2" prot="protected" static="no" mutable="no">
         <type>int</type>
@@ -13,13 +126,13 @@
         <name>_dim</name>
         <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::_dim</qualifiedname>
         <briefdescription>
-<para>spatial dimension <formula id="4">$ d $</formula> </para>
+<para>spatial dimension <formula id="160">$ d $</formula> </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="85" column="9" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="85" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="135" column="9" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="135" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1af683fb5ef82e8ed68d85c77be72bf92b" prot="protected" static="no" mutable="no">
         <type>int</type>
@@ -28,282 +141,303 @@
         <name>_desiredCompletenessOrder</name>
         <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::_desiredCompletenessOrder</qualifiedname>
         <briefdescription>
-<para>requested completeness order <formula id="77">$ n $</formula> (may be reduced per point) </para>
         </briefdescription>
         <detaileddescription>
+<para>requested completeness order <formula id="162">$ n $</formula> (may be reduced per point) </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="86" column="9" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="86" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="136" column="9" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="136" bodyend="-1"/>
       </memberdef>
-    </sectiondef>
-    <sectiondef kind="protected-static-func">
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ae13c28d4dac93ef676bf2972add81183" prot="protected" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::VectorXd</type>
-        <definition>static Eigen::VectorXd Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeHVector</definition>
-        <argsstring>(const Eigen::VectorXd &amp;globalCoord, const std::vector&lt; const KernelFunction * &gt; &amp;coveringShapeFunctions, int completenessOrder)</argsstring>
-        <name>computeHVector</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeHVector</qualifiedname>
-        <param>
-          <type>const Eigen::VectorXd &amp;</type>
-          <declname>globalCoord</declname>
-        </param>
-        <param>
-          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
-          <declname>coveringShapeFunctions</declname>
-        </param>
-        <param>
-          <type>int</type>
-          <declname>completenessOrder</declname>
-        </param>
+      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a3d8886475829576f35633c92d1dc4263" prot="protected" static="no" mutable="no">
+        <type>double</type>
+        <definition>double Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::_momentMatrixConditionLimit</definition>
+        <argsstring></argsstring>
+        <name>_momentMatrixConditionLimit</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::_momentMatrixConditionLimit</qualifiedname>
         <briefdescription>
-<para>Compute the monomial basis vector <formula id="73">$ \boldsymbol{H} $</formula> at shifted coordinates. </para>
         </briefdescription>
         <detaileddescription>
-<para>Wraps Math::computeMonomialBasis(); callers pass <formula id="223">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula>.</para>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">globalCoord</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Shifted coordinates <formula id="223">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula> at which the basis is evaluated (despite the name, not the global coordinates). </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">coveringShapeFunctions</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Covering kernel functions (unused). </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">completenessOrder</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Completeness order <formula id="77">$ n $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para><formula id="231">$ \boldsymbol{H}(\boldsymbol{x} - \boldsymbol{x}_A) $</formula>, of size <formula id="85">$ \binom{d + n}{d} $</formula>. </para>
-</simplesect>
-</para>
+<para>The limit <formula id="347">$ \kappa_\mathrm{max} $</formula> on the condition of the scaled moment matrix, above which a point is evaluated with the completeness order 0; infinite for no limit. </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="114" column="28"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="139" column="12" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="139" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ab682ccd70a9b0b95c576f12f7ba37213" prot="protected" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::MatrixXd</type>
-        <definition>static Eigen::MatrixXd Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeHVectorGradient</definition>
-        <argsstring>(const Eigen::VectorXd &amp;globalCoord, const std::vector&lt; const KernelFunction * &gt; &amp;coveringShapeFunctions, int completenessOrder)</argsstring>
-        <name>computeHVectorGradient</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeHVectorGradient</qualifiedname>
-        <param>
-          <type>const Eigen::VectorXd &amp;</type>
-          <declname>globalCoord</declname>
-        </param>
-        <param>
-          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
-          <declname>coveringShapeFunctions</declname>
-        </param>
-        <param>
-          <type>int</type>
-          <declname>completenessOrder</declname>
-        </param>
+      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a9dbdf5dde856cddf5c0f89965acb7fbc" prot="protected" static="no" mutable="no">
+        <type>std::vector&lt; <ref refid="class_marmot_1_1_math_1_1_monomial_basis" kindref="compound">Math::MonomialBasis</ref> &gt;</type>
+        <definition>std::vector&lt; Math::MonomialBasis &gt; Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::_basisOfOrder</definition>
+        <argsstring></argsstring>
+        <name>_basisOfOrder</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::_basisOfOrder</qualifiedname>
         <briefdescription>
-<para>Compute the gradient <formula id="232">$ \partial \boldsymbol{H} / \partial x_i $</formula> of the monomial basis vector. </para>
+<para>The monomial basis of every order up to the desired one, entry <formula id="162">$ n $</formula> (an order may be reduced per point). </para>
         </briefdescription>
         <detaileddescription>
-<para>Wraps Math::computeMonomialBasisGradient(); callers pass <formula id="223">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula>. Since <formula id="2">$ \boldsymbol{x}_A $</formula> is fixed, the derivative with respect to the shifted coordinates equals that with respect to <formula id="5">$ \boldsymbol{x} $</formula>.</para>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">globalCoord</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Shifted coordinates <formula id="223">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula> (despite the name, not the global coordinates). </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">coveringShapeFunctions</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Covering kernel functions (unused). </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">completenessOrder</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Completeness order <formula id="77">$ n $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Matrix of size <formula id="233">$ \binom{d + n}{d} \times d $</formula>; column <formula id="65">$ i $</formula> holds <formula id="232">$ \partial \boldsymbol{H} / \partial x_i $</formula>. </para>
-</simplesect>
-</para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="132" column="28"/>
-      </memberdef>
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a9795dcb299ef20e175a525e5ab6eb159" prot="protected" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::MatrixXd</type>
-        <definition>static Eigen::MatrixXd Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeMMatrix</definition>
-        <argsstring>(const Eigen::VectorXd &amp;globalCoord, const std::vector&lt; const KernelFunction * &gt; &amp;coveringShapeFunctions, int completenessOrder)</argsstring>
-        <name>computeMMatrix</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeMMatrix</qualifiedname>
-        <param>
-          <type>const Eigen::VectorXd &amp;</type>
-          <declname>globalCoord</declname>
-        </param>
-        <param>
-          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
-          <declname>coveringShapeFunctions</declname>
-        </param>
-        <param>
-          <type>int</type>
-          <declname>completenessOrder</declname>
-        </param>
-        <briefdescription>
-<para>Compute the moment matrix  <formula id="234">$ \boldsymbol{M}(\boldsymbol{x}) = \sum_B \boldsymbol{H}(\boldsymbol{x} - \boldsymbol{x}_B)
-\boldsymbol{H}^T(\boldsymbol{x} - \boldsymbol{x}_B) \phi_B(\boldsymbol{x}) $</formula>. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">globalCoord</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Evaluation point <formula id="5">$ \boldsymbol{x} $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">coveringShapeFunctions</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Kernel functions <formula id="235">$ \phi_B $</formula> summed over (kernels that do not cover <formula id="5">$ \boldsymbol{x} $</formula> contribute zero). </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">completenessOrder</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Completeness order <formula id="77">$ n $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>The symmetric moment matrix, of size <formula id="236">$ \binom{d + n}{d} \times \binom{d + n}{d} $</formula>. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="146" column="28"/>
-      </memberdef>
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a60e4bc73d9d6e32d0d74f43141d7048f" prot="protected" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>std::pair&lt; Eigen::MatrixXd, std::vector&lt; Eigen::MatrixXd &gt; &gt;</type>
-        <definition>static std::pair&lt; Eigen::MatrixXd, std::vector&lt; Eigen::MatrixXd &gt; &gt; Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeMMatrixAndGradient</definition>
-        <argsstring>(const Eigen::VectorXd &amp;globalCoord, const std::vector&lt; const KernelFunction * &gt; &amp;coveringShapeFunctions, int completenessOrder)</argsstring>
-        <name>computeMMatrixAndGradient</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeMMatrixAndGradient</qualifiedname>
-        <param>
-          <type>const Eigen::VectorXd &amp;</type>
-          <declname>globalCoord</declname>
-        </param>
-        <param>
-          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
-          <declname>coveringShapeFunctions</declname>
-        </param>
-        <param>
-          <type>int</type>
-          <declname>completenessOrder</declname>
-        </param>
-        <briefdescription>
-<para>Compute the moment matrix <formula id="68">$ \boldsymbol{M} $</formula> and its gradients <formula id="75">$ \boldsymbol{M}_{,i} $</formula>. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><formula id="237">$ \boldsymbol{M}_{,i} = \sum_B ( \boldsymbol{H}_{,i} \boldsymbol{H}^T + \boldsymbol{H}
-\boldsymbol{H}_{,i}^T ) \phi_B + \boldsymbol{H} \boldsymbol{H}^T \phi_{B,i} $</formula>, with <formula id="73">$ \boldsymbol{H} $</formula> evaluated at <formula id="230">$ \boldsymbol{x} - \boldsymbol{x}_B $</formula>.</para>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">globalCoord</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Evaluation point <formula id="5">$ \boldsymbol{x} $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">coveringShapeFunctions</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Kernel functions <formula id="235">$ \phi_B $</formula> summed over. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">completenessOrder</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Completeness order <formula id="77">$ n $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Pair of <formula id="68">$ \boldsymbol{M} $</formula> and the <formula id="4">$ d $</formula> matrices <formula id="75">$ \boldsymbol{M}_{,i} $</formula>. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="162" column="22"/>
-      </memberdef>
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a496cdc07e9e2bf86d6a303e0a44dcf9e" prot="protected" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::VectorXd</type>
-        <definition>static Eigen::VectorXd Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::H0Vector</definition>
-        <argsstring>(int sizeHVector)</argsstring>
-        <name>H0Vector</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::H0Vector</qualifiedname>
-        <param>
-          <type>int</type>
-          <declname>sizeHVector</declname>
-        </param>
-        <briefdescription>
-<para>Get <formula id="238">$ \boldsymbol{H}_0 = \boldsymbol{H}(\boldsymbol{0}) = [1, 0, \dots, 0]^T $</formula>. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">sizeHVector</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Size of the monomial basis vector. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>The first unit vector of the given size. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="172" column="28"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="141" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="141" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="protected-func">
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1aecb715dd20e218e5d92b903bd994a37e" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::ColPivHouseholderQR&lt; Eigen::MatrixXd &gt;</type>
-        <definition>Eigen::ColPivHouseholderQR&lt; Eigen::MatrixXd &gt; Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::factorizeMomentMatrix</definition>
-        <argsstring>(const Eigen::MatrixXd &amp;M, const double *coord, int nCoveringKernels) const</argsstring>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::evaluateKernelFunctions</definition>
+        <argsstring>(const double *coord, const std::vector&lt; const KernelFunction * &gt; &amp;kernelFunctions, double *phi, double *dPhi_dx) const</argsstring>
+        <name>evaluateKernelFunctions</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::evaluateKernelFunctions</qualifiedname>
+        <param>
+          <type>const double *</type>
+          <declname>coord</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
+          <declname>kernelFunctions</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>phi</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>dPhi_dx</declname>
+        </param>
+        <briefdescription>
+<para>Evaluate every candidate kernel at a point, once: its value <formula id="206">$ \phi_A(\boldsymbol{x}) $</formula> and, if asked for, its gradient. A kernel with <formula id="354">$ |\phi_A(\boldsymbol{x})| \le 10^{-14} $</formula> does not cover the point: its value (and gradient) is set to zero, and it takes no further part. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">coord</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Evaluation point <formula id="46">$ \boldsymbol{x} $</formula> (length <formula id="160">$ d $</formula>). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">kernelFunctions</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <formula id="235">$ n_\mathrm{c} $</formula> candidate kernel functions. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">phi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The kernel values, length <formula id="235">$ n_\mathrm{c} $</formula>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">dPhi_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The kernel gradients, column-major <formula id="236">$ d \times n_\mathrm{c} $</formula>; nullptr if not needed. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The number of kernels that cover the point. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="154" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abd3e5c7067429b4c2e82d9c7350010d7" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::evaluateBasisOfKernels</definition>
+        <argsstring>(const double *coord, const std::vector&lt; const KernelFunction * &gt; &amp;kernelFunctions, const double *phi, int completenessOrder, Eigen::MatrixXd &amp;H, Eigen::MatrixXd *dH_dx) const</argsstring>
+        <name>evaluateBasisOfKernels</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::evaluateBasisOfKernels</qualifiedname>
+        <param>
+          <type>const double *</type>
+          <declname>coord</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
+          <declname>kernelFunctions</declname>
+        </param>
+        <param>
+          <type>const double *</type>
+          <declname>phi</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>completenessOrder</declname>
+        </param>
+        <param>
+          <type>Eigen::MatrixXd &amp;</type>
+          <declname>H</declname>
+        </param>
+        <param>
+          <type>Eigen::MatrixXd *</type>
+          <declname>dH_dx</declname>
+        </param>
+        <briefdescription>
+<para>The monomial basis <formula id="346">$ \boldsymbol{H}(\boldsymbol{x} - \boldsymbol{x}_A) $</formula> of every covering kernel at its shifted coordinates, and, if asked for, its gradient (<ref refid="class_marmot_1_1_math_1_1_monomial_basis" kindref="compound">Math::MonomialBasis</ref>): evaluated once per kernel and point, for the moment matrix and the shape functions alike. Since <formula id="192">$ \boldsymbol{x}_A $</formula> is fixed, the gradient with respect to the shifted coordinates is the one with respect to <formula id="46">$ \boldsymbol{x} $</formula>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">coord</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Evaluation point <formula id="46">$ \boldsymbol{x} $</formula>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">kernelFunctions</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <formula id="235">$ n_\mathrm{c} $</formula> candidate kernel functions. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">phi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Their values, from <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" kindref="member">evaluateKernelFunctions()</ref>; a kernel with zero value does not cover the point and is skipped (its columns are left as they are). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">completenessOrder</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Completeness order <formula id="162">$ n $</formula>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">H</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The bases, column <formula id="33">$ A $</formula> is  <formula id="355">$ \boldsymbol{H}(\boldsymbol{x} -
+                              \boldsymbol{x}_A) $</formula>; resized to the size of the basis times <formula id="235">$ n_\mathrm{c} $</formula>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">dH_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Their gradients, column <formula id="356">$ d A + i $</formula> is <formula id="357">$ \boldsymbol{H}_{,i} $</formula> of kernel <formula id="33">$ A $</formula>; resized to the size of the basis times <formula id="358">$ d\, n_\mathrm{c} $</formula>; nullptr if not needed. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="175" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad0fb0722591b010057f4d57075f77900" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::assembleMomentMatrix</definition>
+        <argsstring>(const Eigen::MatrixXd &amp;H, const Eigen::MatrixXd *dH_dx, const double *phi, const double *dPhi_dx, MomentMatrix &amp;M, MomentMatrixGradient *dM_dx) const</argsstring>
+        <name>assembleMomentMatrix</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::assembleMomentMatrix</qualifiedname>
+        <param>
+          <type>const Eigen::MatrixXd &amp;</type>
+          <declname>H</declname>
+        </param>
+        <param>
+          <type>const Eigen::MatrixXd *</type>
+          <declname>dH_dx</declname>
+        </param>
+        <param>
+          <type>const double *</type>
+          <declname>phi</declname>
+        </param>
+        <param>
+          <type>const double *</type>
+          <declname>dPhi_dx</declname>
+        </param>
+        <param>
+          <type><ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" kindref="member">MomentMatrix</ref> &amp;</type>
+          <declname>M</declname>
+        </param>
+        <param>
+          <type><ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a1f8356097c91e500fc3f7385dfd4d50f" kindref="member">MomentMatrixGradient</ref> *</type>
+          <declname>dM_dx</declname>
+        </param>
+        <briefdescription>
+<para>Assemble the moment matrix  <formula id="359">$ \boldsymbol{M}(\boldsymbol{x}) = \sum_B \boldsymbol{H}(\boldsymbol{x} -
+\boldsymbol{x}_B) \boldsymbol{H}^T(\boldsymbol{x} - \boldsymbol{x}_B) \phi_B(\boldsymbol{x}) $</formula> over the covering kernels and, if asked for, its gradients   <formula id="360">$ \boldsymbol{M}_{,i} = \sum_B ( \boldsymbol{H}_{,i}
+\boldsymbol{H}^T + \boldsymbol{H} \boldsymbol{H}_{,i}^T ) \phi_B + \boldsymbol{H} \boldsymbol{H}^T
+\phi_{B,i} $</formula>: the one assembly of the moment matrix. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">H</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The basis of every candidate kernel, column <formula id="74">$ B $</formula> (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abd3e5c7067429b4c2e82d9c7350010d7" kindref="member">evaluateBasisOfKernels()</ref>). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">dH_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Its gradients, columns <formula id="361">$ d B + i $</formula>; nullptr if <computeroutput>dM_dx</computeroutput> is. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">phi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The kernel values, from <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" kindref="member">evaluateKernelFunctions()</ref>; zero for a kernel that does not cover the point, which is skipped. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">dPhi_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The kernel gradients, from <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" kindref="member">evaluateKernelFunctions()</ref>; nullptr if <computeroutput>dM_dx</computeroutput> is. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">M</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The symmetric moment matrix, of the size of the basis squared. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">dM_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Its <formula id="160">$ d $</formula> gradients; nullptr if not needed. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="196" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a564c60aa588a887421873e1317ddcb7f" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>Eigen::ColPivHouseholderQR&lt; <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" kindref="member">MomentMatrix</ref> &gt;</type>
+        <definition>Eigen::ColPivHouseholderQR&lt; MomentMatrix &gt; Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::factorizeMomentMatrix</definition>
+        <argsstring>(const MomentMatrix &amp;M, const double *coord, int nCoveringKernels) const</argsstring>
         <name>factorizeMomentMatrix</name>
         <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::factorizeMomentMatrix</qualifiedname>
         <param>
-          <type>const Eigen::MatrixXd &amp;</type>
+          <type>const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" kindref="member">MomentMatrix</ref> &amp;</type>
           <declname>M</declname>
         </param>
         <param>
@@ -315,10 +449,10 @@
           <declname>nCoveringKernels</declname>
         </param>
         <briefdescription>
-<para>Factorize the moment matrix <formula id="239">$ \boldsymbol{M}(\boldsymbol{x}) $</formula> and check that it is regular. </para>
+<para>Factorize the moment matrix <formula id="362">$ \boldsymbol{M}(\boldsymbol{x}) $</formula> and check that it is regular. </para>
         </briefdescription>
         <detaileddescription>
-<para><ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a99ec2b38ff8ef27c53faad3d7c88baba" kindref="member">checkNonSingularity()</ref> only compares the number of covering kernels with the size of the basis, which is necessary but not sufficient: for nodes in a degenerate arrangement (e.g. collinear nodes in 2D at order 1), or for a point covered by no kernel at all, <formula id="68">$ \boldsymbol{M} $</formula> is singular, and solving it would silently give shape functions without partition of unity. <parameterlist kind="param"><parameteritem>
+<para><ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a99ec2b38ff8ef27c53faad3d7c88baba" kindref="member">checkNonSingularity()</ref> only compares the number of covering kernels with the size of the basis, which is necessary but not sufficient: for nodes in a degenerate arrangement (e.g. collinear nodes in 2D at order 1), or for a point covered by no kernel at all, <formula id="222">$ \boldsymbol{M} $</formula> is singular, and solving it would silently give shape functions without partition of unity. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername direction="in">M</parametername>
 </parameternamelist>
@@ -358,38 +492,134 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="188" column="32"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="217" column="32"/>
       </memberdef>
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a4aeb663d099a242946411c54c1a777b6" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5732d96c54a03ab609e60b9f78eecd74" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
-        <definition>int Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::factorial</definition>
-        <argsstring>(int n) const</argsstring>
-        <name>factorial</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::factorial</qualifiedname>
+        <definition>int Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::chooseCompletenessOrderAndAssembleMomentMatrix</definition>
+        <argsstring>(const double *coord, const std::vector&lt; const KernelFunction * &gt; &amp;kernelFunctions, const double *phi, const double *dPhi_dx, int nCovering, Eigen::MatrixXd &amp;H, Eigen::MatrixXd *dH_dx, MomentMatrix &amp;M, MomentMatrixGradient *dM_dx) const</argsstring>
+        <name>chooseCompletenessOrderAndAssembleMomentMatrix</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::chooseCompletenessOrderAndAssembleMomentMatrix</qualifiedname>
+        <param>
+          <type>const double *</type>
+          <declname>coord</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
+          <declname>kernelFunctions</declname>
+        </param>
+        <param>
+          <type>const double *</type>
+          <declname>phi</declname>
+        </param>
+        <param>
+          <type>const double *</type>
+          <declname>dPhi_dx</declname>
+        </param>
         <param>
           <type>int</type>
-          <declname>n</declname>
+          <declname>nCovering</declname>
+        </param>
+        <param>
+          <type>Eigen::MatrixXd &amp;</type>
+          <declname>H</declname>
+        </param>
+        <param>
+          <type>Eigen::MatrixXd *</type>
+          <declname>dH_dx</declname>
+        </param>
+        <param>
+          <type><ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" kindref="member">MomentMatrix</ref> &amp;</type>
+          <declname>M</declname>
+        </param>
+        <param>
+          <type><ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a1f8356097c91e500fc3f7385dfd4d50f" kindref="member">MomentMatrixGradient</ref> *</type>
+          <declname>dM_dx</declname>
         </param>
         <briefdescription>
-<para>Compute the factorial <formula id="240">$ n! $</formula> recursively. </para>
+<para>Choose the completeness order of a point, and assemble its moment matrix of that order: the desired order, reduced for few covering kernels (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a44468b35c200ffd35e24f0f0e5c34329" kindref="member">getCorrectedCompletenessOrder()</ref>), and lowered one order at a time while the condition of the moment matrix exceeds the limit <formula id="347">$ \kappa_\mathrm{max} $</formula> (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad564b9cd4ca478ee425ad6e33a632f54" kindref="member">conditionOfMomentMatrix()</ref>), down to the order 0, which is always accepted; the one choice of the order for both approximations. Without a limit, or below it, this is <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abd3e5c7067429b4c2e82d9c7350010d7" kindref="member">evaluateBasisOfKernels()</ref> and <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad0fb0722591b010057f4d57075f77900" kindref="member">assembleMomentMatrix()</ref> at the order for the number of covering kernels. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
-<parametername direction="in">n</parametername>
+<parametername direction="in">coord</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Non-negative integer. </para>
+<para>Evaluation point <formula id="46">$ \boldsymbol{x} $</formula>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">kernelFunctions</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The candidate kernel functions. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">phi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Their values, from <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" kindref="member">evaluateKernelFunctions()</ref>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">dPhi_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Their gradients, from <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" kindref="member">evaluateKernelFunctions()</ref>; nullptr if <computeroutput>dM_dx</computeroutput> is. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">nCovering</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of kernels that cover the point, from <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" kindref="member">evaluateKernelFunctions()</ref>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">H</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The bases of the kernels at the chosen order (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abd3e5c7067429b4c2e82d9c7350010d7" kindref="member">evaluateBasisOfKernels()</ref>). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">dH_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Their gradients; nullptr if not needed. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">M</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The moment matrix of the chosen order. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">dM_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Its <formula id="160">$ d $</formula> gradients; nullptr if not needed. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para><formula id="240">$ n! $</formula>. </para>
+<simplesect kind="return"><para>The completeness order the point is evaluated with. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="197" column="9" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="197" bodyend="203"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="239" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a99ec2b38ff8ef27c53faad3d7c88baba" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -409,7 +639,7 @@
 <para>Check if the completeness order leads to a non-singular equation system. </para>
         </briefdescription>
         <detaileddescription>
-<para>Checks the necessary condition that at least as many kernels cover the point as the basis has entries, <formula id="241">$ n_\mathrm{nodes} \ge \binom{d + n}{d} $</formula>. It is not sufficient, e.g., for nodes in a degenerate (collinear, coplanar) arrangement. Always true for <formula id="242">$ n \le 0 $</formula>.</para>
+<para>Checks the necessary condition that at least as many kernels cover the point as the basis has entries, <formula id="367">$ n_\mathrm{nodes} \ge \binom{d + n}{d} $</formula>, the size of the basis. It is not sufficient, e.g., for nodes in a degenerate (collinear, coplanar) arrangement. Always true for <formula id="368">$ n \le 0 $</formula>.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername direction="in">nNodes</parametername>
@@ -423,7 +653,7 @@
 <parametername direction="in">completenessOrder</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Completeness order <formula id="77">$ n $</formula>. </para>
+<para>Completeness order <formula id="162">$ n $</formula>. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -433,7 +663,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="216" column="10" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="216" bodyend="223"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="277" column="10" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="277" bodyend="280"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a44468b35c200ffd35e24f0f0e5c34329" prot="protected" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>
@@ -459,63 +689,54 @@
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>The highest order <formula id="89">$ \le $</formula> the desired one for which <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a99ec2b38ff8ef27c53faad3d7c88baba" kindref="member">checkNonSingularity()</ref> holds. </para>
+<simplesect kind="return"><para>The highest order <formula id="186">$ \le $</formula> the desired one for which <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a99ec2b38ff8ef27c53faad3d7c88baba" kindref="member">checkNonSingularity()</ref> holds. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="234" column="9" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="234" bodyend="240"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="291" column="9" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="291" bodyend="297"/>
       </memberdef>
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abe54a98e7215e69a0c164107740713bd" prot="protected" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>const std::vector&lt; int &gt;</type>
-        <definition>const std::vector&lt; int &gt; Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::findCoveringKernelFunctionIndices</definition>
-        <argsstring>(const double *coord, const std::vector&lt; const KernelFunction * &gt; &amp;kernelFunctions) const</argsstring>
-        <name>findCoveringKernelFunctionIndices</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::findCoveringKernelFunctionIndices</qualifiedname>
+    </sectiondef>
+    <sectiondef kind="protected-static-func">
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad564b9cd4ca478ee425ad6e33a632f54" prot="protected" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>static double Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::conditionOfMomentMatrix</definition>
+        <argsstring>(const MomentMatrix &amp;M)</argsstring>
+        <name>conditionOfMomentMatrix</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::conditionOfMomentMatrix</qualifiedname>
         <param>
-          <type>const double *</type>
-          <declname>coord</declname>
-        </param>
-        <param>
-          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
-          <declname>kernelFunctions</declname>
+          <type>const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" kindref="member">MomentMatrix</ref> &amp;</type>
+          <declname>M</declname>
         </param>
         <briefdescription>
-<para>Find the kernels covering a point. </para>
+<para>The condition of the moment matrix, scaled to a unit diagonal: the estimate of the condition number in the 1-norm, <formula id="363">$ \kappa_1(\boldsymbol{D} \boldsymbol{M} \boldsymbol{D}) $</formula> with  <formula id="364">$ D_{kk} = M_{kk}^{-1/2}
+$</formula>, from a Cholesky (LDLT) factorization of the scaled matrix and its reciprocal condition estimate. </para>
         </briefdescription>
         <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
+<para>The monomials of <formula id="227">$ \boldsymbol{H} $</formula> carry the unit of length to their degree, so the condition of <formula id="222">$ \boldsymbol{M} $</formula> itself would depend on the unit; scaling to a unit diagonal removes this, and a constant factor of the kernels. In the 2-norm, the scaling to a unit diagonal gives a condition within a factor of the basis size <formula id="365">$ \binom{d+n}{d} $</formula> of the best diagonal scaling (van der Sluis); the 1-norm condition differs from the 2-norm one by at most that factor as well. For the small, symmetric moment matrices the factorization costs less than the QR factorization of the evaluation. <parameterlist kind="param"><parameteritem>
 <parameternamelist>
-<parametername direction="in">coord</parametername>
+<parametername direction="in">M</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Evaluation point <formula id="5">$ \boldsymbol{x} $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">kernelFunctions</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Candidate kernel functions. </para>
+<para>The moment matrix. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>Indices (into <computeroutput>kernelFunctions</computeroutput>) of the kernels with <formula id="243">$ |\phi_A(\boldsymbol{x})| &gt; 10^{-14} $</formula>. </para>
+<simplesect kind="return"><para><formula id="366">$ \kappa_1 \ge 1 $</formula>; infinite for a singular matrix (a pivot of the scaled matrix at the rounding level) or a zero entry on its diagonal. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="248" column="23"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="264" column="19"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a28e26acee1cb28eae12e18e618cf19ef" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a68d2c5f5ef3eeaa8dffc7e4e38c4bd8b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
         <definition>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::ReproducingKernelApproximation</definition>
-        <argsstring>(int dim, int completenessOrder)</argsstring>
+        <argsstring>(int dim, int completenessOrder, double momentMatrixConditionLimit=std::numeric_limits&lt; double &gt;::infinity())</argsstring>
         <name>ReproducingKernelApproximation</name>
         <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::ReproducingKernelApproximation</qualifiedname>
         <param>
@@ -526,6 +747,11 @@
           <type>int</type>
           <declname>completenessOrder</declname>
         </param>
+        <param>
+          <type>double</type>
+          <declname>momentMatrixConditionLimit</declname>
+          <defval>std::numeric_limits&lt; double &gt;::infinity()</defval>
+        </param>
         <briefdescription>
 <para>Construct the approximation. </para>
         </briefdescription>
@@ -535,7 +761,7 @@
 <parametername direction="in">dim</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Spatial dimension <formula id="4">$ d $</formula>. </para>
+<para>Spatial dimension <formula id="232">$ d \le $</formula> maxDim. </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -543,7 +769,24 @@
 <parametername direction="in">completenessOrder</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Desired completeness order <formula id="77">$ n $</formula> (order of the reproduced polynomials). </para>
+<para>Desired completeness order <formula id="181">$ n \ge 0 $</formula> (order of the reproduced polynomials). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">momentMatrixConditionLimit</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The limit <formula id="233">$ \kappa_\mathrm{max} \ge 1 $</formula> on the condition of the scaled moment matrix, above which the completeness order of a point is lowered; infinite (the default) for no limit. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>std::invalid_argument</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the order is negative, the dimension or the basis exceeds maxDim or maxSizeOfBasis, or the limit is below 1 or not a number. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -551,7 +794,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="258" column="5"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="311" column="5"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ac593575e8f665c04c43386608c205326" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
@@ -566,7 +809,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="261" column="13"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="316" column="13"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1aada5d6fc85de09ef69eca8839acc6f5a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -588,7 +831,7 @@
           <declname>shapeFunctionValues</declname>
         </param>
         <briefdescription>
-<para>Compute the RK shape function values <formula id="244">$ \Psi_A = \boldsymbol{H}^T(\boldsymbol{x} - \boldsymbol{x}_A) \boldsymbol{b} \phi_A $</formula>. </para>
+<para>Compute the RK shape function values <formula id="369">$ \Psi_A = \boldsymbol{H}^T(\boldsymbol{x} - \boldsymbol{x}_A) \boldsymbol{b} \phi_A $</formula>. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -596,7 +839,7 @@
 <parametername direction="in">coord</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Evaluation point <formula id="5">$ \boldsymbol{x} $</formula> (length <formula id="4">$ d $</formula>). </para>
+<para>Evaluation point <formula id="46">$ \boldsymbol{x} $</formula> (length <formula id="160">$ d $</formula>). </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -604,7 +847,7 @@
 <parametername direction="in">kernelFunctions</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The <formula id="79">$ n_\mathrm{c} $</formula> candidate kernel functions. </para>
+<para>The <formula id="235">$ n_\mathrm{c} $</formula> candidate kernel functions. </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -612,62 +855,7 @@
 <parametername direction="out">shapeFunctionValues</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Shape function values (length <formula id="79">$ n_\mathrm{c} $</formula>); zero for candidates that do not cover <formula id="5">$ \boldsymbol{x} $</formula>. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="271" column="18"/>
-      </memberdef>
-      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a9eaafffc7beceb343a869bd5e6ffaaf6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
-        <type>void</type>
-        <definition>virtual void Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeShapeFunctionGradients</definition>
-        <argsstring>(const double *coord, const std::vector&lt; const KernelFunction * &gt; &amp;kernelFunctions, double *shapeFunctionValueGradients) const override</argsstring>
-        <name>computeShapeFunctionGradients</name>
-        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::computeShapeFunctionGradients</qualifiedname>
-        <reimplements refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_approximation_1ac7f184812fc3d613e890e7ee8fed44c3">computeShapeFunctionGradients</reimplements>
-        <reimplementedby refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_implicit_1af43334dd01f396da72483f6e2a308eb8">computeShapeFunctionGradients</reimplementedby>
-        <param>
-          <type>const double *</type>
-          <declname>coord</declname>
-        </param>
-        <param>
-          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
-          <declname>kernelFunctions</declname>
-        </param>
-        <param>
-          <type>double *</type>
-          <declname>shapeFunctionValueGradients</declname>
-        </param>
-        <briefdescription>
-<para>Not implemented; use <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a39ef3534db694f1919fbbdabfad54fef" kindref="member">computeShapeFunctionsAndGradients()</ref>. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">coord</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Evaluation point. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">kernelFunctions</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Candidate kernel functions. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="out">shapeFunctionValueGradients</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Not written. </para>
+<para>Shape function values (length <formula id="235">$ n_\mathrm{c} $</formula>); zero for candidates that do not cover <formula id="46">$ \boldsymbol{x} $</formula>. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -676,7 +864,7 @@
 <parametername>std::runtime_error</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>always. </para>
+<para>if the moment matrix is singular (see <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a564c60aa588a887421873e1317ddcb7f" kindref="member">factorizeMomentMatrix()</ref>). </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -684,7 +872,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="282" column="18"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="327" column="18"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a39ef3534db694f1919fbbdabfad54fef" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
         <type>void</type>
@@ -711,7 +899,7 @@
           <declname>shapeFunctionValueGradients_ColMajor</declname>
         </param>
         <briefdescription>
-<para>Compute the RK shape function values and their explicit (exact) gradients <formula id="245">$ \Psi_{A,i} $</formula>. </para>
+<para>Compute the RK shape function values and their explicit (exact) gradients <formula id="370">$ \Psi_{A,i} $</formula>. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -719,7 +907,7 @@
 <parametername direction="in">coord</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Evaluation point <formula id="5">$ \boldsymbol{x} $</formula> (length <formula id="4">$ d $</formula>). </para>
+<para>Evaluation point <formula id="46">$ \boldsymbol{x} $</formula> (length <formula id="160">$ d $</formula>). </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -727,7 +915,7 @@
 <parametername direction="in">kernelFunctions</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The <formula id="79">$ n_\mathrm{c} $</formula> candidate kernel functions. </para>
+<para>The <formula id="235">$ n_\mathrm{c} $</formula> candidate kernel functions. </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -735,7 +923,7 @@
 <parametername direction="out">shapeFunctionValues</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Shape function values (length <formula id="79">$ n_\mathrm{c} $</formula>); zero for candidates that do not cover <formula id="5">$ \boldsymbol{x} $</formula>. </para>
+<para>Shape function values (length <formula id="235">$ n_\mathrm{c} $</formula>); zero for candidates that do not cover <formula id="46">$ \boldsymbol{x} $</formula>. </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -743,7 +931,7 @@
 <parametername direction="out">shapeFunctionValueGradients_ColMajor</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Gradients, column-major <formula id="80">$ d \times n_\mathrm{c} $</formula> (entry <formula id="81">$ i + d A $</formula> is <formula id="245">$ \Psi_{A,i} $</formula>); zero for non-covering candidates. </para>
+<para>Gradients, column-major <formula id="236">$ d \times n_\mathrm{c} $</formula> (entry <formula id="237">$ i + d A $</formula> is <formula id="370">$ \Psi_{A,i} $</formula>); zero for non-covering candidates. </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -752,7 +940,7 @@
 <parametername>std::runtime_error</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>if the basis is empty (negative completeness order). </para>
+<para>if the moment matrix is singular (see <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a564c60aa588a887421873e1317ddcb7f" kindref="member">factorizeMomentMatrix()</ref>). </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -760,29 +948,98 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="296" column="18"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="341" column="18"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1af8c33e7a67e9e8b46938f2a4f24d0630" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::evaluateShapeFunctions</definition>
+        <argsstring>(const double *coord, const std::vector&lt; const KernelFunction * &gt; &amp;kernelFunctions, double *Psi, double *dPsi_dx) const</argsstring>
+        <name>evaluateShapeFunctions</name>
+        <qualifiedname>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation::evaluateShapeFunctions</qualifiedname>
+        <param>
+          <type>const double *</type>
+          <declname>coord</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; const <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref> * &gt; &amp;</type>
+          <declname>kernelFunctions</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>Psi</declname>
+        </param>
+        <param>
+          <type>double *</type>
+          <declname>dPsi_dx</declname>
+        </param>
+        <briefdescription>
+<para>The evaluation behind <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1aada5d6fc85de09ef69eca8839acc6f5a" kindref="member">computeShapeFunctions()</ref> and <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a39ef3534db694f1919fbbdabfad54fef" kindref="member">computeShapeFunctionsAndGradients()</ref>: the values, and the gradients if <computeroutput>dPsi_dx</computeroutput> is given. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">coord</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Evaluation point <formula id="46">$ \boldsymbol{x} $</formula>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">kernelFunctions</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The candidate kernel functions. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">Psi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Shape function values. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">dPsi_dx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Their gradients, column-major <formula id="236">$ d \times n_\mathrm{c} $</formula>; nullptr for the values alone. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="356" column="10"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
 <para>Reproducing kernel (RK) approximation with explicit (direct) shape function gradients. </para>
     </briefdescription>
     <detaileddescription>
-<para>The shape function of node <formula id="1">$ A $</formula> is the kernel <formula id="163">$ \phi_A $</formula> (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref>) multiplied by a correction function,    <formula id="222">\[  \Psi_A(\boldsymbol{x}) = \boldsymbol{H}^T(\boldsymbol{x} - \boldsymbol{x}_A)\, \boldsymbol{b}(\boldsymbol{x})\,
+<para>The shape function of node <formula id="33">$ A $</formula> is the kernel <formula id="337">$ \phi_A $</formula> (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_kernel_function" kindref="compound">KernelFunction</ref>) multiplied by a correction function,    <formula id="338">\[  \Psi_A(\boldsymbol{x}) = \boldsymbol{H}^T(\boldsymbol{x} - \boldsymbol{x}_A)\, \boldsymbol{b}(\boldsymbol{x})\,
   \phi_A(\boldsymbol{x}),
-\]</formula> where <formula id="73">$ \boldsymbol{H} $</formula> is the vector of all monomials up to the completeness order <formula id="77">$ n $</formula> (Math::computeMonomialBasis(), first entry <formula id="102">$ 1 $</formula>) evaluated at the shifted coordinates <formula id="223">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula>. The coefficient vector <formula id="224">$ \boldsymbol{b} $</formula> solves      <formula id="225">\[  \boldsymbol{M}(\boldsymbol{x})\, \boldsymbol{b}(\boldsymbol{x}) = \boldsymbol{H}_0,
+\]</formula> where <formula id="227">$ \boldsymbol{H} $</formula> is the vector of all monomials up to the completeness order <formula id="162">$ n $</formula> (<ref refid="class_marmot_1_1_math_1_1_monomial_basis" kindref="compound">Math::MonomialBasis</ref>, first entry <formula id="171">$ 1 $</formula>) evaluated at the shifted coordinates <formula id="339">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula>. The coefficient vector <formula id="293">$ \boldsymbol{b} $</formula> solves      <formula id="340">\[  \boldsymbol{M}(\boldsymbol{x})\, \boldsymbol{b}(\boldsymbol{x}) = \boldsymbol{H}_0,
   \qquad \boldsymbol{M}(\boldsymbol{x}) = \sum_{B} \boldsymbol{H}(\boldsymbol{x} - \boldsymbol{x}_B)\,
   \boldsymbol{H}^T(\boldsymbol{x} - \boldsymbol{x}_B)\, \phi_B(\boldsymbol{x}),
   \qquad \boldsymbol{H}_0 = \boldsymbol{H}(\boldsymbol{0}) = [1, 0, \dots, 0]^T,
-\]</formula> with the moment matrix <formula id="68">$ \boldsymbol{M} $</formula> summed over the kernels covering <formula id="5">$ \boldsymbol{x} $</formula>. This enforces the reproducing conditions  <formula id="226">$ \sum_A \Psi_A(\boldsymbol{x})\, (\boldsymbol{x} - \boldsymbol{x}_A)^{\boldsymbol{\alpha}} =
-\delta_{\boldsymbol{\alpha}\boldsymbol{0}} $</formula>, or equivalently  <formula id="227">$ \sum_A \Psi_A(\boldsymbol{x})\, \boldsymbol{x}_A^{\boldsymbol{\alpha}} = \boldsymbol{x}^{\boldsymbol{\alpha}}
-$</formula>, for all multi-indices <formula id="84">$ |\boldsymbol{\alpha}| \le n $</formula>; in particular, the shape functions form a partition of unity. The continuity of <formula id="3">$ \Psi_A $</formula> is that of the kernels.</para>
-<para>The gradients are the exact derivatives of <formula id="3">$ \Psi_A $</formula> (product rule),       <formula id="228">\[  \Psi_{A,i} = \left( \boldsymbol{b}_{,i}^T \boldsymbol{H} + \boldsymbol{b}^T \boldsymbol{H}_{,i} \right)
+\]</formula> with the moment matrix <formula id="222">$ \boldsymbol{M} $</formula> summed over the kernels covering <formula id="46">$ \boldsymbol{x} $</formula>. This enforces the reproducing conditions  <formula id="341">$ \sum_A \Psi_A(\boldsymbol{x})\, (\boldsymbol{x} - \boldsymbol{x}_A)^{\boldsymbol{\alpha}} =
+\delta_{\boldsymbol{\alpha}\boldsymbol{0}} $</formula>, or equivalently  <formula id="342">$ \sum_A \Psi_A(\boldsymbol{x})\, \boldsymbol{x}_A^{\boldsymbol{\alpha}} = \boldsymbol{x}^{\boldsymbol{\alpha}}
+$</formula>, for all multi-indices <formula id="159">$ |\boldsymbol{\alpha}| \le n $</formula>; in particular, the shape functions form a partition of unity. The continuity of <formula id="220">$ \Psi_A $</formula> is that of the kernels.</para>
+<para>The gradients are the exact derivatives of <formula id="220">$ \Psi_A $</formula> (product rule),       <formula id="343">\[  \Psi_{A,i} = \left( \boldsymbol{b}_{,i}^T \boldsymbol{H} + \boldsymbol{b}^T \boldsymbol{H}_{,i} \right)
   \phi_A + \boldsymbol{b}^T \boldsymbol{H}\, \phi_{A,i},
   \qquad \boldsymbol{b}_{,i} = -\boldsymbol{M}^{-1} \boldsymbol{M}_{,i}\, \boldsymbol{b},
   \qquad \boldsymbol{M}_{,i} = \sum_B \left( \boldsymbol{H}_{,i} \boldsymbol{H}^T + \boldsymbol{H}
   \boldsymbol{H}_{,i}^T \right) \phi_B + \boldsymbol{H} \boldsymbol{H}^T \phi_{B,i},
-\]</formula> with <formula id="229">$ (\bullet)_{,i} = \partial (\bullet) / \partial x_i $</formula> and <formula id="73">$ \boldsymbol{H} $</formula> evaluated at <formula id="223">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula> (resp. <formula id="230">$ \boldsymbol{x} - \boldsymbol{x}_B $</formula>). The linear systems are solved with a column-pivoting Householder QR decomposition of <formula id="68">$ \boldsymbol{M} $</formula>, which is computed once per evaluation point.</para>
-<para>If fewer kernels cover <formula id="5">$ \boldsymbol{x} $</formula> than the basis has entries, <formula id="68">$ \boldsymbol{M} $</formula> is singular; the completeness order is then reduced for this evaluation point (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a44468b35c200ffd35e24f0f0e5c34329" kindref="member">getCorrectedCompletenessOrder()</ref>).</para>
+\]</formula> with <formula id="344">$ (\bullet)_{,i} = \partial (\bullet) / \partial x_i $</formula> and <formula id="227">$ \boldsymbol{H} $</formula> evaluated at <formula id="339">$ \boldsymbol{x} - \boldsymbol{x}_A $</formula> (resp. <formula id="345">$ \boldsymbol{x} - \boldsymbol{x}_B $</formula>). The linear systems are solved with a column-pivoting Householder QR decomposition of <formula id="222">$ \boldsymbol{M} $</formula>, which is computed once per evaluation point.</para>
+<para><bold>One evaluation, four passes over the kernels.</bold> First, every candidate kernel is evaluated once, with its gradient if the gradients of the shape functions are asked for (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" kindref="member">evaluateKernelFunctions()</ref>); the values and gradients are kept in the output arrays, which have one entry per candidate. Second, the basis <formula id="346">$ \boldsymbol{H}(\boldsymbol{x} - \boldsymbol{x}_A) $</formula> of every covering kernel (and its gradient) is evaluated once and kept (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abd3e5c7067429b4c2e82d9c7350010d7" kindref="member">evaluateBasisOfKernels()</ref>): the moment matrix and the shape functions both need it. Third, <formula id="222">$ \boldsymbol{M} $</formula> (and <formula id="229">$ \boldsymbol{M}_{,i} $</formula>) is assembled (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad0fb0722591b010057f4d57075f77900" kindref="member">assembleMomentMatrix()</ref>); fourth, the shape functions follow, overwriting the kernel values. The moment matrix and the vectors of the basis are of a fixed largest size (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1afdeacd40fa8bce1536be2b04af69e988" kindref="member">BasisVector</ref>, <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" kindref="member">MomentMatrix</ref>); the bases of the kernels, one column per candidate, are the one allocation of an evaluation.</para>
+<para>If fewer kernels cover <formula id="46">$ \boldsymbol{x} $</formula> than the basis has entries, <formula id="222">$ \boldsymbol{M} $</formula> is singular; the completeness order is then reduced for this evaluation point (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a44468b35c200ffd35e24f0f0e5c34329" kindref="member">getCorrectedCompletenessOrder()</ref>).</para>
+<para><bold>Limit on the condition of the moment matrix (optional).</bold> Enough kernels may cover <formula id="46">$ \boldsymbol{x} $</formula> and still leave <formula id="222">$ \boldsymbol{M} $</formula> nearly singular: at a point on one side of all covering kernels, each at the edge of its support (e.g. the corner of a strongly stretched particle reaching into a void), the corrected kernels extrapolate and <formula id="220">$ \Psi_A $</formula> and its gradients become arbitrarily large. With a limit <formula id="347">$ \kappa_\mathrm{max} $</formula> on the condition of <formula id="222">$ \boldsymbol{M} $</formula>, the completeness order of such a point is lowered one order at a time until the condition is below the limit, down to the order <formula id="348">$ 0 $</formula> (Shepard functions, <formula id="231">$ \Psi_A = \phi_A / \sum_B \phi_B $</formula>, bounded by 1), which is always accepted. The condition is that of the diagonally scaled matrix <formula id="349">$ \boldsymbol{D} \boldsymbol{M} \boldsymbol{D} $</formula>, <formula id="350">$ D_{kk} = M_{kk}^{-1/2} $</formula> (<ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad564b9cd4ca478ee425ad6e33a632f54" kindref="member">conditionOfMomentMatrix()</ref>): the scaling makes it independent of the unit of length and of a constant factor of the kernels. Without a limit (the default, <formula id="351">$ \kappa_\mathrm{max} = \infty $</formula>) the condition is not computed; with a limit, a point below it is evaluated exactly as without one, and a moment matrix of order <formula id="352">$ n \ge 1 $</formula> that is singular is evaluated with a lower order as well (only a point that no kernel covers still throws). The lower order costs the point its polynomial completeness: the shape functions jump where the condition crosses the limit, in space and in time, and a particle integrated with such a point no longer passes the patch test of that order.</para>
 <para>See <ref refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_implicit" kindref="compound">ReproducingKernelApproximationImplicit</ref> for the variant with implicit gradients. </para>
     </detaileddescription>
     <inheritancegraph>
@@ -815,25 +1072,32 @@ $</formula>, for all multi-indices <formula id="84">$ |\boldsymbol{\alpha}| \le 
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="82" column="3" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="82" bodyend="300"/>
+    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" line="113" column="3" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMeshfreeCore/include/Marmot/MarmotMeshfreeReproducingKernelApproximation.h" bodystart="113" bodyend="360"/>
     <listofallmembers>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a9dbdf5dde856cddf5c0f89965acb7fbc" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>_basisOfOrder</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1af683fb5ef82e8ed68d85c77be72bf92b" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>_desiredCompletenessOrder</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a7f8b8bad3cf448ff5c15859d61825fc2" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>_dim</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a3d8886475829576f35633c92d1dc4263" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>_momentMatrixConditionLimit</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_approximation_1a39b7eaccea5612f607fcfdb13e9dc8ac" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>Approximation</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad0fb0722591b010057f4d57075f77900" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>assembleMomentMatrix</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a53e943e3ac42dd38477657a14af77321" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>BasisGradient</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1afdeacd40fa8bce1536be2b04af69e988" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>BasisVector</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a99ec2b38ff8ef27c53faad3d7c88baba" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>checkNonSingularity</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ae13c28d4dac93ef676bf2972add81183" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>computeHVector</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ab682ccd70a9b0b95c576f12f7ba37213" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>computeHVectorGradient</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a9795dcb299ef20e175a525e5ab6eb159" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>computeMMatrix</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a60e4bc73d9d6e32d0d74f43141d7048f" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>computeMMatrixAndGradient</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a9eaafffc7beceb343a869bd5e6ffaaf6" prot="public" virt="virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>computeShapeFunctionGradients</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5732d96c54a03ab609e60b9f78eecd74" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>chooseCompletenessOrderAndAssembleMomentMatrix</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1aada5d6fc85de09ef69eca8839acc6f5a" prot="public" virt="virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>computeShapeFunctions</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a39ef3534db694f1919fbbdabfad54fef" prot="public" virt="virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>computeShapeFunctionsAndGradients</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a4aeb663d099a242946411c54c1a777b6" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>factorial</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1aecb715dd20e218e5d92b903bd994a37e" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>factorizeMomentMatrix</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abe54a98e7215e69a0c164107740713bd" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>findCoveringKernelFunctionIndices</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ad564b9cd4ca478ee425ad6e33a632f54" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>conditionOfMomentMatrix</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abb2c116b1fb0abf538e3ef98b65e85ea" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>Coordinates</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1abd3e5c7067429b4c2e82d9c7350010d7" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>evaluateBasisOfKernels</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5918355b6e3eaabdce691cb643b6c216" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>evaluateKernelFunctions</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1af8c33e7a67e9e8b46938f2a4f24d0630" prot="private" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>evaluateShapeFunctions</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a564c60aa588a887421873e1317ddcb7f" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>factorizeMomentMatrix</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a44468b35c200ffd35e24f0f0e5c34329" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>getCorrectedCompletenessOrder</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a496cdc07e9e2bf86d6a303e0a44dcf9e" prot="protected" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>H0Vector</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a28e26acee1cb28eae12e18e618cf19ef" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>ReproducingKernelApproximation</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a5137f128efc4618ff4422f1a20420274" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>maxDim</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a64dfbf91d03d7ca6586b9d30006ce413" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>maxSizeOfBasis</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a581d30b0273e6ebcd8f1932cecad7832" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>MomentMatrix</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a1f8356097c91e500fc3f7385dfd4d50f" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>MomentMatrixGradient</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1a68d2c5f5ef3eeaa8dffc7e4e38c4bd8b" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>ReproducingKernelApproximation</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_approximation_1a391fe96951678125219c61e07b51d0d0" prot="public" virt="virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>~Approximation</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_meshfree_1_1_reproducing_kernel_approximation_1ac593575e8f665c04c43386608c205326" prot="public" virt="virtual"><scope>Marmot::Discretizations::Meshfree::ReproducingKernelApproximation</scope><name>~ReproducingKernelApproximation</name></member>
     </listofallmembers>

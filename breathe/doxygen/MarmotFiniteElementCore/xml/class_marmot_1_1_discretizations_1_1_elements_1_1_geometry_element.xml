@@ -29,7 +29,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="58" column="39" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="58" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="61" column="39" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="61" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1af6db4302d18e995c1d332e65a634d0eb" prot="public" static="no">
         <type>Eigen::Matrix&lt; double, nDim *nNodes, 1 &gt;</type>
@@ -44,7 +44,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="59" column="30" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="59" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="62" column="30" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="62" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a026b4fe63b2bc12dbaea70e5723ac30f" prot="public" static="no">
         <type>Eigen::Matrix&lt; double, nDim, nDim &gt;</type>
@@ -59,7 +59,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="60" column="36" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="60" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="63" column="36" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="63" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aef748bc3680ac788da04203342f2d302" prot="public" static="no">
         <type>Eigen::Matrix&lt; double, 1, nNodes &gt;</type>
@@ -74,7 +74,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="61" column="37" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="61" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="64" column="37" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="64" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a42a5b086a83890d4b684f48e641a67f5" prot="public" static="no">
         <type>Eigen::Matrix&lt; double, nDim, nNodes *nDim &gt;</type>
@@ -89,7 +89,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="62" column="27" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="62" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="65" column="27" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="65" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a604fab2ec9875b70f276c38da5484a83" prot="public" static="no">
         <type>Eigen::Matrix&lt; double, nDim, nNodes &gt;</type>
@@ -104,7 +104,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="63" column="34" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="63" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="66" column="34" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="66" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a113fb932e7b1451b34aa699e10b73105" prot="public" static="no">
         <type>Eigen::Matrix&lt; double, <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a93ce1a92bd93b1db390364cbe6a720fa" kindref="member">voigtSize</ref>, nNodes *nDim &gt;</type>
@@ -119,7 +119,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="64" column="27" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="64" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="67" column="27" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="67" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a3033c18e1c32696112a04a1fb7f8494f" prot="public" static="no">
         <type>Eigen::Matrix&lt; double, 4, nNodes *nDim &gt;</type>
@@ -134,7 +134,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="66" column="7" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="66" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="69" column="7" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="69" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-static-attrib">
@@ -152,7 +152,55 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="56" column="7" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="56" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="59" column="7" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a993b48598847c5447de05c680102574d" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type><ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">ElementShapes</ref></type>
+        <definition>ElementShapes Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::shape</definition>
+        <argsstring></argsstring>
+        <name>shape</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::shape</qualifiedname>
+        <initializer>= <ref refid="_marmot_finite_element_8h_1ada5e3207066d4cafb1c0deeeb7eadaa7" kindref="member">getElementShapeByMetric</ref>( nDim, nNodes )</initializer>
+        <briefdescription>
+<para><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element" kindref="compound">Element</ref> shape determined from <computeroutput>nDim</computeroutput> and <computeroutput>nNodes</computeroutput>, at compile time. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="75" column="36" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a95d9f43eb12fabeb058de3e13a3fb077" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type><ref refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" kindref="member">ReferenceDomain</ref></type>
+        <definition>ReferenceDomain Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::referenceDomain</definition>
+        <argsstring></argsstring>
+        <name>referenceDomain</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::referenceDomain</qualifiedname>
+        <initializer>= <ref refid="_marmot_finite_element_8h_1af4723cb90e4a3659f8a8fe0e3e8c546a" kindref="member">getReferenceDomain</ref>( <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a993b48598847c5447de05c680102574d" kindref="member">shape</ref> )</initializer>
+        <briefdescription>
+<para>Reference domain of the shape: the cube [-1, 1]^nDim, the line [-1, 1] or the unit simplex. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="77" column="38" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1af522b72ea69ef8334fe6594fe0f07d12" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>int</type>
+        <definition>int Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::interpolationOrder</definition>
+        <argsstring></argsstring>
+        <name>interpolationOrder</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::interpolationOrder</qualifiedname>
+        <initializer>= <ref refid="_marmot_finite_element_8h_1a9f90e571c4a9aa9ae7998cd96cfe33ec" kindref="member">getInterpolationOrder</ref>( <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a993b48598847c5447de05c680102574d" kindref="member">shape</ref> )</initializer>
+        <briefdescription>
+<para>Polynomial order of the shape functions. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="79" column="26" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="79" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-attrib">
@@ -169,22 +217,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="69" column="16" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="69" bodyend="-1"/>
-      </memberdef>
-      <memberdef kind="variable" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a60fc68567572de9e6d88d6bc310cb994" prot="public" static="no" mutable="no">
-        <type>const <ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">Marmot::Discretizations::Elements::ElementShapes</ref></type>
-        <definition>const Marmot::Discretizations::Elements::ElementShapes Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::shape</definition>
-        <argsstring></argsstring>
-        <name>shape</name>
-        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::shape</qualifiedname>
-        <briefdescription>
-<para><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element" kindref="compound">Element</ref> shape determined from <computeroutput>nDim</computeroutput> and <computeroutput>nNodes</computeroutput>. </para>
-        </briefdescription>
-        <detaileddescription>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="71" column="7" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="71" bodyend="-1"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="72" column="16" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="72" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -195,13 +228,13 @@
         <name>GeometryElement</name>
         <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::GeometryElement</qualifiedname>
         <briefdescription>
-<para>Default constructor. Initialises the coordinate map to <computeroutput>nullptr</computeroutput> and deduces the element shape. </para>
+<para>Default constructor. Initialises the coordinate map to <computeroutput>nullptr</computeroutput>. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="75" column="5" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="75" bodyend="76"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="83" column="5" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="83" bodyend="83"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a1428c3008b70890ee1e4534201ecbff1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>std::string</type>
@@ -216,7 +249,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="79" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="79" bodyend="91"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="86" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="86" bodyend="99"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1abf439f8610a089a827f1d9ef4e529140" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -245,7 +278,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="95" column="10" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="95" bodyend="98"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="103" column="10" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="103" bodyend="106"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a7a3dd9712d65c485aa03649aea38f8d3" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aef748bc3680ac788da04203342f2d302" kindref="member">NSized</ref></type>
@@ -264,7 +297,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="106" column="12"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="114" column="12"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a6d6e2e5669381d0b0a807ce48c322e0f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a604fab2ec9875b70f276c38da5484a83" kindref="member">dNdXiSized</ref></type>
@@ -283,7 +316,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="108" column="16"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="116" column="16"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a779d72c82bc0baad30b834348cc3a4cd" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a113fb932e7b1451b34aa699e10b73105" kindref="member">BSized</ref></type>
@@ -302,7 +335,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="110" column="12"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="118" column="12"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1adefbd744da0cd095be604229ff09754c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a3033c18e1c32696112a04a1fb7f8494f" kindref="member">BSizedAxisymmetric</ref></type>
@@ -329,7 +362,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="112" column="24"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="120" column="24"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a5bb00b0fb348dd43e6a4f7d5e7605c62" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a113fb932e7b1451b34aa699e10b73105" kindref="member">BSized</ref></type>
@@ -352,7 +385,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="114" column="12"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="122" column="12"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a4c26a273faf1707820e9b9279a5adc0e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a113fb932e7b1451b34aa699e10b73105" kindref="member">BSized</ref></type>
@@ -375,7 +408,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="116" column="12"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="124" column="12"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a17d36ed83c3b98970add7f43541901ae" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a42a5b086a83890d4b684f48e641a67f5" kindref="member">NBSized</ref></type>
@@ -394,7 +427,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="120" column="13" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="120" bodyend="120"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="128" column="13" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="128" bodyend="128"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a3f4f327b53b87f4f33e6a2335c4e9245" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a026b4fe63b2bc12dbaea70e5723ac30f" kindref="member">JacobianSized</ref></type>
@@ -413,7 +446,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="123" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="123" bodyend="126"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="131" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="131" bodyend="134"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a584da728cca924b5907555a8751c5ce3" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a604fab2ec9875b70f276c38da5484a83" kindref="member">dNdXiSized</ref></type>
@@ -454,7 +487,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="131" column="16" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="131" bodyend="134"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="139" column="16" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="139" bodyend="142"/>
       </memberdef>
       <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aa36b52874889427e3a51e6a152bf49af" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a026b4fe63b2bc12dbaea70e5723ac30f" kindref="member">JacobianSized</ref></type>
@@ -471,7 +504,7 @@
           <declname>Q</declname>
         </param>
         <briefdescription>
-<para>Compute the deformation gradient <formula id="70">$\mathbf{F}$</formula> from physical derivatives and displacements <computeroutput>Q</computeroutput>. </para>
+<para>Compute the deformation gradient <formula id="68">$\mathbf{F}$</formula> from physical derivatives and displacements <computeroutput>Q</computeroutput>. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -495,7 +528,201 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="139" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="139" bodyend="142"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="147" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="147" bodyend="150"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a5d464c61a5d066a9d40705a646f66c28" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1ae8e5c54a1b64c814bd2be9a09e9222c8" kindref="member">XiSized</ref></type>
+        <definition>XiSized Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::parentCoordinates</definition>
+        <argsstring>(const Eigen::Matrix&lt; double, nDim, 1 &gt; &amp;X, const XiSized &amp;xiStart=referenceCentroid()) const</argsstring>
+        <name>parentCoordinates</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::parentCoordinates</qualifiedname>
+        <param>
+          <type>const Eigen::Matrix&lt; double, nDim, 1 &gt; &amp;</type>
+          <declname>X</declname>
+        </param>
+        <param>
+          <type>const <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1ae8e5c54a1b64c814bd2be9a09e9222c8" kindref="member">XiSized</ref> &amp;</type>
+          <declname>xiStart</declname>
+          <defval><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a366b8fbfd584e375f036904751a919ab" kindref="member">referenceCentroid</ref>()</defval>
+        </param>
+        <briefdescription>
+<para>The inverse isoparametric mapping: the natural coordinates <formula id="69">$\boldsymbol{\xi}$</formula> of a point <formula id="70">$\boldsymbol{X}$</formula>, <formula id="71">$\sum_a N_a(\boldsymbol{\xi}) \boldsymbol{X}_a = \boldsymbol{X}$</formula>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Newton&apos;s method,  <formula id="72">$\Delta\boldsymbol{\xi} = \mathbf{J}^{-1} (\boldsymbol{X} - \sum_a N_a
+\boldsymbol{X}_a)$</formula> with <formula id="73">$\mathbf{J} = \partial \boldsymbol{X} / \partial \boldsymbol{\xi}$</formula>, on coordinates relative to the first node: the round-off of the residual is then about <formula id="74">$\varepsilon h$</formula> (element size <formula id="75">$h$</formula>) instead of <formula id="76">$\varepsilon |\boldsymbol{X}|$</formula>, which for an element far from the origin exceeds any absolute tolerance. It stops when the residual is below <formula id="77">$10^{-12} h$</formula> or the correction below <formula id="78">$10^{-10}$</formula> (dimensionless). <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">X</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The point. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">xiStart</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The start, e.g., the centroid of the reference domain (inside it; for a convex element the unique solution is reached from there). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The natural coordinates (also for a point outside of the element: see <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a58d8d62d7325ef4556ea2c684da59243" kindref="member">isInsideParentDomain()</ref>). </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>std::runtime_error</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the iteration does not converge (e.g., a point far outside of a distorted element). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="178" column="13" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="178" bodyend="199"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1acfc5da245990bb15ac1a366f68728965" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Matrix&lt; double, nDim, 1 &gt;</type>
+        <definition>Eigen::Matrix&lt; double, nDim, 1 &gt; Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::center</definition>
+        <argsstring>() const</argsstring>
+        <name>center</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::center</qualifiedname>
+        <briefdescription>
+<para>The physical coordinates of the element center, the image of the centroid of the reference domain. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="217" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="217" bodyend="217"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aa903b0c3cc49ad5b6abebd49ffaaf6eb" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::smallestElementExtentAt</definition>
+        <argsstring>(const XiSized &amp;xi) const</argsstring>
+        <name>smallestElementExtentAt</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::smallestElementExtentAt</qualifiedname>
+        <param>
+          <type>const <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1ae8e5c54a1b64c814bd2be9a09e9222c8" kindref="member">XiSized</ref> &amp;</type>
+          <declname>xi</declname>
+        </param>
+        <briefdescription>
+<para>The smallest extent <formula id="58">$L_e$</formula> of the element at the natural coordinates <computeroutput>xi</computeroutput>, the length the artificial bulk viscosity of explicit dynamics scales with (see BulkViscosity). The critical time step does not use it: it is the element&apos;s own eigenvalue bound, see <ref refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step" kindref="compound">CriticalTimeStep</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><itemizedlist>
+<listitem><para>Quadrilateral, hexahedron and line: <formula id="81">$L_e = 2\,\sigma_\mathrm{min}(\mathbf{J})$</formula>, twice the smallest singular value of the Jacobian. The Jacobian maps the cube <formula id="82">$[-1,1]^{n_\mathrm{dim}}$</formula> onto the element, so this is the element&apos;s smallest physical extent.</para>
+</listitem><listitem><para>Linear simplex: <formula id="83">$L_e = 1 / \sqrt{\sum_i |\nabla N_i|^2} = 1 / \sqrt{\sum_i h_i^{-2}}$</formula>, with the constant shape function gradients <formula id="84">$\nabla N_i$</formula> and the altitude <formula id="85">$h_i$</formula> opposite node <formula id="86">$i$</formula>. Unlike the Jacobian of the unit simplex, it does not depend on the node numbering.</para>
+</listitem></itemizedlist>
+</para>
+<para>Quadratic simplices (Tri6, Tetra10) have no derived length; using one is a compile error.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">xi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Natural coordinates; irrelevant for a linear simplex, whose gradients are constant. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="236" column="12" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="236" bodyend="257"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a366b8fbfd584e375f036904751a919ab" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1ae8e5c54a1b64c814bd2be9a09e9222c8" kindref="member">XiSized</ref></type>
+        <definition>static XiSized Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::referenceCentroid</definition>
+        <argsstring>()</argsstring>
+        <name>referenceCentroid</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::referenceCentroid</qualifiedname>
+        <briefdescription>
+<para>The natural coordinates of the centroid of the reference domain: the origin of the cube [-1, 1]^nDim, ( 1 / ( nDim + 1 ), ... ) for the unit simplex. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="157" column="20" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="157" bodyend="160"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a58d8d62d7325ef4556ea2c684da59243" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::isInsideParentDomain</definition>
+        <argsstring>(const XiSized &amp;xi, double tolerance)</argsstring>
+        <name>isInsideParentDomain</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::isInsideParentDomain</qualifiedname>
+        <param>
+          <type>const <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1ae8e5c54a1b64c814bd2be9a09e9222c8" kindref="member">XiSized</ref> &amp;</type>
+          <declname>xi</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>tolerance</declname>
+        </param>
+        <briefdescription>
+<para>Whether natural coordinates lie in the reference domain, with a tolerance: the cube <formula id="79">$[-1, 1]^{n}$</formula> or the unit simplex <formula id="80">$\xi_i \geq 0, \sum_i \xi_i \leq 1$</formula>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">xi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Natural coordinates. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">tolerance</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tolerance in natural coordinates (a point on a face is inside of both neighbours). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Whether the point is inside. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="208" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="208" bodyend="214"/>
+      </memberdef>
+      <memberdef kind="function" id="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a9997aa16d56191f734a9b35a99c20378" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>static double Marmot::Discretizations::Elements::GeometryElement&lt; nDim, nNodes &gt;::volumeEquivalentLength</definition>
+        <argsstring>(double detJ)</argsstring>
+        <name>volumeEquivalentLength</name>
+        <qualifiedname>Marmot::Discretizations::Elements::GeometryElement::volumeEquivalentLength</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>detJ</declname>
+        </param>
+        <briefdescription>
+<para>The volume-equivalent length <formula id="87">$(V_\mathrm{ref} \det\mathbf{J})^{1/n_\mathrm{dim}}$</formula>: the side of the square or cube with the measure the element would have if its Jacobian were <computeroutput>detJ</computeroutput> everywhere. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><formula id="88">$V_\mathrm{ref}$</formula> is the measure of the reference domain (<ref refid="_marmot_finite_element_8h_1a84f7a732379ec65262c588d5011c3d81" kindref="member">getReferenceMeasure()</ref>): 2, 4 and 8 for the line and the cubes <formula id="82">$[-1,1]^{n_\mathrm{dim}}$</formula>, 1/2 and 1/6 for the unit triangle and tetrahedron, for elements of any order on that domain. For an element with straight edges <formula id="89">$\det\mathbf{J}$</formula> is constant and this is exactly <formula id="90">$\sqrt{A}$</formula> or <formula id="91">$\sqrt[3]{V}$</formula>; for a curved or distorted one it is the measure the element would have with the Jacobian at that point. Elements pass it to their materials as the regularisation length of softening laws.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">detJ</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Determinant of the Jacobian, e.g. at a quadrature point. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="272" column="19" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="272" bodyend="281"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -522,7 +749,7 @@
 Provides shape functions <computeroutput>N</computeroutput>, their natural-coordinate derivatives <computeroutput>dNdXi</computeroutput>, the B-operator <computeroutput>B</computeroutput>, and the element Jacobian. The element shape is determined automatically from the template parameters.</para>
 <para>Concrete <ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element" kindref="compound">Marmot::Discretizations::Elements::Element</ref> classes inherit from this class to access the geometric infrastructure without code duplication. </para>
     </detaileddescription>
-    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="49" column="3" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="49" bodyend="143"/>
+    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" line="52" column="3" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotGeometryElement.h" bodystart="52" bodyend="282"/>
     <listofallmembers>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1abf439f8610a089a827f1d9ef4e529140" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>assignNodeCoordinates</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a779d72c82bc0baad30b834348cc3a4cd" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>B</name></member>
@@ -531,6 +758,7 @@ Provides shape functions <computeroutput>N</computeroutput>, their natural-coord
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a4c26a273faf1707820e9b9279a5adc0e" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>BGreen</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a113fb932e7b1451b34aa699e10b73105" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>BSized</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a3033c18e1c32696112a04a1fb7f8494f" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>BSizedAxisymmetric</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1acfc5da245990bb15ac1a366f68728965" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>center</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1adba7c9e6cc02bb1127417c1f5d6ac1af" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>coordinates</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1af6db4302d18e995c1d332e65a634d0eb" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>CoordinateVector</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a584da728cca924b5907555a8751c5ce3" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>dNdX</name></member>
@@ -539,14 +767,21 @@ Provides shape functions <computeroutput>N</computeroutput>, their natural-coord
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aa36b52874889427e3a51e6a152bf49af" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>F</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1acd62cb4576b16aa8a77951e5c64cd478" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>GeometryElement</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a1428c3008b70890ee1e4534201ecbff1" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>getElementShape</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1af522b72ea69ef8334fe6594fe0f07d12" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>interpolationOrder</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a58d8d62d7325ef4556ea2c684da59243" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>isInsideParentDomain</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a3f4f327b53b87f4f33e6a2335c4e9245" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>Jacobian</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a026b4fe63b2bc12dbaea70e5723ac30f" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>JacobianSized</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a7a3dd9712d65c485aa03649aea38f8d3" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>N</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a17d36ed83c3b98970add7f43541901ae" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>NB</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a42a5b086a83890d4b684f48e641a67f5" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>NBSized</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aef748bc3680ac788da04203342f2d302" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>NSized</name></member>
-      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a60fc68567572de9e6d88d6bc310cb994" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>shape</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a5d464c61a5d066a9d40705a646f66c28" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>parentCoordinates</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a366b8fbfd584e375f036904751a919ab" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>referenceCentroid</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a95d9f43eb12fabeb058de3e13a3fb077" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>referenceDomain</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a993b48598847c5447de05c680102574d" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>shape</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aa903b0c3cc49ad5b6abebd49ffaaf6eb" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>smallestElementExtentAt</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a93ce1a92bd93b1db390364cbe6a720fa" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>voigtSize</name></member>
+      <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a9997aa16d56191f734a9b35a99c20378" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>volumeEquivalentLength</name></member>
       <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1ae8e5c54a1b64c814bd2be9a09e9222c8" prot="public" virt="non-virtual"><scope>Marmot::Discretizations::Elements::GeometryElement</scope><name>XiSized</name></member>
     </listofallmembers>
   </compounddef>

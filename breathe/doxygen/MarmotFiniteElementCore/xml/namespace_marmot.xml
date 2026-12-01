@@ -4,10 +4,11 @@
     <compoundname>Marmot</compoundname>
     <innernamespace refid="namespace_marmot_1_1_discretizations">Marmot::Discretizations</innernamespace>
     <innernamespace refid="namespace_marmot_1_1_registry">Marmot::Registry</innernamespace>
+    <innernamespace refid="namespace_marmot_1_1_testing">Marmot::Testing</innernamespace>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotConsistentMass.h" line="58" column="1"/>
+    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotElementProperty.h" line="36" column="1"/>
   </compounddef>
 </doxygen>

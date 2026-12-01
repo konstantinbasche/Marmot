@@ -7,6 +7,8 @@
     <innerfile refid="_duvaut_lions_viscosity_8h">DuvautLionsViscosity.h</innerfile>
     <innerfile refid="_haigh_westergaard_8h">HaighWestergaard.h</innerfile>
     <innerfile refid="_hughes_winget_8h">HughesWinget.h</innerfile>
+    <innerfile refid="_marmot_bond_slip_law_8h">MarmotBondSlipLaw.h</innerfile>
+    <innerfile refid="_marmot_bond_slip_law_factory_8h">MarmotBondSlipLawFactory.h</innerfile>
     <innerfile refid="_marmot_elasticity_8h">MarmotElasticity.h</innerfile>
     <innerfile refid="_marmot_geostatic_stress_8h">MarmotGeostaticStress.h</innerfile>
     <innerfile refid="_marmot_interface_material_helper_functions_8h">MarmotInterfaceMaterialHelperFunctions.h</innerfile>
@@ -17,6 +19,7 @@
     <innerfile refid="_marmot_lower_dimensional_stress_8h">MarmotLowerDimensionalStress.h</innerfile>
     <innerfile refid="_marmot_material_hypo_elastic_8h">MarmotMaterialHypoElastic.h</innerfile>
     <innerfile refid="_marmot_material_hypo_elastic_a_d_8h">MarmotMaterialHypoElasticAD.h</innerfile>
+    <innerfile refid="_marmot_material_hypo_elastic_energy_tangents_8h">MarmotMaterialHypoElasticEnergyTangents.h</innerfile>
     <innerfile refid="_marmot_material_hypo_elastic_factory_8h">MarmotMaterialHypoElasticFactory.h</innerfile>
     <innerfile refid="_marmot_material_point_solver_hypo_elastic_8h">MarmotMaterialPointSolverHypoElastic.h</innerfile>
     <innerfile refid="_marmot_microplane_8h">MarmotMicroplane.h</innerfile>

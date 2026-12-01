@@ -53,11 +53,12 @@
 <li class="toctree-l1"><a class="reference internal" href="../python_bindings.html">Python Bindings</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../features.html">Features</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="voigtnotation.html">Voigt Notation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="automaticdifferentiation.html">Automatic Differentiation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="solvers.html">Solvers</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="materials.html">Material models</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="at2phasefield.html">AT2 Phase Field Fracture</a></li>
 <li class="toctree-l3"><a class="reference internal" href="b4.html">B4 model</a></li>
-<li class="toctree-l3"><a class="reference internal" href="compressibleneohooke.html">Compressible Neo Hooke model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="compressiblehyperelasticity.html">Compressible hyperelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="adcompressibleneohooke.html">Compressible Neo Hooke model (Automatic Differentiation)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="compressiblefinitestrainlinearviscoelasticity.html">Compressible Finite-Strain Linear Viscoelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="finitestrainisotropicbiotviscoelasticity.html">Finite-Strain Isotropic Biot Viscoelasticity</a></li>
@@ -77,10 +78,16 @@
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="advonmises.html">Von Mises model (Automatic Differentiation)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinesofteningplasticity.html">Rankine softening plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinedamageplasticity.html">Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientdamageplasticity.html">Gradient-enhanced Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientsofteningplasticity.html">Gradient-enhanced Rankine softening plasticity model</a></li>
 <li class="toctree-l3"><a class="reference internal" href="hugheswinget.html">Hughes-Winget wrapper</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedhugheswinget.html">Gradient-enhanced Hughes-Winget wrapper</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gradientenhancedcorotational.html">Gradient-enhanced corotational wrapper</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedcompressibleneohookedamage.html">Gradient-enhanced compressible Neo-Hooke damage</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedfinitestraindruckerprager.html">Gradient-enhanced finite-strain Drucker-Prager</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bondsliplaws.html">Bond-Slip Laws</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="elements.html">Finite elements</a></li>
@@ -230,8 +237,10 @@ The plastic multiplier <span class="math notranslate nohighlight">\(\dot{\lambda
 <p>The model includes non-linear isotropic hardening, which is controlled by the evolution of the yield stress as</p>
 <div class="math notranslate nohighlight">
 \[f_\mathrm{y}\left(\kappa\right)
-= f_\mathrm{y}^0 + H_\mathrm{iso,lin}\kappa + \Delta f_\mathrm{y}^{0,\infty}\left(1-\exp\left(-\delta\kappa\right)\right).\]</div>
-<p>Therein, <span class="math notranslate nohighlight">\(f_\mathrm{y}^0\)</span>, <span class="math notranslate nohighlight">\(H_\mathrm{iso,lin}\)</span>, <span class="math notranslate nohighlight">\(\Delta{}f_\mathrm{y}^{0,\infty}\)</span> and <span class="math notranslate nohighlight">\(\delta\)</span> are material parameters.</p>
+= \max\left(f_\mathrm{y}^0 + H_\mathrm{iso,lin}\kappa + \Delta f_\mathrm{y}^{0,\infty}\left(1-\exp\left(-\delta\kappa\right)\right),\ 0\right).\]</div>
+<p>Therein, <span class="math notranslate nohighlight">\(f_\mathrm{y}^0\)</span>, <span class="math notranslate nohighlight">\(H_\mathrm{iso,lin}\)</span>, <span class="math notranslate nohighlight">\(\Delta{}f_\mathrm{y}^{0,\infty}\)</span> and <span class="math notranslate nohighlight">\(\delta\)</span> are material parameters.
+For softening laws, the yield stress is floored at zero: beyond zero strength, the material flows without stress and
+without hardening modulus.</p>
 <img alt="../../_images/vonmises_hardening.svg" src="../../_images/vonmises_hardening.svg" />
 <p>The evolution of the hardening variable is given as</p>
 <div class="math notranslate nohighlight">
@@ -248,6 +257,19 @@ The plastic multiplier <span class="math notranslate nohighlight">\(\dot{\lambda
 <p>as well as the consistency condition</p>
 <div class="math notranslate nohighlight">
 \[\dot{\lambda}\dot{f}=0.\]</div>
+</section>
+<section id="energies">
+<h3>Energies<a class="headerlink" href="#energies" title="Link to this heading"></a></h3>
+<p>The elastic energy density is the energy of the elastic strain,</p>
+<div class="math notranslate nohighlight">
+\[\psi = \frac{1}{2}\,\boldsymbol{\sigma}:\boldsymbol{C}^{\mathrm{e},-1}:\boldsymbol{\sigma},\]</div>
+<p>and the dissipation is the plastic work. With the backward Euler update below, its increment is</p>
+<div class="math notranslate nohighlight">
+\[\Delta D = \boldsymbol{\sigma}^{n+1}:\Delta\boldsymbol{\varepsilon}^\mathrm{p}
+= f_\mathrm{y}\left(\kappa^{n+1}\right)\Delta\kappa,\]</div>
+<p>which is non-negative, also beyond zero strength. The model provides the derivatives of <span class="math notranslate nohighlight">\(\psi^{n+1}\)</span> and
+<span class="math notranslate nohighlight">\(D^{n+1}\)</span> with respect to the strain increment, consistent with the stress update, for the energy gradients of the
+elements (see <a class="reference internal" href="energygradients.html#energygradients"><span class="std std-ref">Energy gradients</span></a>).</p>
 </section>
 </section>
 <section id="implementation">
@@ -286,7 +308,17 @@ Given the stress tensor <span class="math notranslate nohighlight">\(\boldsymbol
 \[g\left(\Delta\kappa\right)
 = \|\boldsymbol{s}^\mathrm{trial}\| -\sqrt{6}G\Delta\kappa -\sqrt{\frac{2}{3}}f_\mathrm{y}\left(\Delta\kappa\right)
 = 0,\]</div>
-<p>which can be solved numerically to obtain <span class="math notranslate nohighlight">\(\Delta\kappa\)</span>.</p>
+<p>which is solved for <span class="math notranslate nohighlight">\(\Delta\kappa\)</span> by Newton’s method, starting from <span class="math notranslate nohighlight">\(\Delta\kappa = 0\)</span>, until</p>
+<div class="math notranslate nohighlight">
+\[\left|g\left(\Delta\kappa\right)\right| \leq \mathrm{tol}\,\|\boldsymbol{s}^\mathrm{trial}\|,
+\qquad \mathrm{tol} = 10^{-12}.\]</div>
+<p>The tolerance is relative to the trial stress for a reason of floating point arithmetic: <span class="math notranslate nohighlight">\(g\)</span> is a difference of
+numbers of the size of <span class="math notranslate nohighlight">\(\|\boldsymbol{s}^\mathrm{trial}\|\)</span>, so its round-off is about
+<span class="math notranslate nohighlight">\(\varepsilon\,\|\boldsymbol{s}^\mathrm{trial}\|\)</span> (machine precision <span class="math notranslate nohighlight">\(\varepsilon \approx 2.2\cdot10^{-16}\)</span>).
+An absolute tolerance cannot be met once the trial stress is large: for a strain increment of order one,
+<span class="math notranslate nohighlight">\(\|\boldsymbol{s}^\mathrm{trial}\| \approx 1.7\cdot10^{5}\)</span> MPa and the round-off of <span class="math notranslate nohighlight">\(g\)</span> is
+<span class="math notranslate nohighlight">\(4\cdot10^{-11}\)</span> MPa. For linear hardening <span class="math notranslate nohighlight">\(g\)</span> is linear in <span class="math notranslate nohighlight">\(\Delta\kappa\)</span> and one Newton step
+suffices; nonlinear hardening needs a few.</p>
 <p>If <span class="math notranslate nohighlight">\(\Delta\kappa\)</span> is known, the state variable is updated as</p>
 <div class="math notranslate nohighlight">
 \[\kappa^{n+1} = \kappa^{n} + \Delta\kappa\]</div>
@@ -303,30 +335,34 @@ Given the stress tensor <span class="math notranslate nohighlight">\(\boldsymbol
 = \mathbf{C}^\mathrm{e} - 2G\left( \left( 1+\frac{\partial f(\kappa^{n+1})}{\partial\kappa} \right)^{-1} -\frac{2G\Delta\lambda^{n+1}}{\|\boldsymbol{s}^\mathrm{trial}\|} \right) \boldsymbol{n}^{\mathrm{trial}}\otimes\boldsymbol{n}^{\mathrm{trial}} - \frac{4G^2\Delta\lambda}{\|\boldsymbol{s}^\mathrm{trial}\|}\boldsymbol{I}^{\mathrm{dev}}.\]</div>
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N6Marmot9Materials13VonMisesModelE">
-<span id="_CPPv3N6Marmot9Materials13VonMisesModelE"></span><span id="_CPPv2N6Marmot9Materials13VonMisesModelE"></span><span id="Marmot::Materials::VonMisesModel"></span><span class="target" id="classMarmot_1_1Materials_1_1VonMisesModel"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">VonMisesModel</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/finitestrainmechanicscore.html#_CPPv4N6Marmot9MaterialsE" title="Marmot::Materials"><span class="n"><span class="pre">Materials</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mechanicscore.html#_CPPv4N6Marmot9Materials19MaterialHypoElasticE" title="Marmot::Materials::MaterialHypoElastic"><span class="n"><span class="pre">MaterialHypoElastic</span></span></a><a class="headerlink" href="#_CPPv4N6Marmot9Materials13VonMisesModelE" title="Link to this definition"></a><br /></dt>
+<span id="_CPPv3N6Marmot9Materials13VonMisesModelE"></span><span id="_CPPv2N6Marmot9Materials13VonMisesModelE"></span><span id="Marmot::Materials::VonMisesModel"></span><span class="target" id="classMarmot_1_1Materials_1_1VonMisesModel"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">VonMisesModel</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/finitestrainmechanicscore.html#_CPPv4N6Marmot9MaterialsE" title="Marmot::Materials"><span class="n"><span class="pre">Materials</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mechanicscore.html#_CPPv4N6Marmot9Materials19MaterialHypoElasticE" title="Marmot::Materials::MaterialHypoElastic"><span class="n"><span class="pre">MaterialHypoElastic</span></span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/finitestrainmechanicscore.html#_CPPv4N6Marmot9MaterialsE" title="Marmot::Materials"><span class="n"><span class="pre">Materials</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mechanicscore.html#_CPPv4N6Marmot9Materials32HypoElasticEnergyTangentProviderE" title="Marmot::Materials::HypoElasticEnergyTangentProvider"><span class="n"><span class="pre">HypoElasticEnergyTangentProvider</span></span></a><a class="headerlink" href="#_CPPv4N6Marmot9Materials13VonMisesModelE" title="Link to this definition"></a><br /></dt>
 <dd><p>Inheritance diagram for Marmot::Materials::VonMisesModel:</p>
 <figure class="align-default">
-<div align="center" class="align-center"><div class="graphviz"><img src="../../_images/graphviz-111a730271fb07297da10d5435035ea9c58ebb94.png" alt="digraph {
+<div align="center" class="align-center"><div class="graphviz"><img src="../../_images/graphviz-5397c607636f7b5561cc28fd5b5765073679ce01.png" alt="digraph {
     graph [bgcolor=&quot;#00000000&quot;]
     node [shape=rectangle style=filled fillcolor=&quot;#FFFFFF&quot; font=Helvetica padding=2]
     edge [color=&quot;#1414CE&quot;]
+    &quot;3&quot; [label=&quot;Marmot::Materials::HypoElasticEnergyTangentProvider&quot; tooltip=&quot;Marmot::Materials::HypoElasticEnergyTangentProvider&quot;]
     &quot;2&quot; [label=&quot;Marmot::Materials::MaterialHypoElastic&quot; tooltip=&quot;Marmot::Materials::MaterialHypoElastic&quot;]
     &quot;1&quot; [label=&quot;Marmot::Materials::VonMisesModel&quot; tooltip=&quot;Marmot::Materials::VonMisesModel&quot; fillcolor=&quot;#BFBFBF&quot;]
     &quot;1&quot; -&gt; &quot;2&quot; [dir=forward tooltip=&quot;public-inheritance&quot;]
+    &quot;1&quot; -&gt; &quot;3&quot; [dir=forward tooltip=&quot;public-inheritance&quot;]
 }" class="graphviz" /></div>
 </div>
 </figure>
 <p>Collaboration diagram for Marmot::Materials::VonMisesModel:</p>
 <figure class="align-default">
-<div align="center" class="align-center"><div class="graphviz"><img src="../../_images/graphviz-d91ec5d99f58f352ee8cda0d9d6839eb44dd15ee.png" alt="digraph {
+<div align="center" class="align-center"><div class="graphviz"><img src="../../_images/graphviz-77588efd55f562f896110017c56b46683a4879a3.png" alt="digraph {
     graph [bgcolor=&quot;#00000000&quot;]
     node [shape=rectangle style=filled fillcolor=&quot;#FFFFFF&quot; font=Helvetica padding=2]
     edge [color=&quot;#1414CE&quot;]
+    &quot;4&quot; [label=&quot;Marmot::Materials::HypoElasticEnergyTangentProvider&quot; tooltip=&quot;Marmot::Materials::HypoElasticEnergyTangentProvider&quot;]
     &quot;2&quot; [label=&quot;Marmot::Materials::MaterialHypoElastic&quot; tooltip=&quot;Marmot::Materials::MaterialHypoElastic&quot;]
     &quot;1&quot; [label=&quot;Marmot::Materials::VonMisesModel&quot; tooltip=&quot;Marmot::Materials::VonMisesModel&quot; fillcolor=&quot;#BFBFBF&quot;]
     &quot;3&quot; [label=&quot;Marmot::Utilities::StateLayoutDynamic&quot; tooltip=&quot;Marmot::Utilities::StateLayoutDynamic&quot;]
     &quot;2&quot; -&gt; &quot;3&quot; [dir=forward tooltip=&quot;usage&quot;]
     &quot;1&quot; -&gt; &quot;2&quot; [dir=forward tooltip=&quot;public-inheritance&quot;]
+    &quot;1&quot; -&gt; &quot;4&quot; [dir=forward tooltip=&quot;public-inheritance&quot;]
 }" class="graphviz" /></div>
 </div>
 </figure>
@@ -349,6 +385,24 @@ Given the stress tensor <span class="math notranslate nohighlight">\(\boldsymbol
 <li><p><strong>dStress_dStrain</strong> – <strong>[inout]</strong> Algorithmic tangent representing the derivative of the Cauchy stress tensor with respect to the linearized strain </p></li>
 <li><p><strong>dStrain</strong> – <strong>[in]</strong> linearized strain increment </p></li>
 <li><p><strong>timeInfo</strong> – <strong>[in]</strong> Structure carrying the current (pseudo-)time and the (pseudo-)time increment </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6Marmot9Materials13VonMisesModel31computeStressWithEnergyTangentsER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoRN6Marmot4Math8Vector6dERN6Marmot4Math8Vector6dE">
+<span id="_CPPv3NK6Marmot9Materials13VonMisesModel31computeStressWithEnergyTangentsER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoRN6Marmot4Math8Vector6dERN6Marmot4Math8Vector6dE"></span><span id="_CPPv2NK6Marmot9Materials13VonMisesModel31computeStressWithEnergyTangentsER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoRN6Marmot4Math8Vector6dERN6Marmot4Math8Vector6dE"></span><span id="Marmot::Materials::VonMisesModel::computeStressWithEnergyTangents__state3DR.Marmot::Math::Matrix6dR.Marmot::Math::Vector6dCR.timeInfoCR.Marmot::Math::Vector6dR.Marmot::Math::Vector6dRC"></span><span class="target" id="classMarmot_1_1Materials_1_1VonMisesModel_1a60538f06748b89c1fe0459db0ed5fa53"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">computeStressWithEnergyTangents</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">state3D</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">state</span></span>, <a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Matrix6dE" title="Marmot::Math::Matrix6d"><span class="n"><span class="pre">Matrix6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dStress_dStrain</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Vector6dE" title="Marmot::Math::Vector6d"><span class="n"><span class="pre">Vector6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dStrain</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4NK6Marmot9Materials13VonMisesModel31computeStressWithEnergyTangentsER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoRN6Marmot4Math8Vector6dERN6Marmot4Math8Vector6dE" title="Marmot::Materials::VonMisesModel::computeStressWithEnergyTangents::timeInfo"><span class="n"><span class="pre">timeInfo</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timeInfo</span></span>, <a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Vector6dE" title="Marmot::Math::Vector6d"><span class="n"><span class="pre">Vector6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dElasticEnergyDensity_dStrain</span></span>, <a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Vector6dE" title="Marmot::Math::Vector6d"><span class="n"><span class="pre">Vector6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dDissipation_dStrain</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK6Marmot9Materials13VonMisesModel31computeStressWithEnergyTangentsER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoRN6Marmot4Math8Vector6dERN6Marmot4Math8Vector6dE" title="Link to this definition"></a><br /></dt>
+<dd><p><a class="reference internal" href="#classMarmot_1_1Materials_1_1VonMisesModel_1a6e446c67e8b45747659905a90ec6cc70"><span class="std std-ref">computeStress()</span></a>, which also yields the derivatives of the updated elastic energy density and dissipation wrt the strain increment (<a class="reference internal" href="energygradients.html#classMarmot_1_1Materials_1_1HypoElasticEnergyTangentProvider"><span class="std std-ref">Marmot::Materials::HypoElasticEnergyTangentProvider</span></a>). </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>state</strong> – <strong>[inout]</strong> As for <a class="reference internal" href="#classMarmot_1_1Materials_1_1VonMisesModel_1a6e446c67e8b45747659905a90ec6cc70"><span class="std std-ref">computeStress()</span></a>. </p></li>
+<li><p><strong>dStress_dStrain</strong> – <strong>[out]</strong> As for <a class="reference internal" href="#classMarmot_1_1Materials_1_1VonMisesModel_1a6e446c67e8b45747659905a90ec6cc70"><span class="std std-ref">computeStress()</span></a>. </p></li>
+<li><p><strong>dStrain</strong> – <strong>[in]</strong> As for <a class="reference internal" href="#classMarmot_1_1Materials_1_1VonMisesModel_1a6e446c67e8b45747659905a90ec6cc70"><span class="std std-ref">computeStress()</span></a>. </p></li>
+<li><p><strong>timeInfo</strong> – <strong>[in]</strong> As for <a class="reference internal" href="#classMarmot_1_1Materials_1_1VonMisesModel_1a6e446c67e8b45747659905a90ec6cc70"><span class="std std-ref">computeStress()</span></a>. </p></li>
+<li><p><strong>dElasticEnergyDensity_dStrain</strong> – <strong>[out]</strong> Derivative of the updated elastic energy density. </p></li>
+<li><p><strong>dDissipation_dStrain</strong> – <strong>[out]</strong> Derivative of the updated dissipation. </p></li>
 </ul>
 </dd>
 </dl>
@@ -392,6 +446,27 @@ Given the stress tensor <span class="math notranslate nohighlight">\(\boldsymbol
 </dd></dl>
 
 </div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-private-functions">Private Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK6Marmot9Materials13VonMisesModel21computeStressImplicitER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoPN6Marmot4Math8Vector6dEPN6Marmot4Math8Vector6dE">
+<span id="_CPPv3NK6Marmot9Materials13VonMisesModel21computeStressImplicitER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoPN6Marmot4Math8Vector6dEPN6Marmot4Math8Vector6dE"></span><span id="_CPPv2NK6Marmot9Materials13VonMisesModel21computeStressImplicitER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoPN6Marmot4Math8Vector6dEPN6Marmot4Math8Vector6dE"></span><span id="Marmot::Materials::VonMisesModel::computeStressImplicit__state3DR.Marmot::Math::Matrix6dR.Marmot::Math::Vector6dCR.timeInfoCR.Marmot::Math::Vector6dP.Marmot::Math::Vector6dPC"></span><span class="target" id="classMarmot_1_1Materials_1_1VonMisesModel_1a14824d6c7164e00e68c2f1fb5763092f"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">computeStressImplicit</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">state3D</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">state</span></span>, <a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Matrix6dE" title="Marmot::Math::Matrix6d"><span class="n"><span class="pre">Matrix6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dStress_dStrain</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Vector6dE" title="Marmot::Math::Vector6d"><span class="n"><span class="pre">Vector6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dStrain</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4NK6Marmot9Materials13VonMisesModel21computeStressImplicitER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoPN6Marmot4Math8Vector6dEPN6Marmot4Math8Vector6dE" title="Marmot::Materials::VonMisesModel::computeStressImplicit::timeInfo"><span class="n"><span class="pre">timeInfo</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timeInfo</span></span>, <a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Vector6dE" title="Marmot::Math::Vector6d"><span class="n"><span class="pre">Vector6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">dElasticEnergyDensity_dStrain</span></span>, <a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math8Vector6dE" title="Marmot::Math::Vector6d"><span class="n"><span class="pre">Vector6d</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">dDissipation_dStrain</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK6Marmot9Materials13VonMisesModel21computeStressImplicitER7state3DRN6Marmot4Math8Matrix6dERKN6Marmot4Math8Vector6dERK8timeInfoPN6Marmot4Math8Vector6dEPN6Marmot4Math8Vector6dE" title="Link to this definition"></a><br /></dt>
+<dd><p>The implicit stress update of <a class="reference internal" href="#classMarmot_1_1Materials_1_1VonMisesModel_1a6e446c67e8b45747659905a90ec6cc70"><span class="std std-ref">computeStress()</span></a> and <a class="reference internal" href="#classMarmot_1_1Materials_1_1VonMisesModel_1a60538f06748b89c1fe0459db0ed5fa53"><span class="std std-ref">computeStressWithEnergyTangents()</span></a>, with the check of its results; the energy tangents only if both pointers are given. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>state</strong> – <strong>[inout]</strong> Stress, energies and state variables. </p></li>
+<li><p><strong>dStress_dStrain</strong> – <strong>[out]</strong> Algorithmic tangent. </p></li>
+<li><p><strong>dStrain</strong> – <strong>[in]</strong> Strain increment. </p></li>
+<li><p><strong>timeInfo</strong> – <strong>[in]</strong> Time and time increment. </p></li>
+<li><p><strong>dElasticEnergyDensity_dStrain</strong> – <strong>[out]</strong> Derivative of the updated elastic energy density, or nullptr. </p></li>
+<li><p><strong>dDissipation_dStrain</strong> – <strong>[out]</strong> Derivative of the updated dissipation, or nullptr. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
 <dl class="cpp struct">
 <dt class="sig sig-object cpp" id="_CPPv4N6Marmot9Materials13VonMisesModel9ConstantsE">
 <span id="_CPPv3N6Marmot9Materials13VonMisesModel9ConstantsE"></span><span id="_CPPv2N6Marmot9Materials13VonMisesModel9ConstantsE"></span><span id="Marmot::Materials::VonMisesModel::Constants"></span><span class="target" id="structMarmot_1_1Materials_1_1VonMisesModel_1_1Constants"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Constants</span></span></span><a class="headerlink" href="#_CPPv4N6Marmot9Materials13VonMisesModel9ConstantsE" title="Link to this definition"></a><br /></dt>
@@ -401,7 +476,7 @@ Given the stress tensor <span class="math notranslate nohighlight">\(\boldsymbol
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N6Marmot9Materials13VonMisesModel9Constants14innerNewtonTolE">
 <span id="_CPPv3N6Marmot9Materials13VonMisesModel9Constants14innerNewtonTolE"></span><span id="_CPPv2N6Marmot9Materials13VonMisesModel9Constants14innerNewtonTolE"></span><span id="Marmot::Materials::VonMisesModel::Constants::innerNewtonTol__double"></span><span class="target" id="structMarmot_1_1Materials_1_1VonMisesModel_1_1Constants_1ada97961314adac2bded40d09d229a887"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="k"><span class="pre">constexpr</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">innerNewtonTol</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1e-12</span></span><a class="headerlink" href="#_CPPv4N6Marmot9Materials13VonMisesModel9Constants14innerNewtonTolE" title="Link to this definition"></a><br /></dt>
-<dd><p>Convergence tolerance for the inner Newton iteration. </p>
+<dd><p>Convergence tolerance of the inner Newton iteration on <span class="math notranslate nohighlight">\(g(\Delta\kappa)\)</span>, relative to the norm of the deviatoric trial stress: <span class="math notranslate nohighlight">\(|g| \leq \mathrm{tol}\, \|\boldsymbol{s}^\mathrm{trial}\|\)</span>. <span class="math notranslate nohighlight">\(g\)</span> is a difference of numbers of the size of <span class="math notranslate nohighlight">\(\|\boldsymbol{s}^\mathrm{trial}\|\)</span>, so its round-off is about <span class="math notranslate nohighlight">\(\varepsilon \|\boldsymbol{s}^\mathrm{trial}\|\)</span>; an absolute tolerance cannot be met for large increments. </p>
 </dd></dl>
 
 <dl class="cpp var">

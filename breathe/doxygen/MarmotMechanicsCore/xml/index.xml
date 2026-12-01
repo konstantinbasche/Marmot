@@ -93,6 +93,33 @@
     <member refid="class_marmot_1_1_continuum_mechanics_1_1_algorithms_1_1_adaptive_substepper_explicit_1a5fd6ebc3bf5cb994dad34ddf33384a98" kind="function"><name>acceptSubstepWithFullStepOnly</name></member>
     <member refid="class_marmot_1_1_continuum_mechanics_1_1_algorithms_1_1_adaptive_substepper_explicit_1a9da9f00515ab256ae0dd563f38a37c7f" kind="function"><name>splitCurrentSubstep</name></member>
   </compound>
+  <compound refid="class_marmot_1_1_materials_1_1_bond_slip_law" kind="class"><name>Marmot::Materials::BondSlipLaw</name>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1a0ea4374c1aa85a86206e5c61f3c7f2a1" kind="variable"><name>materialProperties</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1a76f452320867d7889d01e7909d111772" kind="variable"><name>nMaterialProperties</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1aa53c317e7f069e19dd57aed5460eda59" kind="variable"><name>materialNumber</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1ade5068cde5920066e0541074284e9690" kind="variable"><name>stateLayout</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1a5e3ca904e9a3ea5a76d2e186cb90cfe8" kind="function"><name>BondSlipLaw</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1aa019736c12fc11a51e1c51fd44752487" kind="function"><name>~BondSlipLaw</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1a4d4c8f757e7bb8d4b3daba83f7da9757" kind="function"><name>computeBondStress</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1a6b4bb39d633ef74abd573050ae037d41" kind="function"><name>getStateView</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1a7513de08a3566fffa5fc2b167910a5a1" kind="function"><name>getNumberOfRequiredStateVars</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_bond_slip_law_1a741e07b417794f46dbe94c7dbd222c87" kind="function"><name>initializeYourself</name></member>
+  </compound>
+  <compound refid="class_marmot_1_1_registry_1_1_bond_slip_law_factory" kind="class"><name>Marmot::Registry::BondSlipLawFactory</name>
+    <member refid="class_marmot_1_1_registry_1_1_bond_slip_law_factory_1a64e7bc35fdc330dd748054b6e2e06872" kind="typedef"><name>bondSlipLawFactoryFunction</name></member>
+    <member refid="class_marmot_1_1_registry_1_1_bond_slip_law_factory_1a986f9c393ea956167d11fa48a865c36e" kind="typedef"><name>BondSlipLawFactoryMap</name></member>
+    <member refid="class_marmot_1_1_registry_1_1_bond_slip_law_factory_1a195c56e596fe24d6b78705cec647c790" kind="function"><name>BondSlipLawFactory</name></member>
+    <member refid="class_marmot_1_1_registry_1_1_bond_slip_law_factory_1a758de44260a2ad72e4ee01a04fc03508" kind="function"><name>createBondSlipLaw</name></member>
+    <member refid="class_marmot_1_1_registry_1_1_bond_slip_law_factory_1a206716a550aea85f4178b4846d2ecf66" kind="function"><name>registerBondSlipLaw</name></member>
+    <member refid="class_marmot_1_1_registry_1_1_bond_slip_law_factory_1a054a1372416eb735c87f83a1f5325c3d" kind="function"><name>bondSlipLawFactoryFunctionByName</name></member>
+  </compound>
+  <compound refid="struct_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1_1_condensation" kind="struct"><name>Marmot::ContinuumMechanics::ReducedStress::Condensation</name>
+    <member refid="struct_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1_1_condensation_1a2aa080eeca0d06b230785b35cacd40b1" kind="variable"><name>dStressP_dStrainP</name></member>
+    <member refid="struct_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1_1_condensation_1a117b4242835a0cf1784b3386862a0033" kind="variable"><name>dStrainF_dStrainP</name></member>
+    <member refid="struct_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1_1_condensation_1aae89d50a7f305c1f0076fa452a3ff57f" kind="variable"><name>CffCOD</name></member>
+    <member refid="struct_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1_1_condensation_1afc06f430da44d83dd791af9f124cba9f" kind="variable"><name>nIterations</name></member>
+    <member refid="struct_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1_1_condensation_1a0be825306b4f90dbacd9be67b2b8619c" kind="variable"><name>Cff</name></member>
+  </compound>
   <compound refid="struct_marmot_1_1_continuum_mechanics_1_1_microplane_1_1_discretization_1_1_data" kind="struct"><name>Marmot::ContinuumMechanics::Microplane::Discretization::Data</name>
     <member refid="struct_marmot_1_1_continuum_mechanics_1_1_microplane_1_1_discretization_1_1_data_1ab834b6ee4f3d30429e025c3c3275446a" kind="variable"><name>normals</name></member>
     <member refid="struct_marmot_1_1_continuum_mechanics_1_1_microplane_1_1_discretization_1_1_data_1aa963a3c83eebe1da387c6f693c0636c7" kind="variable"><name>weights</name></member>
@@ -137,6 +164,10 @@
     <member refid="class_marmot_1_1_continuum_mechanics_1_1_algorithms_1_1_hughes_winget_1a6fa68dce8f6c8dbf8bdbb4eba2b52153" kind="function"><name>rotateTensor</name></member>
     <member refid="class_marmot_1_1_continuum_mechanics_1_1_algorithms_1_1_hughes_winget_1a462f0ab824760c0cd51f52356c2643bd" kind="function"><name>compute_dS_dF</name></member>
     <member refid="class_marmot_1_1_continuum_mechanics_1_1_algorithms_1_1_hughes_winget_1af0f9491f27f9c6f380c7355d0bbd25bd" kind="function"><name>compute_dScalar_dF</name></member>
+  </compound>
+  <compound refid="class_marmot_1_1_materials_1_1_hypo_elastic_energy_tangent_provider" kind="class"><name>Marmot::Materials::HypoElasticEnergyTangentProvider</name>
+    <member refid="class_marmot_1_1_materials_1_1_hypo_elastic_energy_tangent_provider_1adef98e0d3fb382925b565b751726412d" kind="function"><name>~HypoElasticEnergyTangentProvider</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_hypo_elastic_energy_tangent_provider_1ab1212a26727ada8d57293f448171df33" kind="function"><name>computeStressWithEnergyTangents</name></member>
   </compound>
   <compound refid="struct_marmot_1_1_materials_1_1_material_point_solver_hypo_elastic_1_1_increment" kind="struct"><name>Marmot::Materials::MaterialPointSolverHypoElastic::Increment</name>
     <member refid="struct_marmot_1_1_materials_1_1_material_point_solver_hypo_elastic_1_1_increment_1a17cf50df16582a2162e92ea2fa36e007" kind="variable"><name>strainIncrement</name></member>
@@ -190,7 +221,9 @@
     <member refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_1ad5c74cc37accb172fe25e0d437fb9def" kind="function"><name>getDensity</name></member>
   </compound>
   <compound refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_a_d" kind="class"><name>Marmot::Materials::MaterialHypoElasticAD</name>
-    <member refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1a2154ed011df797e6ca2eaf47b51af4ad" kind="function"><name>computeStressAD</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1a6e30f9a867242166244d00b3d66f7ed0" kind="typedef"><name>ADScalar</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1ab263260ef33b52d948fde3744184c0ed" kind="typedef"><name>Vector6AD</name></member>
+    <member refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1a99b2aaf694c32d452c9281465d25e7d5" kind="function"><name>computeStressAD</name></member>
     <member refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1aa74b99ef21ed3845df34214952a71641" kind="function"><name>computeStress</name></member>
     <member refid="class_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1aecc62950e734858fd5a48b2c79f9620c" kind="function"><name>MaterialHypoElastic</name></member>
   </compound>
@@ -337,6 +370,12 @@
     <member refid="struct_marmot_1_1_materials_1_1_material_point_solver_hypo_elastic_1_1_solver_options_1a3e0cee043b7060eae05848d817176e1f" kind="variable"><name>residualTolerance</name></member>
     <member refid="struct_marmot_1_1_materials_1_1_material_point_solver_hypo_elastic_1_1_solver_options_1ab3c1f0d8b485de075d1d0ba9fe4777ce" kind="variable"><name>correctionTolerance</name></member>
   </compound>
+  <compound refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_state" kind="struct"><name>Marmot::Materials::BondSlipLaw::State</name>
+    <member refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_state_1a7a6a4dc3b92ea541bbf3458ced59f56a" kind="variable"><name>bondStress</name></member>
+    <member refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_state_1a10d6f5358375ea1e5c5a5a4a154a084d" kind="variable"><name>elasticEnergyDensity</name></member>
+    <member refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_state_1ad869de6c89fa22593941a512829c1bcc" kind="variable"><name>dissipation</name></member>
+    <member refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_state_1ada9ed3b498b290da5bc9b657efca713a" kind="variable"><name>stateVars</name></member>
+  </compound>
   <compound refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_state" kind="struct"><name>Marmot::Materials::InterfaceMaterialHypoElastic::State</name>
     <member refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_state_1a91747d8ea48e78f32aebf1897de774ba" kind="variable"><name>force</name></member>
     <member refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_state_1a9fb076a93490374dd0fe948853f0b5b4" kind="variable"><name>surfaceStress</name></member>
@@ -365,7 +404,7 @@
     <member refid="struct_marmot_1_1_materials_1_1_material_hypo_elastic_1_1state3_d_1af3dd17130acdb2cd2f967390e0e929ee" kind="function"><name>state3D</name></member>
   </compound>
   <compound refid="struct_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1_1state3_d_a_d" kind="struct"><name>Marmot::Materials::MaterialHypoElasticAD::state3DAD</name>
-    <member refid="struct_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1_1state3_d_a_d_1a3a9205f8d700d4842c202a7080c45084" kind="variable"><name>stress</name></member>
+    <member refid="struct_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1_1state3_d_a_d_1a2a3a23b93985ebc0382a60bd0940783a" kind="variable"><name>stress</name></member>
     <member refid="struct_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1_1state3_d_a_d_1a4c6a55a0a6540fbf81f1ebfd4fa427b6" kind="variable"><name>elasticEnergyDensity</name></member>
     <member refid="struct_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1_1state3_d_a_d_1a3d9592aa4754e19a833477dc9a8b7d9a" kind="variable"><name>dissipation</name></member>
     <member refid="struct_marmot_1_1_materials_1_1_material_hypo_elastic_a_d_1_1state3_d_a_d_1af8017cfdbd138918ee9912a3ce71b836" kind="variable"><name>stateVars</name></member>
@@ -411,6 +450,10 @@
     <member refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_tangents_1a549e605ab6bc3ffe016616efaff11e98" kind="variable"><name>Z_ijkl</name></member>
     <member refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_tangents_1a16c42eafee583361379139bf134b3994" kind="variable"><name>H_ijk</name></member>
     <member refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_tangents_1acfcb979857c5410dcbec58a81c2506fb" kind="variable"><name>Y_ijkl</name></member>
+  </compound>
+  <compound refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_time_increment" kind="struct"><name>Marmot::Materials::BondSlipLaw::TimeIncrement</name>
+    <member refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_time_increment_1ad0cd93132ccc319f02ec5bf8d72cf72d" kind="variable"><name>time</name></member>
+    <member refid="struct_marmot_1_1_materials_1_1_bond_slip_law_1_1_time_increment_1a7656ddc030f0298f29e1333e51919af3" kind="variable"><name>dT</name></member>
   </compound>
   <compound refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_time_increment" kind="struct"><name>Marmot::Materials::InterfaceMaterialHypoElastic::TimeIncrement</name>
     <member refid="struct_marmot_1_1_materials_1_1_interface_material_hypo_elastic_1_1_time_increment_1a775eb81e6307c9784253a570e72342a0" kind="variable"><name>timeOld</name></member>
@@ -556,20 +599,26 @@
     <member refid="_marmot_lower_dimensional_stress_8h_1aa73b81d393dd2a741e4c9fbbb1ffe564" kind="function"><name>dStrainDStrainPlaneStrain</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_continuum_mechanics_1_1_plane_stress" kind="namespace"><name>Marmot::ContinuumMechanics::PlaneStress</name>
-    <member refid="_marmot_lower_dimensional_stress_8h_1a1ff0049fc293db48a6553b5fe0a6cdae" kind="function"><name>getPlaneStressTangent</name></member>
     <member refid="_marmot_lower_dimensional_stress_8h_1a5e42733c08010df0e4de83622473149e" kind="function"><name>compute_dStress_dDeformationGradient</name></member>
-    <member refid="_marmot_lower_dimensional_stress_8h_1afce5599c6c018d4a85e20a1f2b30db70" kind="function"><name>planeStressCompensationStrain</name></member>
-    <member refid="_marmot_lower_dimensional_stress_8h_1ae84a6130763caa4169084a99d510a657" kind="function"><name>planeStressTangentTransformationMatrix</name></member>
-    <member refid="_marmot_lower_dimensional_stress_8h_1aabec7427f4147f76bc530572cbf78071" kind="function"><name>dStrainDStrainPlaneStress</name></member>
-    <member refid="_marmot_lower_dimensional_stress_8h_1a16e505ff2bf94ba0933185e16105411b" kind="function"><name>dStressPlaneStressDStress</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_continuum_mechanics_1_1_plasticity" kind="namespace"><name>Marmot::ContinuumMechanics::Plasticity</name>
   </compound>
+  <compound refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress" kind="namespace"><name>Marmot::ContinuumMechanics::ReducedStress</name>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a8cbd17dd10bc305872d072a63cf016e8" kind="variable"><name>planeStressPrescribed</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a85a420e288c8b009757ef1cab1368951" kind="variable"><name>planeStressFree</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a82ad4fa3944cdaf8cbfdcb88313686c3" kind="variable"><name>uniaxialStressPrescribed</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1ad43aa7d0e4b9175ea991de3d383cacc0" kind="variable"><name>uniaxialStressFree</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a01f9ba733623a81667f432dd00c8cd1d" kind="variable"><name>convergenceTolerance</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a1e14661102aa77540331fd40cafac87a" kind="variable"><name>relaxedConvergenceTolerance</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1ae842e38f540c9546ffdaac17ee0baebc" kind="variable"><name>rankTolerance</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1aa62a8075dfb5048f9fdb1ba063a92ac3" kind="variable"><name>consistencyTolerance</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a0603bb10468df5bce696952840c28dfa" kind="function"><name>checkIndexSets</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a2b38179c3d7b789c69c97eb29451c2dc" kind="function"><name>condense</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a6c9eccb1c84b4124824da2c4d4359081" kind="function"><name>computeReducedStress</name></member>
+    <member refid="namespace_marmot_1_1_continuum_mechanics_1_1_reduced_stress_1a5425b5353db08cf74db5e351719d9e80" kind="function"><name>freeStrainSensitivity</name></member>
+  </compound>
   <compound refid="namespace_marmot_1_1_continuum_mechanics_1_1_time_integration" kind="namespace"><name>Marmot::ContinuumMechanics::TimeIntegration</name>
     <member refid="_newmark_beta_integrator_8h_1acefc537ef15c5a11cd75bc81c8e2266f" kind="function"><name>newmarkBetaIntegration</name></member>
-  </compound>
-  <compound refid="namespace_marmot_1_1_continuum_mechanics_1_1_uniaxial_stress" kind="namespace"><name>Marmot::ContinuumMechanics::UniaxialStress</name>
-    <member refid="_marmot_lower_dimensional_stress_8h_1a1db222ae45b3ee1995f27cfb5dd1ef0d" kind="function"><name>getUniaxialStressTangent</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_continuum_mechanics_1_1_viscoelasticity" kind="namespace"><name>Marmot::ContinuumMechanics::Viscoelasticity</name>
   </compound>
@@ -585,7 +634,7 @@
     <member refid="_marmot_viscoelasticity_8h_1a44e738c723040f03137a8b9bab35cf24" kind="typedef"><name>mapProperties</name></member>
     <member refid="_marmot_viscoelasticity_8h_1adecf74d34611f67b1f1770a209a687c9" kind="typedef"><name>StateVarMatrix</name></member>
     <member refid="_marmot_viscoelasticity_8h_1a29cb9fe18c33d998f80fc1a785390f18" kind="typedef"><name>mapStateVarMatrix</name></member>
-    <member refid="_marmot_viscoelasticity_8h_1a92ca5c272f82c3911db3843ee2c5f104" kind="function"><name>evaluatePostWidderFormula</name></member>
+    <member refid="_marmot_viscoelasticity_8h_1a093317a95fbb910ec0e15562cb8d9e44" kind="function"><name>evaluatePostWidderFormula</name></member>
     <member refid="_marmot_viscoelasticity_8h_1a288ca90884213792bf5b9ee8d8638144" kind="function"><name>generateLogarithmicTimes</name></member>
     <member refid="_marmot_viscoelasticity_8h_1a879d3133826c713bc22bec565f21ae72" kind="function"><name>computeLambdaAndBeta</name></member>
   </compound>
@@ -594,9 +643,9 @@
     <member refid="_marmot_kelvin_chain_8h_1a794089f2b4817ba2183038c6b829b352" kind="typedef"><name>mapProperties</name></member>
     <member refid="_marmot_kelvin_chain_8h_1ab44cd50562a8d71e3b38ef5527349b1d" kind="typedef"><name>StateVarMatrix</name></member>
     <member refid="_marmot_kelvin_chain_8h_1ab7109dfd6553808e6af27c46429fbb65" kind="typedef"><name>mapStateVarMatrix</name></member>
-    <member refid="_marmot_kelvin_chain_8h_1a721ba7e5f9564c4c3cbcadc0512f01c0" kind="function"><name>evaluatePostWidderFormula</name></member>
-    <member refid="_marmot_kelvin_chain_8h_1a7f1993c99a33ecb172e5aa5c300d6534" kind="function"><name>approximateZerothCompliance</name></member>
-    <member refid="_marmot_kelvin_chain_8h_1ad99d730bb5bebbbb29b17a4b5e3b5594" kind="function"><name>computeElasticModuli</name></member>
+    <member refid="_marmot_kelvin_chain_8h_1ae18f80c42d0189ba69901ad667dd066a" kind="function"><name>evaluatePostWidderFormula</name></member>
+    <member refid="_marmot_kelvin_chain_8h_1aff5d31272797f9c3eba78f697b13aced" kind="function"><name>approximateZerothCompliance</name></member>
+    <member refid="_marmot_kelvin_chain_8h_1a98a572be4317f383fc9a7cf56fd25bb3" kind="function"><name>computeElasticModuli</name></member>
     <member refid="_marmot_kelvin_chain_8h_1a346d4645273cbeca4695f8b94214ff9c" kind="function"><name>generateRetardationTimes</name></member>
     <member refid="_marmot_kelvin_chain_8h_1a2969c1a3f2a3e325717ef4e5962513ba" kind="function"><name>updateStateVarMatrix</name></member>
     <member refid="_marmot_kelvin_chain_8h_1ae3592e2410b7e002f60ecd0c6af5f338" kind="function"><name>evaluateKelvinChain</name></member>
@@ -616,8 +665,8 @@
     <member refid="_marmot_wiechert_8h_1a476fa861d663094d5486fd3bbf920e68" kind="typedef"><name>mapProperties</name></member>
     <member refid="_marmot_wiechert_8h_1a85bb8d29b93776c133601e9456e15031" kind="typedef"><name>StateVarMatrix</name></member>
     <member refid="_marmot_wiechert_8h_1aa4c2b136bba3307fe535cb01d387b324" kind="typedef"><name>mapStateVarMatrix</name></member>
-    <member refid="_marmot_wiechert_8h_1aac135485ad2879bdc4c1da97fba5cd2b" kind="function"><name>evaluatePostWidderFormula</name></member>
-    <member refid="_marmot_wiechert_8h_1a31e07d2c5576be3efa1ed7a4233b4f9c" kind="function"><name>computeElasticModuli</name></member>
+    <member refid="_marmot_wiechert_8h_1a6954c1b289cd8c8ebba55321922e79b8" kind="function"><name>evaluatePostWidderFormula</name></member>
+    <member refid="_marmot_wiechert_8h_1a2aac5893127d1592843e526f5c01d37f" kind="function"><name>computeElasticModuli</name></member>
     <member refid="_marmot_wiechert_8h_1a4b0ac5c4236dcf66bf761a55bd2a2023" kind="function"><name>generateRelaxationTimes</name></member>
     <member refid="_marmot_wiechert_8h_1a4c1b978973063aaa7658911f5dcd7b87" kind="function"><name>updateStateVarMatrix</name></member>
     <member refid="_marmot_wiechert_8h_1a4091dc204de492104c927d30402ea717" kind="function"><name>evaluateWiechert</name></member>
@@ -680,10 +729,10 @@
   </compound>
   <compound refid="namespace_marmot_1_1_testing" kind="namespace"><name>Marmot::Testing</name>
     <member refid="_marmot_testing_8h_1a0fd6d75987f47297f37a92bdc698fb04" kind="function"><name>checkIfEqual</name></member>
-    <member refid="_marmot_testing_8h_1abc0bb108985d93862de52d8efb07d457" kind="function"><name>checkIfEqual</name></member>
+    <member refid="_marmot_testing_8h_1a0787e00e9d44a4b4d289e2d1a748db29" kind="function"><name>checkIfEqual</name></member>
     <member refid="_marmot_testing_8h_1a536c090df341abb53026544c6ba29a80" kind="function"><name>checkIfEqual</name></member>
     <member refid="_marmot_testing_8h_1a87715a3d2e074a8043020ceaffc9e82e" kind="function"><name>getString</name></member>
-    <member refid="_marmot_testing_8h_1a0483b94b58257122784697c6492627f8" kind="function"><name>getString</name></member>
+    <member refid="_marmot_testing_8h_1a756825e3caae549b38afab4f280511ec" kind="function"><name>getString</name></member>
     <member refid="_marmot_testing_8h_1ae8532780a87a911bd99a477fe5e8c812" kind="function"><name>checkIfEqual</name></member>
     <member refid="_marmot_testing_8h_1aa9631a49d5e76b29696611bf3ed21ceb" kind="function"><name>checkIfEqual</name></member>
     <member refid="_marmot_testing_8h_1a2650f599f03fc8c503c969366b1b5812" kind="function"><name>checkIfEqual</name></member>
@@ -704,6 +753,10 @@
   </compound>
   <compound refid="_hughes_winget_8h" kind="file"><name>HughesWinget.h</name>
   </compound>
+  <compound refid="_marmot_bond_slip_law_8h" kind="file"><name>MarmotBondSlipLaw.h</name>
+  </compound>
+  <compound refid="_marmot_bond_slip_law_factory_8h" kind="file"><name>MarmotBondSlipLawFactory.h</name>
+  </compound>
   <compound refid="_marmot_elasticity_8h" kind="file"><name>MarmotElasticity.h</name>
   </compound>
   <compound refid="_marmot_geostatic_stress_8h" kind="file"><name>MarmotGeostaticStress.h</name>
@@ -723,6 +776,8 @@
   <compound refid="_marmot_material_hypo_elastic_8h" kind="file"><name>MarmotMaterialHypoElastic.h</name>
   </compound>
   <compound refid="_marmot_material_hypo_elastic_a_d_8h" kind="file"><name>MarmotMaterialHypoElasticAD.h</name>
+  </compound>
+  <compound refid="_marmot_material_hypo_elastic_energy_tangents_8h" kind="file"><name>MarmotMaterialHypoElasticEnergyTangents.h</name>
   </compound>
   <compound refid="_marmot_material_hypo_elastic_factory_8h" kind="file"><name>MarmotMaterialHypoElasticFactory.h</name>
   </compound>

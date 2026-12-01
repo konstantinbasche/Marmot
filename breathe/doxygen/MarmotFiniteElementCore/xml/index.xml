@@ -2,6 +2,7 @@
 <doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.18.0" xml:lang="en-US">
   <compound refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element" kind="class"><name>Marmot::Discretizations::Elements::BoundaryElement</name>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a54b638b229bf64d6ddbd19c643ab24ec" kind="variable"><name>nDim</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1ae477243ccdec2f9caf5cdcb4842a67a3" kind="variable"><name>axisymmetric</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a4a3dadd9ee59df86786e0cfd82d808ba" kind="variable"><name>boundaryShape</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a9a146ab02b4645585327b2dcec9dac61" kind="variable"><name>nNodes</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a4383f15e9298c1dd3510b814ba5da71c" kind="variable"><name>nParentCoordinates</name></member>
@@ -9,7 +10,7 @@
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a48f7da83b1533266e32e9c8045da92d8" kind="variable"><name>mapBoundaryToParentScalar</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1ac6f58b0d66db5af8eba4ae1d28816ad5" kind="variable"><name>mapBoundaryToParentVectorial</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a5a9d3964011899492bb19bbfdec6e49a" kind="variable"><name>coordinates</name></member>
-    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a769980c00677bf956e02981c3a009a40" kind="function"><name>BoundaryElement</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a1350aca5001afd981703c1e77ce783b2" kind="function"><name>BoundaryElement</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a7bc31a8475392dad18416bf8625f2472" kind="function"><name>computeScalarLoadVector</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1a111d60ec628cfcb224571cbf34e7bcb2" kind="function"><name>computeDScalarLoadVector_dCoordinates</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1abc027b63598e4b76987d1350b7918701" kind="function"><name>computeSurfaceNormalVectorialLoadVector</name></member>
@@ -26,6 +27,7 @@
   </compound>
   <compound refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1_1_boundary_element_quadrature_point" kind="struct"><name>Marmot::Discretizations::Elements::BoundaryElement::BoundaryElementQuadraturePoint</name>
     <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1_1_boundary_element_quadrature_point_1af069b69ed91f8ca0b177e2ff7170e93e" kind="variable"><name>weight</name></member>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1_1_boundary_element_quadrature_point_1a69bccadf5752237f1727c61a2a7a702c" kind="variable"><name>ringFactor</name></member>
     <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1_1_boundary_element_quadrature_point_1ac25f32cc47217118f2d12826ddf2824e" kind="variable"><name>JxW</name></member>
     <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1_1_boundary_element_quadrature_point_1a35c01f3c6ad1519cae9b4dae06b3739a" kind="variable"><name>xi</name></member>
     <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element_1_1_boundary_element_quadrature_point_1a9630414fc4d5ee1c4ca56a496ee3d902" kind="variable"><name>N</name></member>
@@ -78,11 +80,12 @@
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1ae84ee04baeb50229586f722aa504a7b7" kind="function"><name>computeConsistentInertia</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1ac40288c7385c42d103255fc8240de127" kind="function"><name>computeCriticalTimeStepForExplicitDynamics</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1a61b2edabfd86134bf4b713aed93a181d" kind="function"><name>computeInternalEnergy</name></member>
-    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1aa0d140252f5a10212ce7031cbcbf2eea" kind="function"><name>getStateView</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1af71e7c076187bbf2db6a641a7def0da8" kind="function"><name>getStateView</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1a3005393ec0463bac458b2e8df1cf784a" kind="function"><name>getCoordinatesAtCenter</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1a6ed9e23e38098ed9ed5b8dd34ea1b62b" kind="function"><name>getCoordinatesAtQuadraturePoints</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1adf8e3df3922a0bc589b07379c2bc4383" kind="function"><name>getNumberOfQuadraturePoints</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1a80dc7db8ea59796b187b752075019a0a" kind="function"><name>computeLumpedDamping</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_1a89c59216a3ee6b4805e31c8b2adf2eda" kind="function"><name>getStateViewAtQuadraturePoint</name></member>
   </compound>
   <compound refid="class_marmot_1_1_registry_1_1_element_factory" kind="class"><name>Marmot::Registry::ElementFactory</name>
     <member refid="class_marmot_1_1_registry_1_1_element_factory_1af0757f08b06762cbd64e7a371221ca6b" kind="typedef"><name>elementFactoryFunction</name></member>
@@ -129,10 +132,22 @@
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1a4126fe758e00375bf9ddb2a12cd32a7c" kind="function"><name>setInitialConditions</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1a094fa20776d6c155d75fb7c34e7bbe1d" kind="function"><name>computeDistributedLoad</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1ae1dc2869dff84e93a74d935961646513" kind="function"><name>computeBodyForce</name></member>
-    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1aa0ec6f747dd5b7d964e158d1974910cd" kind="function"><name>getStateView</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1a8dd3b488be403d11e18743072917c394" kind="function"><name>getCoordinatesAtCenter</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1a7f817819605f4de472872b14dd2b73bb" kind="function"><name>getCoordinatesAtQuadraturePoints</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1af5b0ec987d1b18060c17bd0ef5d4633d" kind="function"><name>getNumberOfQuadraturePoints</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper_1a1365ff1c3b624f9650c33da9360da45e" kind="function"><name>getStateViewAtQuadraturePoint</name></member>
+  </compound>
+  <compound refid="struct_marmot_1_1_testing_1_1_element_under_test" kind="struct"><name>Marmot::Testing::ElementUnderTest</name>
+    <member refid="struct_marmot_1_1_testing_1_1_element_under_test_1ae0c00cb05d7d5cf414cff6d12de57155" kind="variable"><name>element</name></member>
+    <member refid="struct_marmot_1_1_testing_1_1_element_under_test_1a09e3476aab5e67afed5cb3607e6c09e8" kind="variable"><name>coordinates</name></member>
+    <member refid="struct_marmot_1_1_testing_1_1_element_under_test_1a4eca9cdd43bf166bf1691ed88d823d50" kind="variable"><name>properties</name></member>
+    <member refid="struct_marmot_1_1_testing_1_1_element_under_test_1a1edee00e5cdcdb06269f589a67c5ff22" kind="variable"><name>materialProperties</name></member>
+    <member refid="struct_marmot_1_1_testing_1_1_element_under_test_1a120106ac98cf75987473fe47b83b9579" kind="variable"><name>stateVars</name></member>
+    <member refid="struct_marmot_1_1_testing_1_1_element_under_test_1a899b78c755c6288e2de6074a4850de9d" kind="function"><name>ElementUnderTest</name></member>
+  </compound>
+  <compound refid="class_marmot_1_1_discretizations_1_1_elements_1_1_energy_gradient_provider" kind="class"><name>Marmot::Discretizations::Elements::EnergyGradientProvider</name>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_energy_gradient_provider_1ab06d58c70eae5221c4b2c0bcc16d784c" kind="function"><name>~EnergyGradientProvider</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_energy_gradient_provider_1a3cc110104d988ee3cf71dc75652c573f" kind="function"><name>assignEnergyGradientOutput</name></member>
   </compound>
   <compound refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element" kind="class"><name>Marmot::Discretizations::Elements::GeometryElement</name>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1ae8e5c54a1b64c814bd2be9a09e9222c8" kind="typedef"><name>XiSized</name></member>
@@ -144,8 +159,10 @@
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a113fb932e7b1451b34aa699e10b73105" kind="typedef"><name>BSized</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a3033c18e1c32696112a04a1fb7f8494f" kind="typedef"><name>BSizedAxisymmetric</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a93ce1a92bd93b1db390364cbe6a720fa" kind="variable"><name>voigtSize</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a993b48598847c5447de05c680102574d" kind="variable"><name>shape</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a95d9f43eb12fabeb058de3e13a3fb077" kind="variable"><name>referenceDomain</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1af522b72ea69ef8334fe6594fe0f07d12" kind="variable"><name>interpolationOrder</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1adba7c9e6cc02bb1127417c1f5d6ac1af" kind="variable"><name>coordinates</name></member>
-    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a60fc68567572de9e6d88d6bc310cb994" kind="variable"><name>shape</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1acd62cb4576b16aa8a77951e5c64cd478" kind="function"><name>GeometryElement</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a1428c3008b70890ee1e4534201ecbff1" kind="function"><name>getElementShape</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1abf439f8610a089a827f1d9ef4e529140" kind="function"><name>assignNodeCoordinates</name></member>
@@ -159,6 +176,12 @@
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a3f4f327b53b87f4f33e6a2335c4e9245" kind="function"><name>Jacobian</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a584da728cca924b5907555a8751c5ce3" kind="function"><name>dNdX</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aa36b52874889427e3a51e6a152bf49af" kind="function"><name>F</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a5d464c61a5d066a9d40705a646f66c28" kind="function"><name>parentCoordinates</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1acfc5da245990bb15ac1a366f68728965" kind="function"><name>center</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1aa903b0c3cc49ad5b6abebd49ffaaf6eb" kind="function"><name>smallestElementExtentAt</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a366b8fbfd584e375f036904751a919ab" kind="function"><name>referenceCentroid</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a58d8d62d7325ef4556ea2c684da59243" kind="function"><name>isInsideParentDomain</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element_1a9997aa16d56191f734a9b35a99c20378" kind="function"><name>volumeEquivalentLength</name></member>
   </compound>
   <compound refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_interface_element" kind="class"><name>Marmot::Discretizations::Elements::GeometryInterfaceElement</name>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_interface_element_1a895de9964df00e5cb2ecac8fc3063de9" kind="typedef"><name>XiSized</name></member>
@@ -202,6 +225,14 @@
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_interface_element_1a0e53c1b0352134163374b409092328ad" kind="function"><name>evaluateAt</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_interface_element_1ac86940cdf774ccd2f72381f9881bdc24" kind="function"><name>getInterfaceElementShape</name></member>
   </compound>
+  <compound refid="class_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1_1_isotropic_elastic_stiffness_bound" kind="class"><name>Marmot::Discretizations::Elements::CriticalTimeStep::IsotropicElasticStiffnessBound</name>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1_1_isotropic_elastic_stiffness_bound_1a0650622679f19fe27e37b9290ab25c1b" kind="variable"><name>lambdaOperator</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1_1_isotropic_elastic_stiffness_bound_1a95020610239325d64b6193a1cccc9834" kind="variable"><name>muOperator</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1_1_isotropic_elastic_stiffness_bound_1adaf113b835f29dfbde76654408776b3e" kind="function"><name>IsotropicElasticStiffnessBound</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1_1_isotropic_elastic_stiffness_bound_1ade1a8204633069751927360d79b653ad" kind="function"><name>addQuadraturePoint</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1_1_isotropic_elastic_stiffness_bound_1ac18e8a47d57fd162e5a80bc12db44fb3" kind="function"><name>criticalTimeStep</name></member>
+    <member refid="class_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1_1_isotropic_elastic_stiffness_bound_1a6b9fffc346c79f5baad3551dc921daac" kind="function"><name>largestEigenvalue</name></member>
+  </compound>
   <compound refid="class_marmot_1_1_discretizations_1_1_material_section" kind="struct"><name>Marmot::Discretizations::MaterialSection</name>
     <member refid="class_marmot_1_1_discretizations_1_1_material_section_1ad76fce105997b5f27e784e5b9df435c4" kind="variable"><name>materialName</name></member>
     <member refid="class_marmot_1_1_discretizations_1_1_material_section_1a7015aa4ccd63061a1c1018bc5888880a" kind="variable"><name>materialProperties</name></member>
@@ -227,6 +258,17 @@
     <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_point_info_1ae709f3a67d6a6f355ddfb299f571ed3e" kind="variable"><name>xi</name></member>
     <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_point_info_1ab451d32e0131afbf5048fa3ecc9a9742" kind="variable"><name>weight</name></member>
   </compound>
+  <compound refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule" kind="struct"><name>Marmot::Discretizations::Elements::Quadrature::QuadratureRule</name>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_1ab913c089d817c6f1d8c3755863350af1" kind="variable"><name>family</name></member>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_1a8c19c397c9f5766c7521cf79f2c4f857" kind="variable"><name>degreeOfExactness</name></member>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_1a87867d667ddca66688ae4733739e2a43" kind="function"><name>operator==</name></member>
+  </compound>
+  <compound refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_data" kind="struct"><name>Marmot::Discretizations::Elements::Quadrature::QuadratureRuleData</name>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_data_1a046290f2c0de942242937fa31cb53880" kind="variable"><name>domain</name></member>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_data_1a2e3d9b8870f89039be1206ac833b0917" kind="variable"><name>family</name></member>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_data_1abb2bedb8ac8ef95828707d065acb7362" kind="variable"><name>degreeOfExactness</name></member>
+    <member refid="struct_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_quadrature_rule_data_1a2e25857975ce0df8290f54bfd3f0c2e4" kind="variable"><name>points</name></member>
+  </compound>
   <compound refid="namespace_marmot" kind="namespace"><name>Marmot</name>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations" kind="namespace"><name>Marmot::Discretizations</name>
@@ -235,6 +277,7 @@
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kind="enum"><name>ElementShapes</name></member>
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78da1f6416415f77d673ba51042ec1baf81a" kind="enumvalue"><name>Bar2</name></member>
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78da33e7ea18677b5dfda2d4df095bdeb617" kind="enumvalue"><name>Bar3</name></member>
+    <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78dac07a88b2ffcd56dc4e061e8fca43bb38" kind="enumvalue"><name>Tri3</name></member>
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78da70c9ce7e668ebd139d178d3d4e86fbba" kind="enumvalue"><name>Quad4</name></member>
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78daa097d47e5885d89579cc3a648260cfb9" kind="enumvalue"><name>Quad8</name></member>
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78da1b215d42f939c3ed62c62b3018360350" kind="enumvalue"><name>Quad9</name></member>
@@ -245,14 +288,26 @@
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78da411cdcc5ae137d10f0823f5aab2a24cd" kind="enumvalue"><name>Hexa20</name></member>
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78dacdaecf236724a72a5815be6fb1e0c82b" kind="enumvalue"><name>Hexa27</name></member>
     <member refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78da57fb180eaa3ccc779fad9635182b17b2" kind="enumvalue"><name>Hexa64</name></member>
-    <member refid="_marmot_finite_element_8h_1a4c2217bb190e17d97dcd97e5318ab45b" kind="function"><name>getElementShapeByMetric</name></member>
+    <member refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" kind="enum"><name>ReferenceDomain</name></member>
+    <member refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037a4803e6b9e63dabf04de980788d6a13c4" kind="enumvalue"><name>Line</name></member>
+    <member refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037a5e5500cb2b82eb72d550de644bd1b64b" kind="enumvalue"><name>Triangle</name></member>
+    <member refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037ab1aa854f21a681be6412a6df6340ab00" kind="enumvalue"><name>Quadrilateral</name></member>
+    <member refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037ae029cf63d8d01a489974f9289b50dc80" kind="enumvalue"><name>Tetrahedron</name></member>
+    <member refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037a9f9ee7eff41b83c79fb8cce4168c5af6" kind="enumvalue"><name>Hexahedron</name></member>
+    <member refid="_marmot_dof_layout_tools_8h_1a98c08d5215757d34e1f1512070231093" kind="function"><name>makeNodeFieldLayout</name></member>
+    <member refid="_marmot_dof_layout_tools_8h_1a804b8a9246613f1b61b2d79200c0f01d" kind="function"><name>makeBlockedLayoutPermutationPattern</name></member>
+    <member refid="_marmot_finite_element_8h_1ada5e3207066d4cafb1c0deeeb7eadaa7" kind="function"><name>getElementShapeByMetric</name></member>
+    <member refid="_marmot_finite_element_8h_1af4723cb90e4a3659f8a8fe0e3e8c546a" kind="function"><name>getReferenceDomain</name></member>
+    <member refid="_marmot_finite_element_8h_1afc5444ef06b176eeeaef534ac63947a6" kind="function"><name>getNumberOfCornerNodes</name></member>
+    <member refid="_marmot_finite_element_8h_1a9f90e571c4a9aa9ae7998cd96cfe33ec" kind="function"><name>getInterpolationOrder</name></member>
+    <member refid="_marmot_finite_element_8h_1a0cbecf044f3edd4f51ac0d1356b44c92" kind="function"><name>isSimplex</name></member>
+    <member refid="_marmot_finite_element_8h_1a84f7a732379ec65262c588d5011c3d81" kind="function"><name>getReferenceMeasure</name></member>
+    <member refid="_marmot_finite_element_8h_1a5d182befaee43f18a1b9b509be18ccb6" kind="function"><name>getReferenceCentroidCoordinate</name></member>
     <member refid="_marmot_finite_element_8h_1acb650496b98651c0a532e189c54f1acb" kind="function"><name>NB</name></member>
     <member refid="_marmot_finite_element_8h_1aadc18ce31dc8208f8a8c009a5efb4680" kind="function"><name>NB</name></member>
     <member refid="_marmot_finite_element_8h_1af2edfffc9fb728f9cb28cdec52490e6a" kind="function"><name>Jacobian</name></member>
     <member refid="_marmot_finite_element_8h_1a963071c3bb1582ad43dcd54c2152d66c" kind="function"><name>Jacobian</name></member>
     <member refid="_marmot_finite_element_8h_1aa3cdab971a5ca6cf606eb53ecbce0e47" kind="function"><name>expandNodeIndicesToCoordinateIndices</name></member>
-    <member refid="_marmot_dof_layout_tools_8h_1a98c08d5215757d34e1f1512070231093" kind="function"><name>makeNodeFieldLayout</name></member>
-    <member refid="_marmot_dof_layout_tools_8h_1a804b8a9246613f1b61b2d79200c0f01d" kind="function"><name>makeBlockedLayoutPermutationPattern</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_bulk_viscosity" kind="namespace"><name>Marmot::Discretizations::Elements::BulkViscosity</name>
     <member refid="_marmot_bulk_viscosity_8h_1aa32b4d140c18cc5c28c2338868ca9b09" kind="function"><name>degradationFactor</name></member>
@@ -262,6 +317,9 @@
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_consistent_mass" kind="namespace"><name>Marmot::Discretizations::Elements::ConsistentMass</name>
     <member refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_consistent_mass_1a7f625f017805e50a3f5fd8134d19232d" kind="function"><name>integrationRule</name></member>
     <member refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_consistent_mass_1a9d0e05a22c0a0c31e2344ba29d28cc07" kind="function"><name>nearestQuadraturePoint</name></member>
+  </compound>
+  <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step" kind="namespace"><name>Marmot::Discretizations::Elements::CriticalTimeStep</name>
+    <member refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step_1a944a898321a064cf0b8a17499844e8bb" kind="function"><name>pWaveModulusOfQuadraturePoint</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_e_a_s" kind="namespace"><name>Marmot::Discretizations::Elements::EAS</name>
     <member refid="_marmot_enhanced_assumed_strain_8h_1aeb8c09af8fe44b119e8b83d3f0769899" kind="enum"><name>EASType</name></member>
@@ -276,39 +334,30 @@
     <member refid="_marmot_enhanced_assumed_strain_8h_1a93500e70f7207800ac09455a70b2b54a" kind="function"><name>EASInterpolation</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_mass_lumping" kind="namespace"><name>Marmot::Discretizations::Elements::MassLumping</name>
+    <member refid="_marmot_mass_lumping_8h_1a9c4f1ff6593e33bb081458f1ed1fc197" kind="function"><name>nLinearNodes</name></member>
     <member refid="_marmot_mass_lumping_8h_1a61aea4a3753f3cd38f9851545af41547" kind="function"><name>manifoldBlendWeight</name></member>
-    <member refid="_marmot_mass_lumping_8h_1a8bfa3c0532ac554105d008afa0d36964" kind="function"><name>manifoldMassFractions</name></member>
-    <member refid="_marmot_mass_lumping_8h_1a1d4a1407f4b89eae150b4180321204c0" kind="function"><name>timeStepFactorFromMassDistribution</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_quadrature" kind="namespace"><name>Marmot::Discretizations::Elements::Quadrature</name>
-    <member refid="_marmot_finite_element_8h_1a5031e1370199822a68e4285ca78be9c8" kind="enum"><name>IntegrationTypes</name></member>
-    <member refid="_marmot_finite_element_8h_1a5031e1370199822a68e4285ca78be9c8a4464f5397345c9e5f47bf659d5e6815a" kind="enumvalue"><name>FullIntegration</name></member>
-    <member refid="_marmot_finite_element_8h_1a5031e1370199822a68e4285ca78be9c8a8331e761157e4aaa6f62360feb2bff7f" kind="enumvalue"><name>ReducedIntegration</name></member>
-    <member refid="_marmot_finite_element_8h_1a41d94b6e85c60f85f1d7e3138ed5a940" kind="variable"><name>gp2</name></member>
-    <member refid="_marmot_finite_element_8h_1a57dd3d5ab8b99ce2cced367a3aadfdae" kind="variable"><name>gp3</name></member>
-    <member refid="_marmot_finite_element_8h_1a0e2f2cc1ae0d83397e987232e7d6a82a" kind="function"><name>getGaussPointInfo</name></member>
-    <member refid="_marmot_finite_element_8h_1ad194b8128b2efcf06fc860945e6b0ce0" kind="function"><name>getNumGaussPoints</name></member>
+    <member refid="_marmot_finite_element_8h_1a4c73d9802409b4c1689dcf1943c8694b" kind="enum"><name>QuadratureFamily</name></member>
+    <member refid="_marmot_finite_element_8h_1a4c73d9802409b4c1689dcf1943c8694baedc41fb7bf8bdac012523d1bcd949a4f" kind="enumvalue"><name>Gauss</name></member>
+    <member refid="_marmot_finite_element_8h_1a4c73d9802409b4c1689dcf1943c8694baa96016246f4f1e3b5470d19bae942579" kind="enumvalue"><name>NewtonCotes</name></member>
+    <member refid="_marmot_finite_element_8h_1a4c73d9802409b4c1689dcf1943c8694ba8d79a6cd40b3cc60da789f4c167526b9" kind="enumvalue"><name>GaussLobatto</name></member>
+    <member refid="_marmot_finite_element_8h_1a9400325d3d210b4a464b576a6d7bf8a5" kind="function"><name>quadratureRules</name></member>
+    <member refid="_marmot_finite_element_8h_1aa11069fdccac8dac9a18b05f42996f29" kind="function"><name>gaussExactToDegree</name></member>
+    <member refid="_marmot_finite_element_8h_1a02dd46aedcc17d55bd77b718e73dc365" kind="function"><name>newtonCotesExactToDegree</name></member>
+    <member refid="_marmot_finite_element_8h_1a8ad0dfe0f6369af4fc3c42f613027e9f" kind="function"><name>gaussLobattoExactToDegree</name></member>
+    <member refid="_marmot_finite_element_8h_1a19945e9a4ca3fe5cdd84aa2ce56af67f" kind="function"><name>getQuadraturePoints</name></member>
+    <member refid="_marmot_finite_element_8h_1a2e98afe11b4aaf32e9ca67484403d975" kind="function"><name>getQuadraturePoints</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_spatial1_d" kind="namespace"><name>Marmot::Discretizations::Elements::Quadrature::Spatial1D</name>
     <member refid="_marmot_finite_element_8h_1a543ab7a5e7f74942ef64eb5e6be67a8e" kind="variable"><name>nDim</name></member>
-    <member refid="_marmot_finite_element_8h_1ae0828a6bd1528206c3c878578d7d8052" kind="variable"><name>gaussPointList1</name></member>
-    <member refid="_marmot_finite_element_8h_1aeb65a23a501a238469f0db5c10d20adf" kind="variable"><name>gaussPointList2</name></member>
-    <member refid="_marmot_finite_element_8h_1a45afcdf75472962ec9605ecee9ca2344" kind="variable"><name>gaussPointList3</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_spatial2_d" kind="namespace"><name>Marmot::Discretizations::Elements::Quadrature::Spatial2D</name>
     <member refid="_marmot_finite_element_8h_1ae921a71f05085fde99bdd257dbf758c8" kind="variable"><name>nDim</name></member>
-    <member refid="_marmot_finite_element_8h_1a690f8a2971dc026503a2bed1e40156fc" kind="variable"><name>gaussPointList1x1</name></member>
-    <member refid="_marmot_finite_element_8h_1a842ec8da1d41c5553d6d2aa17a792fbb" kind="variable"><name>gaussPointList2x2</name></member>
-    <member refid="_marmot_finite_element_8h_1a177b286360e3a86f187d7a26a97ff598" kind="variable"><name>gaussPointList3x3</name></member>
     <member refid="_marmot_finite_element_8h_1a2576e07ff8f8e40551c90e35f79637a8" kind="function"><name>modifyCharElemLengthAbaqusLike</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_quadrature_1_1_spatial3_d" kind="namespace"><name>Marmot::Discretizations::Elements::Quadrature::Spatial3D</name>
     <member refid="_marmot_finite_element_8h_1a9dfdcfc3e9389f0d902d6ad0d99f3943" kind="variable"><name>nDim</name></member>
-    <member refid="_marmot_finite_element_8h_1a4cf05a580dd3dc4415e47c78eaf6b033" kind="variable"><name>gaussPointList1x1x1</name></member>
-    <member refid="_marmot_finite_element_8h_1a4609c06f1d5b130e46eb69df189c9f0f" kind="variable"><name>gaussPointListTetra4</name></member>
-    <member refid="_marmot_finite_element_8h_1a03aa69c52b0e3ade2f02786d04303e99" kind="variable"><name>gaussPointListTetra10</name></member>
-    <member refid="_marmot_finite_element_8h_1a967b42f2541e37b5a0bb49da3ea353c5" kind="variable"><name>gaussPointList2x2x2</name></member>
-    <member refid="_marmot_finite_element_8h_1af4c8a4ead875386b5cfaf6ae26469660" kind="variable"><name>gaussPointList3x3x3</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_small_strain" kind="namespace"><name>Marmot::Discretizations::Elements::SmallStrain</name>
     <member refid="_marmot_small_strain_kinematics_8h_1a35c07c89b450d37749b5e78c39bdaa7c" kind="typedef"><name>Voigt</name></member>
@@ -323,6 +372,7 @@
     <member refid="_marmot_finite_element_8h_1adf24aecc3bc39e576ba00e506869315a" kind="variable"><name>nNodes</name></member>
     <member refid="_marmot_finite_element_8h_1a3a89b5113efa27bcb2287ec5ac6ee3e8" kind="function"><name>N</name></member>
     <member refid="_marmot_finite_element_8h_1a24f1fd55196dc58688af0eb0a50ad8b4" kind="function"><name>dNdXi</name></member>
+    <member refid="_marmot_finite_element_8h_1ac4a59485bfacbb0e5759e55eef8a201e" kind="function"><name>d2NdXi2</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_spatial1_d_1_1_bar3" kind="namespace"><name>Marmot::Discretizations::Elements::Spatial1D::Bar3</name>
     <member refid="_marmot_finite_element_8h_1a4c366ed0174083fa3d6f97260cc63856" kind="typedef"><name>NSized</name></member>
@@ -330,6 +380,7 @@
     <member refid="_marmot_finite_element_8h_1a9b1bd9699edd5ee19a2052d2e20573d5" kind="variable"><name>nNodes</name></member>
     <member refid="_marmot_finite_element_8h_1aca69441f31ec1c0a66c9de7f42a9807e" kind="function"><name>N</name></member>
     <member refid="_marmot_finite_element_8h_1a7102ddd4bd651756bdcced8c38787be2" kind="function"><name>dNdXi</name></member>
+    <member refid="_marmot_finite_element_8h_1a20ef86e58cb045c5cc0b54ab02cab52d" kind="function"><name>d2NdXi2</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_spatial2_d" kind="namespace"><name>Marmot::Discretizations::Elements::Spatial2D</name>
     <member refid="_marmot_finite_element_8h_1a5cab07b434d5995c170ab1401609ccad" kind="variable"><name>nDim</name></member>
@@ -339,7 +390,12 @@
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_spatial2_d_1_1_axisymmetric" kind="namespace"><name>Marmot::Discretizations::Elements::Spatial2D::Axisymmetric</name>
     <member refid="_marmot_finite_element_8h_1a759a02da31864400f2363841d4816ba3" kind="variable"><name>voigtSize</name></member>
+    <member refid="_marmot_finite_element_8h_1add885a597ed3a2d9b9a93e0d025cf4fd" kind="variable"><name>axisTolerance</name></member>
+    <member refid="_marmot_finite_element_8h_1ac25b14e5334b3c7d2fef10bba888c57d" kind="function"><name>BFromPlanarB</name></member>
     <member refid="_marmot_finite_element_8h_1af287147dc753792af664c2dbfc6cd880" kind="function"><name>B</name></member>
+    <member refid="_marmot_finite_element_8h_1a03397ef98a30c8429d25ca9ffb8c23a7" kind="function"><name>checkNodesAreInTheMeridianHalfPlane</name></member>
+    <member refid="_marmot_finite_element_8h_1a519cc4e0f7a5cc5fdbb4b72554e4113b" kind="function"><name>checkRadiusOfQuadraturePoint</name></member>
+    <member refid="_marmot_finite_element_8h_1abbaa6f6118e7567e14d040c6b6af46e2" kind="function"><name>sectionTangent</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_spatial2_d_1_1_quad4" kind="namespace"><name>Marmot::Discretizations::Elements::Spatial2D::Quad4</name>
     <member refid="_marmot_finite_element_8h_1a60be44ddc73fdf579824b21023f2f7ec" kind="typedef"><name>CoordinateSized</name></member>
@@ -358,6 +414,15 @@
     <member refid="_marmot_finite_element_8h_1ae1168b9d15513615864241d0fc8bd461" kind="function"><name>N</name></member>
     <member refid="_marmot_finite_element_8h_1a2b16ec838bd21644d68181521961de56" kind="function"><name>dNdXi</name></member>
     <member refid="_marmot_finite_element_8h_1ac509d30b23d91e67af159eb4435ddc68" kind="function"><name>getBoundaryElementIndices</name></member>
+  </compound>
+  <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_spatial2_d_1_1_tri3" kind="namespace"><name>Marmot::Discretizations::Elements::Spatial2D::Tri3</name>
+    <member refid="_marmot_finite_element_8h_1a7d9d36799a892591de4dd717506bce4d" kind="typedef"><name>CoordinateSized</name></member>
+    <member refid="_marmot_finite_element_8h_1a6e79f189f134139aa4ba8426f022a676" kind="typedef"><name>NSized</name></member>
+    <member refid="_marmot_finite_element_8h_1a5e83bbf929805c077513844d39c44135" kind="typedef"><name>dNdXiSized</name></member>
+    <member refid="_marmot_finite_element_8h_1a4c25d364e4cbe085428a369bd7b7584b" kind="variable"><name>nNodes</name></member>
+    <member refid="_marmot_finite_element_8h_1a319ce5ef7ef9da5fdc5370e0c673ebbf" kind="function"><name>N</name></member>
+    <member refid="_marmot_finite_element_8h_1a81c3042d65357e49c1489ab348a7f908" kind="function"><name>dNdXi</name></member>
+    <member refid="_marmot_finite_element_8h_1a835d15c974cd27597c5760b8efd378f7" kind="function"><name>getBoundaryElementIndices</name></member>
   </compound>
   <compound refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_spatial3_d" kind="namespace"><name>Marmot::Discretizations::Elements::Spatial3D</name>
     <member refid="_marmot_finite_element_8h_1acced8db72ef45a1a0f02f786879986fe" kind="variable"><name>nDim</name></member>
@@ -404,9 +469,15 @@
   </compound>
   <compound refid="namespace_marmot_1_1_registry" kind="namespace"><name>Marmot::Registry</name>
   </compound>
+  <compound refid="namespace_marmot_1_1_testing" kind="namespace"><name>Marmot::Testing</name>
+    <member refid="namespace_marmot_1_1_testing_1ac5430213505583456a1421f6e56be398" kind="function"><name>unitElementCoordinates</name></member>
+    <member refid="namespace_marmot_1_1_testing_1a4495f0eaec44f17c05b0bd2e3aec3022" kind="function"><name>exactCriticalTimeStepOfTheElement</name></member>
+  </compound>
   <compound refid="_marmot_bulk_viscosity_8h" kind="file"><name>MarmotBulkViscosity.h</name>
   </compound>
   <compound refid="_marmot_consistent_mass_8h" kind="file"><name>MarmotConsistentMass.h</name>
+  </compound>
+  <compound refid="_marmot_critical_time_step_8h" kind="file"><name>MarmotCriticalTimeStep.h</name>
   </compound>
   <compound refid="_marmot_dof_layout_tools_8h" kind="file"><name>MarmotDofLayoutTools.h</name>
   </compound>
@@ -415,6 +486,10 @@
   <compound refid="_marmot_element_factory_8h" kind="file"><name>MarmotElementFactory.h</name>
   </compound>
   <compound refid="_marmot_element_property_8h" kind="file"><name>MarmotElementProperty.h</name>
+  </compound>
+  <compound refid="_marmot_element_testing_8h" kind="file"><name>MarmotElementTesting.h</name>
+  </compound>
+  <compound refid="_marmot_energy_gradient_provider_8h" kind="file"><name>MarmotEnergyGradientProvider.h</name>
   </compound>
   <compound refid="_marmot_enhanced_assumed_strain_8h" kind="file"><name>MarmotEnhancedAssumedStrain.h</name>
   </compound>
@@ -429,6 +504,8 @@
   <compound refid="_marmot_mass_lumping_8h" kind="file"><name>MarmotMassLumping.h</name>
   </compound>
   <compound refid="_marmot_small_strain_kinematics_8h" kind="file"><name>MarmotSmallStrainKinematics.h</name>
+  </compound>
+  <compound refid="deprecated" kind="page"><name>deprecated</name>
   </compound>
   <compound refid="dir_6d4da112a1331882b0b6514a341190a0" kind="dir"><name>/home/runner/work/Marmot/Marmot/modules/core</name>
   </compound>

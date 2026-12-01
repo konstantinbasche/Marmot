@@ -23,7 +23,7 @@
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="Hughes-Winget wrapper" href="hugheswinget.html" />
+    <link rel="next" title="Rankine softening plasticity model" href="rankinesofteningplasticity.html" />
     <link rel="prev" title="Von Mises model" href="vonmises.html" /> 
 </head>
 
@@ -53,11 +53,12 @@
 <li class="toctree-l1"><a class="reference internal" href="../python_bindings.html">Python Bindings</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../features.html">Features</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="voigtnotation.html">Voigt Notation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="automaticdifferentiation.html">Automatic Differentiation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="solvers.html">Solvers</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="materials.html">Material models</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="at2phasefield.html">AT2 Phase Field Fracture</a></li>
 <li class="toctree-l3"><a class="reference internal" href="b4.html">B4 model</a></li>
-<li class="toctree-l3"><a class="reference internal" href="compressibleneohooke.html">Compressible Neo Hooke model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="compressiblehyperelasticity.html">Compressible hyperelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="adcompressibleneohooke.html">Compressible Neo Hooke model (Automatic Differentiation)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="compressiblefinitestrainlinearviscoelasticity.html">Compressible Finite-Strain Linear Viscoelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="finitestrainisotropicbiotviscoelasticity.html">Finite-Strain Isotropic Biot Viscoelasticity</a></li>
@@ -77,10 +78,16 @@
 <li class="toctree-l4"><a class="reference internal" href="#implementation">Implementation</a></li>
 </ul>
 </li>
+<li class="toctree-l3"><a class="reference internal" href="rankinesofteningplasticity.html">Rankine softening plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinedamageplasticity.html">Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientdamageplasticity.html">Gradient-enhanced Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientsofteningplasticity.html">Gradient-enhanced Rankine softening plasticity model</a></li>
 <li class="toctree-l3"><a class="reference internal" href="hugheswinget.html">Hughes-Winget wrapper</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedhugheswinget.html">Gradient-enhanced Hughes-Winget wrapper</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gradientenhancedcorotational.html">Gradient-enhanced corotational wrapper</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedcompressibleneohookedamage.html">Gradient-enhanced compressible Neo-Hooke damage</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedfinitestraindruckerprager.html">Gradient-enhanced finite-strain Drucker-Prager</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bondsliplaws.html">Bond-Slip Laws</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="elements.html">Finite elements</a></li>
@@ -182,6 +189,8 @@
 <section id="implementation">
 <h2>Implementation<a class="headerlink" href="#implementation" title="Link to this heading"></a></h2>
 <p>Implementation follows the <a class="reference internal" href="vonmises.html#vonmisesmodel"><span class="std std-ref">Von Mises model</span></a>, however, automatic differentiation is used to compute the consistent algorithmic tangent operator.</p>
+<p>The return mapping uses the same Newton iteration and the same stopping rule, relative to the trial stress
+(<span class="math notranslate nohighlight">\(|g| \leq 10^{-12}\,\|\boldsymbol{s}^\mathrm{trial}\|\)</span>).</p>
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N6Marmot9Materials10ADVonMisesE">
 <span id="_CPPv3N6Marmot9Materials10ADVonMisesE"></span><span id="_CPPv2N6Marmot9Materials10ADVonMisesE"></span><span id="Marmot::Materials::ADVonMises"></span><span class="target" id="classMarmot_1_1Materials_1_1ADVonMises"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ADVonMises</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/finitestrainmechanicscore.html#_CPPv4N6Marmot9MaterialsE" title="Marmot::Materials"><span class="n"><span class="pre">Materials</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mechanicscore.html#_CPPv4N6Marmot9Materials21MaterialHypoElasticADE" title="Marmot::Materials::MaterialHypoElasticAD"><span class="n"><span class="pre">MaterialHypoElasticAD</span></span></a><a class="headerlink" href="#_CPPv4N6Marmot9Materials10ADVonMisesE" title="Link to this definition"></a><br /></dt>
@@ -286,10 +295,10 @@
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-protected-functions">Protected Functions</p>
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRKN6Marmot4Math11Vector6dualERK8timeInfo">
-<span id="_CPPv3NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRKN6Marmot4Math11Vector6dualERK8timeInfo"></span><span id="_CPPv2NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRKN6Marmot4Math11Vector6dualERK8timeInfo"></span><span id="Marmot::Materials::ADVonMises::computeStressAD__state3DADR.Marmot::Math::Vector6dualCR.timeInfoCRC"></span><span class="target" id="classMarmot_1_1Materials_1_1ADVonMises_1adeb979dc077cd34ac744329ccaa6bcbb"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">computeStressAD</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">state3DAD</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">state</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="../codedocumentation/finiteelementcore.html#_CPPv46Marmot" title="Marmot"><span class="n"><span class="pre">Marmot</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4MathE" title="Marmot::Math"><span class="n"><span class="pre">Math</span></span></a><span class="p"><span class="pre">::</span></span><a class="reference internal" href="../codedocumentation/mathcore.html#_CPPv4N6Marmot4Math11Vector6dualE" title="Marmot::Math::Vector6dual"><span class="n"><span class="pre">Vector6dual</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dStrain</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRKN6Marmot4Math11Vector6dualERK8timeInfo" title="Marmot::Materials::ADVonMises::computeStressAD::timeInfo"><span class="n"><span class="pre">timeInfo</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timeInfo</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRKN6Marmot4Math11Vector6dualERK8timeInfo" title="Link to this definition"></a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRK9Vector6ADRK8timeInfo">
+<span id="_CPPv3NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRK9Vector6ADRK8timeInfo"></span><span id="_CPPv2NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRK9Vector6ADRK8timeInfo"></span><span id="Marmot::Materials::ADVonMises::computeStressAD__state3DADR.Vector6ADCR.timeInfoCRC"></span><span class="target" id="classMarmot_1_1Materials_1_1ADVonMises_1a93e2d3cdb4499b895cb2a9790c635810"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">computeStressAD</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">state3DAD</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">state</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Vector6AD</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">dStrain</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRK9Vector6ADRK8timeInfo" title="Marmot::Materials::ADVonMises::computeStressAD::timeInfo"><span class="n"><span class="pre">timeInfo</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timeInfo</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK6Marmot9Materials10ADVonMises15computeStressADER9state3DADRK9Vector6ADRK8timeInfo" title="Link to this definition"></a><br /></dt>
 <dd><p>Compute the Cauchy stress tensor <span class="math notranslate nohighlight">\(\boldsymbol{\sigma}\)</span> given an increment of the linearized strain tensor <span class="math notranslate nohighlight">\(\Delta\boldsymbol{\varepsilon}\)</span>. </p>
-<p>Dual numbers are used for both the Cauchy stress tensor and the linearized strain increment, such that the algorithmic tangent operator <span class="math notranslate nohighlight">\(\frac{\partial\boldsymbol{\sigma}^{(n+1)}}{\partial\boldsymbol{\varepsilon}^{(n+1)}}\)</span> can be obtained by means of automatic differentiation.</p>
+<p>ADScalar numbers are used for both the Cauchy stress tensor and the linearized strain increment, such that the algorithmic tangent operator <span class="math notranslate nohighlight">\(\frac{\partial\boldsymbol{\sigma}^{(n+1)}}{\partial\boldsymbol{\varepsilon}^{(n+1)}}\)</span> can be obtained by means of automatic differentiation.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -368,8 +377,8 @@
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-static-attributes">Public Static Attributes</p>
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N6Marmot9Materials10ADVonMises9Constants14innerNewtonTolE">
-<span id="_CPPv3N6Marmot9Materials10ADVonMises9Constants14innerNewtonTolE"></span><span id="_CPPv2N6Marmot9Materials10ADVonMises9Constants14innerNewtonTolE"></span><span id="Marmot::Materials::ADVonMises::Constants::innerNewtonTol__double"></span><span class="target" id="structMarmot_1_1Materials_1_1ADVonMises_1_1Constants_1ac6d65e651d62093c59fe572c1c194bdb"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="k"><span class="pre">constexpr</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">innerNewtonTol</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1e-10</span></span><a class="headerlink" href="#_CPPv4N6Marmot9Materials10ADVonMises9Constants14innerNewtonTolE" title="Link to this definition"></a><br /></dt>
-<dd><p>Convergence tolerance for the inner Newton iteration. </p>
+<span id="_CPPv3N6Marmot9Materials10ADVonMises9Constants14innerNewtonTolE"></span><span id="_CPPv2N6Marmot9Materials10ADVonMises9Constants14innerNewtonTolE"></span><span id="Marmot::Materials::ADVonMises::Constants::innerNewtonTol__double"></span><span class="target" id="structMarmot_1_1Materials_1_1ADVonMises_1_1Constants_1ac6d65e651d62093c59fe572c1c194bdb"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="k"><span class="pre">constexpr</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">innerNewtonTol</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1e-12</span></span><a class="headerlink" href="#_CPPv4N6Marmot9Materials10ADVonMises9Constants14innerNewtonTolE" title="Link to this definition"></a><br /></dt>
+<dd><p>Convergence tolerance of the inner Newton iteration on <span class="math notranslate nohighlight">\(g(\Delta\kappa)\)</span>, relative to the norm of the deviatoric trial stress: <span class="math notranslate nohighlight">\(|g| \leq \mathrm{tol}\, \|\boldsymbol{s}^\mathrm{trial}\|\)</span>. <span class="math notranslate nohighlight">\(g\)</span> is a difference of numbers of the size of <span class="math notranslate nohighlight">\(\|\boldsymbol{s}^\mathrm{trial}\|\)</span>, so its round-off is about <span class="math notranslate nohighlight">\(\varepsilon \|\boldsymbol{s}^\mathrm{trial}\|\)</span>; an absolute tolerance cannot be met for large increments. </p>
 </dd></dl>
 
 <dl class="cpp var">
@@ -391,7 +400,7 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="vonmises.html" class="btn btn-neutral float-left" title="Von Mises model" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="hugheswinget.html" class="btn btn-neutral float-right" title="Hughes-Winget wrapper" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="rankinesofteningplasticity.html" class="btn btn-neutral float-right" title="Rankine softening plasticity model" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

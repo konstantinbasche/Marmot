@@ -22,7 +22,7 @@
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Meshfree Approximation" href="meshfreeapproximation.html" />
-    <link rel="prev" title="Explicit dynamics devices" href="explicitdynamicsdevices.html" /> 
+    <link rel="prev" title="Energy gradients" href="energygradients.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -51,6 +51,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../python_bindings.html">Python Bindings</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../features.html">Features</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="voigtnotation.html">Voigt Notation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="automaticdifferentiation.html">Automatic Differentiation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="solvers.html">Solvers</a></li>
 <li class="toctree-l2"><a class="reference internal" href="materials.html">Material models</a></li>
 <li class="toctree-l2"><a class="reference internal" href="elements.html">Finite elements</a></li>
@@ -67,6 +68,7 @@
 <li class="toctree-l4"><a class="reference internal" href="gradientenhancedfinitestrainmaterialpoint.html">Gradient-Enhanced Finite-Strain Material Point</a></li>
 <li class="toctree-l4"><a class="reference internal" href="gradientenhancedfinitestraincell.html">Gradient-Enhanced Finite-Strain Cell</a></li>
 <li class="toctree-l4"><a class="reference internal" href="gradientenhancedfinitestrainparticle.html">Gradient-Enhanced Finite-Strain Particles</a></li>
+<li class="toctree-l4"><a class="reference internal" href="axisymmetricparticles.html">Axisymmetric Particles</a></li>
 </ul>
 </li>
 </ul>
@@ -142,7 +144,7 @@ the reproducing kernel approximation, kernel functions, generic particle impleme
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">particles/</span></code></p></td>
 <td><p>RKPM particles of a formulation, with their integration schemes</p></td>
-<td><p><a class="reference internal" href="displacementparticle.html"><span class="doc">Displacement Particle</span></a>, <a class="reference internal" href="gradientenhancedfinitestrainparticle.html"><span class="doc">Gradient-Enhanced Finite-Strain Particles</span></a></p></td>
+<td><p><a class="reference internal" href="displacementparticle.html"><span class="doc">Displacement Particle</span></a>, <a class="reference internal" href="gradientenhancedfinitestrainparticle.html"><span class="doc">Gradient-Enhanced Finite-Strain Particles</span></a>, <a class="reference internal" href="axisymmetricparticles.html"><span class="doc">Axisymmetric Particles</span></a></p></td>
 </tr>
 </tbody>
 </table>
@@ -150,9 +152,10 @@ the reproducing kernel approximation, kernel functions, generic particle impleme
 <ul class="simple">
 <li><p><strong>Displacement</strong>: finite-strain displacement formulation, for materials of the <code class="docutils literal notranslate"><span class="pre">Marmot::Materials::MaterialFiniteStrain</span></code>
 interface;</p></li>
-<li><p><strong>GradientEnhancedFiniteStrain</strong>: finite-strain displacement formulation coupled to a scalar nonlocal field
-(implicit-gradient regularization), for materials of the <code class="docutils literal notranslate"><span class="pre">Marmot::Materials::MaterialGradientEnhancedFiniteStrain</span></code> interface,
-e.g. <a class="reference internal" href="gradientenhancedcompressibleneohookedamage.html"><span class="doc">Gradient-enhanced compressible Neo-Hooke damage</span></a> and <a class="reference internal" href="gradientenhancedfinitestraindruckerprager.html"><span class="doc">Gradient-enhanced finite-strain Drucker-Prager</span></a>. It is
+<li><p><strong>GradientEnhancedFiniteStrain</strong>: finite-strain displacement formulation coupled to nonlocal fields
+(implicit-gradient regularization), for materials of the <code class="docutils literal notranslate"><span class="pre">Marmot::Materials::MaterialGradientEnhancedFiniteStrain&lt;n&gt;</span></code>
+interface, e.g. <a class="reference internal" href="gradientenhancedcompressibleneohookedamage.html"><span class="doc">Gradient-enhanced compressible Neo-Hooke damage</span></a> and <a class="reference internal" href="gradientenhancedfinitestraindruckerprager.html"><span class="doc">Gradient-enhanced finite-strain Drucker-Prager</span></a>
+(one nonlocal variable) or <code class="docutils literal notranslate"><span class="pre">GM7/COROTATIONAL</span></code> (six, the particles <code class="docutils literal notranslate"><span class="pre">GradientEnhanced6FiniteStrain...</span></code>). It is
 the meshfree counterpart of <a class="reference internal" href="gradientenhancedfinitestraindisplacementelement.html"><span class="doc">Gradient-Enhanced Finite-Strain Displacement Element</span></a>.</p></li>
 </ul>
 </section>
@@ -184,7 +187,7 @@ the meshfree counterpart of <a class="reference internal" href="gradientenhanced
 <tr class="row-odd"><td><p>particle</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">&lt;Formulation&gt;&lt;IntegrationScheme&gt;/&lt;Dimension&gt;/&lt;Shape&gt;</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">GradientEnhancedFiniteStrainSQCNIxNSNI/PlaneStrain/Quad</span></code>, <code class="docutils literal notranslate"><span class="pre">DisplacementSQCNI/3D/Hexa</span></code>,
-<code class="docutils literal notranslate"><span class="pre">Displacement/PlaneStrain/Point</span></code></p></td>
+<code class="docutils literal notranslate"><span class="pre">Displacement/PlaneStrain/Point</span></code>, <code class="docutils literal notranslate"><span class="pre">DisplacementSQCNI/Axisymmetric/Quad</span></code></p></td>
 </tr>
 </tbody>
 </table>
@@ -222,6 +225,7 @@ through <code class="docutils literal notranslate"><span class="pre">MarmotParti
 <li class="toctree-l1"><a class="reference internal" href="gradientenhancedfinitestrainmaterialpoint.html">Gradient-Enhanced Finite-Strain Material Point</a></li>
 <li class="toctree-l1"><a class="reference internal" href="gradientenhancedfinitestraincell.html">Gradient-Enhanced Finite-Strain Cell</a></li>
 <li class="toctree-l1"><a class="reference internal" href="gradientenhancedfinitestrainparticle.html">Gradient-Enhanced Finite-Strain Particles</a></li>
+<li class="toctree-l1"><a class="reference internal" href="axisymmetricparticles.html">Axisymmetric Particles</a></li>
 </ul>
 </div>
 </section>
@@ -231,7 +235,7 @@ through <code class="docutils literal notranslate"><span class="pre">MarmotParti
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="explicitdynamicsdevices.html" class="btn btn-neutral float-left" title="Explicit dynamics devices" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="energygradients.html" class="btn btn-neutral float-left" title="Energy gradients" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="meshfreeapproximation.html" class="btn btn-neutral float-right" title="Meshfree Approximation" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 

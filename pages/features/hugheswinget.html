@@ -24,7 +24,7 @@
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Gradient-enhanced Hughes-Winget wrapper" href="gradientenhancedhugheswinget.html" />
-    <link rel="prev" title="Von Mises model (Automatic Differentiation)" href="advonmises.html" /> 
+    <link rel="prev" title="Gradient-enhanced Rankine softening plasticity model" href="rankinegradientsofteningplasticity.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -53,11 +53,12 @@
 <li class="toctree-l1"><a class="reference internal" href="../python_bindings.html">Python Bindings</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../features.html">Features</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="voigtnotation.html">Voigt Notation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="automaticdifferentiation.html">Automatic Differentiation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="solvers.html">Solvers</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="materials.html">Material models</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="at2phasefield.html">AT2 Phase Field Fracture</a></li>
 <li class="toctree-l3"><a class="reference internal" href="b4.html">B4 model</a></li>
-<li class="toctree-l3"><a class="reference internal" href="compressibleneohooke.html">Compressible Neo Hooke model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="compressiblehyperelasticity.html">Compressible hyperelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="adcompressibleneohooke.html">Compressible Neo Hooke model (Automatic Differentiation)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="compressiblefinitestrainlinearviscoelasticity.html">Compressible Finite-Strain Linear Viscoelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="finitestrainisotropicbiotviscoelasticity.html">Finite-Strain Isotropic Biot Viscoelasticity</a></li>
@@ -73,6 +74,10 @@
 <li class="toctree-l3"><a class="reference internal" href="gm7.html">Gradient-enhanced microplane model M7 (GM7)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vonmises.html">Von Mises model</a></li>
 <li class="toctree-l3"><a class="reference internal" href="advonmises.html">Von Mises model (Automatic Differentiation)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinesofteningplasticity.html">Rankine softening plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinedamageplasticity.html">Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientdamageplasticity.html">Gradient-enhanced Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientsofteningplasticity.html">Gradient-enhanced Rankine softening plasticity model</a></li>
 <li class="toctree-l3 current"><a class="current reference internal" href="#">Hughes-Winget wrapper</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="#usage">Usage</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#theory">Theory</a></li>
@@ -80,8 +85,10 @@
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedhugheswinget.html">Gradient-enhanced Hughes-Winget wrapper</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gradientenhancedcorotational.html">Gradient-enhanced corotational wrapper</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedcompressibleneohookedamage.html">Gradient-enhanced compressible Neo-Hooke damage</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedfinitestraindruckerprager.html">Gradient-enhanced finite-strain Drucker-Prager</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bondsliplaws.html">Bond-Slip Laws</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="elements.html">Finite elements</a></li>
@@ -183,6 +190,32 @@ rotated forward,</p>
 Kirchhoff stress expected by the consumers,</p>
 <div class="math notranslate nohighlight">
 \[\boldsymbol{\tau} = J\,\boldsymbol{\sigma}^{(n+1)}, \qquad J = \det\boldsymbol{F}^{(n+1)}.\]</div>
+<p>The elastic energy density and the dissipation are converted as well. The finite-strain interface
+reports them per unit reference volume, and its hosts store and reload them so; the wrapped material
+works per unit current volume. The updated values of the wrapped material are multiplied by <span class="math notranslate nohighlight">\(J\)</span>.
+On the way in, the two differ, because they are different kinds of quantity:</p>
+<ul>
+<li><p>The <strong>elastic energy</strong> is a function of the state. The wrapped materials update it as
+<span class="math notranslate nohighlight">\(\psi^{(n+1)} = \psi_\mathrm{in} + \psi(\boldsymbol{\sigma}^{(n+1)}) - \psi(\boldsymbol{\sigma}^{(n)})\)</span>,
+so the stored value <span class="math notranslate nohighlight">\(\Psi^{(n)}\)</span> is handed in as the density of the state the increment starts
+from, <span class="math notranslate nohighlight">\(\Psi^{(n)} / J_n\)</span> with <span class="math notranslate nohighlight">\(J_n = \det\boldsymbol{F}^{(n)}\)</span>. The stored result is
+<span class="math notranslate nohighlight">\(\Psi^{(n+1)} = J\,\psi(\boldsymbol{\sigma}^{(n+1)})\)</span>, the energy of the current state per unit
+reference volume.</p></li>
+<li><p>The <strong>dissipation</strong> is accumulated along the path. Per unit reference volume its rate is <span class="math notranslate nohighlight">\(J\)</span>
+times the rate per unit current volume, so with the increment <span class="math notranslate nohighlight">\(\Delta d\)</span> of the wrapped
+material</p>
+<div class="math notranslate nohighlight">
+\[D^{(n+1)} = D^{(n)} + J\,\Delta d .\]</div>
+<p>The stored value is therefore handed in as <span class="math notranslate nohighlight">\(D^{(n)} / J\)</span>, divided by the same <span class="math notranslate nohighlight">\(J\)</span> it is
+multiplied with on the way out: the round trip leaves the history unchanged and pushes forward only the
+increment. Dividing by <span class="math notranslate nohighlight">\(J_n\)</span> instead would rescale the whole history by <span class="math notranslate nohighlight">\(J / J_n\)</span> in every
+increment, and a compaction would decrease the dissipation.</p>
+</li>
+</ul>
+<p>Without any conversion on the way in, a wrapped material that adds its increment to the value it is
+given (<code class="docutils literal notranslate"><span class="pre">VonMises</span></code>, <code class="docutils literal notranslate"><span class="pre">LinearElastic</span></code>, the Rankine models) would see its history multiplied by
+<span class="math notranslate nohighlight">\(J\)</span> in every increment, compounding. In an inverted configuration (<span class="math notranslate nohighlight">\(J \le 0\)</span>) the energies
+are as meaningless as the stress; the values are then passed through unconverted.</p>
 <p>Superimposed rigid rotation is reproduced <em>exactly</em>, in a single increment and for any rotation
 angle below <span class="math notranslate nohighlight">\(180^\circ\)</span>: for <span class="math notranslate nohighlight">\(\boldsymbol{F}^{(n+1)}=\boldsymbol{Q}\boldsymbol{F}^{(n)}\)</span>
 the increment <span class="math notranslate nohighlight">\(\Delta\boldsymbol{l}\)</span> is exactly skew, hence
@@ -302,6 +335,7 @@ The wrapped material is driven by the objective strain increment of the Hughes-W
 \]</div>
  which is orthogonal to machine precision. The stress carried over from the previous increment is rotated forward,  <span class="math notranslate nohighlight">\( \boldsymbol{\sigma}_{\text{rot}} = \Delta\boldsymbol{R}\,\boldsymbol{\sigma}^{(n)}
 \Delta\boldsymbol{R}^{T} \)</span>, the wrapped material is evaluated, and the resulting Cauchy stress is pushed to the Kirchhoff stress <span class="math notranslate nohighlight">\( \boldsymbol{\tau} = J\,\boldsymbol{\sigma}^{(n+1)} \)</span> expected by the finite-strain consumers.</p>
+<p>The elastic energy density and the dissipation of this interface are per unit <strong>reference</strong> volume, those of the wrapped material per unit current volume. They are converted on the way in and out, the elastic energy as a function of the state and the dissipation as a quantity accumulated along the path; see toDensityPerVolumeAtStartOfIncrement() and toDensityPerVolumeAtEndOfIncrement().</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p><strong>Only the stress is rotated.</strong> Tensor-valued internal variables of the wrapped material (kinematic hardening back stresses, plastic strain tensors, anisotropic damage tensors) are passed through untouched and are therefore <em>not</em> objective under large incremental rotations. Models whose internal state is scalar or isotropic-invariant are unaffected.</p>
@@ -547,7 +581,7 @@ The wrapped material is driven by the objective strain increment of the Hughes-W
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="advonmises.html" class="btn btn-neutral float-left" title="Von Mises model (Automatic Differentiation)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="rankinegradientsofteningplasticity.html" class="btn btn-neutral float-left" title="Gradient-enhanced Rankine softening plasticity model" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="gradientenhancedhugheswinget.html" class="btn btn-neutral float-right" title="Gradient-enhanced Hughes-Winget wrapper" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 

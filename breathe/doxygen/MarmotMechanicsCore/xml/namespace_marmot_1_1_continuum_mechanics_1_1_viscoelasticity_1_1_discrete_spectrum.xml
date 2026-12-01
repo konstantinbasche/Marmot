@@ -90,7 +90,7 @@
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
-      <memberdef kind="function" id="_marmot_viscoelasticity_8h_1a92ca5c272f82c3911db3843ee2c5f104" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="_marmot_viscoelasticity_8h_1a093317a95fbb910ec0e15562cb8d9e44" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
           <param>
             <type>int</type>
@@ -100,11 +100,11 @@
         </templateparamlist>
         <type>double</type>
         <definition>double Marmot::ContinuumMechanics::Viscoelasticity::DiscreteSpectrum::evaluatePostWidderFormula</definition>
-        <argsstring>(std::function&lt; autodiff::Real&lt; k, double &gt;(autodiff::Real&lt; k, double &gt;) &gt; function, double tau, PostWidderCoefficientSign coefficientSign)</argsstring>
+        <argsstring>(std::function&lt; Marmot::Math::Differentiation::Automatic::Taylor&lt; k &gt;(Marmot::Math::Differentiation::Automatic::Taylor&lt; k &gt;) &gt; function, double tau, PostWidderCoefficientSign coefficientSign)</argsstring>
         <name>evaluatePostWidderFormula</name>
         <qualifiedname>Marmot::ContinuumMechanics::Viscoelasticity::DiscreteSpectrum::evaluatePostWidderFormula</qualifiedname>
         <param>
-          <type>std::function&lt; autodiff::Real&lt; k, double &gt;(autodiff::Real&lt; k, double &gt;) &gt;</type>
+          <type>std::function&lt; Marmot::Math::Differentiation::Automatic::Taylor&lt; k &gt;(Marmot::Math::Differentiation::Automatic::Taylor&lt; k &gt;) &gt;</type>
           <declname>function</declname>
         </param>
         <param>
@@ -116,10 +116,10 @@
           <declname>coefficientSign</declname>
         </param>
         <briefdescription>
-<para>Evaluate the Post-Widder formula of order <formula id="12">$k$</formula>. </para>
+<para>Evaluate the Post-Widder formula of order <formula id="351">$k$</formula>. </para>
         </briefdescription>
         <detaileddescription>
-<para>Computes <formula id="13">$\pm \frac{(-k\tau)^k}{(k-1)!} \, f^{(k)}(k\tau)$</formula>, with the derivative of order <formula id="12">$k$</formula> obtained by automatic differentiation.</para>
+<para>Computes <formula id="373">$\pm \frac{(-k\tau)^k}{(k-1)!} \, f^{(k)}(k\tau)$</formula>, with the derivative of order <formula id="351">$k$</formula> obtained by automatic differentiation.</para>
 <para><parameterlist kind="templateparam"><parameteritem>
 <parameternamelist>
 <parametername>k</parametername>
@@ -154,13 +154,13 @@
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>the value of the approximated spectrum at <formula id="14">$\tau$</formula> </para>
+<simplesect kind="return"><para>the value of the approximated spectrum at <formula id="353">$\tau$</formula> </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" line="135" column="12" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" bodystart="135" bodyend="145"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" line="135" column="12" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" bodystart="135" bodyend="144"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_viscoelasticity_8h_1a288ca90884213792bf5b9ee8d8638144" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>Properties</type>
@@ -184,7 +184,7 @@
 <para>Generate logarithmically spaced relaxation or retardation times. </para>
         </briefdescription>
         <detaileddescription>
-<para>The times are <formula id="15">$\tau_i = \mathrm{min} \cdot \mathrm{spacing}^i$</formula> for <formula id="16">$i = 0, \dots, n-1$</formula>.</para>
+<para>The times are <formula id="357">$\tau_i = \mathrm{min} \cdot \mathrm{spacing}^i$</formula> for <formula id="358">$i = 0, \dots, n-1$</formula>.</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername direction="in">n</parametername>
@@ -216,7 +216,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" line="157" column="16" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" declline="157" declcolumn="16"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" line="156" column="16" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" declline="156" declcolumn="16"/>
       </memberdef>
       <memberdef kind="function" id="_marmot_viscoelasticity_8h_1a879d3133826c713bc22bec565f21ae72" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -244,7 +244,7 @@
 <para>Compute the integration factors of the exponential algorithm for a Maxwell or Kelvin unit. </para>
         </briefdescription>
         <detaileddescription>
-<para>With <formula id="17">$x = \Delta t / \tau$</formula> the factors are <formula id="18">$\beta = e^{-x}$</formula> and <formula id="19">$\lambda = (1 - \beta) / x$</formula>. For very small and very large <formula id="20">$x$</formula> the limiting expressions are used (Jirasek and Bazant).</para>
+<para>With <formula id="374">$x = \Delta t / \tau$</formula> the factors are <formula id="375">$\beta = e^{-x}$</formula> and <formula id="376">$\lambda = (1 - \beta) / x$</formula>. For very small and very large <formula id="377">$x$</formula> the limiting expressions are used (Jirasek and Bazant).</para>
 <para><parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername direction="in">dT</parametername>
@@ -266,7 +266,7 @@
 <parametername direction="out">lambda</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>factor <formula id="21">$\lambda$</formula> </para>
+<para>factor <formula id="378">$\lambda$</formula> </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -274,7 +274,7 @@
 <parametername direction="out">beta</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>factor <formula id="22">$\beta$</formula> </para>
+<para>factor <formula id="379">$\beta$</formula> </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -282,7 +282,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" line="171" column="10" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" declline="171" declcolumn="10"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" line="170" column="10" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotMechanicsCore/include/Marmot/MarmotViscoelasticity.h" declline="170" declcolumn="10"/>
       </memberdef>
     </sectiondef>
     <briefdescription>

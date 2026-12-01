@@ -5,10 +5,12 @@
     <innerclass refid="class_marmot_1_1_discretizations_1_1_elements_1_1_boundary_element" prot="public">Marmot::Discretizations::Elements::BoundaryElement</innerclass>
     <innerclass refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element" prot="public">Marmot::Discretizations::Elements::Element</innerclass>
     <innerclass refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element_spatial_wrapper" prot="public">Marmot::Discretizations::Elements::ElementSpatialWrapper</innerclass>
+    <innerclass refid="class_marmot_1_1_discretizations_1_1_elements_1_1_energy_gradient_provider" prot="public">Marmot::Discretizations::Elements::EnergyGradientProvider</innerclass>
     <innerclass refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_element" prot="public">Marmot::Discretizations::Elements::GeometryElement</innerclass>
     <innerclass refid="class_marmot_1_1_discretizations_1_1_elements_1_1_geometry_interface_element" prot="public">Marmot::Discretizations::Elements::GeometryInterfaceElement</innerclass>
     <innernamespace refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_bulk_viscosity">Marmot::Discretizations::Elements::BulkViscosity</innernamespace>
     <innernamespace refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_consistent_mass">Marmot::Discretizations::Elements::ConsistentMass</innernamespace>
+    <innernamespace refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_critical_time_step">Marmot::Discretizations::Elements::CriticalTimeStep</innernamespace>
     <innernamespace refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_e_a_s">Marmot::Discretizations::Elements::EAS</innernamespace>
     <innernamespace refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_mass_lumping">Marmot::Discretizations::Elements::MassLumping</innernamespace>
     <innernamespace refid="namespace_marmot_1_1_discretizations_1_1_elements_1_1_quadrature">Marmot::Discretizations::Elements::Quadrature</innernamespace>
@@ -33,6 +35,14 @@
           <name>Bar3</name>
           <briefdescription>
 <para>1-D 3-node bar </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78dac07a88b2ffcd56dc4e061e8fca43bb38" prot="public">
+          <name>Tri3</name>
+          <briefdescription>
+<para>2-D 3-node triangle </para>
           </briefdescription>
           <detaileddescription>
           </detaileddescription>
@@ -124,314 +134,64 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="39" column="3" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="39" bodyend="52"/>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="40" column="3" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="40" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="enum" id="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>ReferenceDomain</name>
+        <qualifiedname>Marmot::Discretizations::Elements::ReferenceDomain</qualifiedname>
+        <enumvalue id="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037a4803e6b9e63dabf04de980788d6a13c4" prot="public">
+          <name>Line</name>
+          <briefdescription>
+<para>[-1, 1] </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037a5e5500cb2b82eb72d550de644bd1b64b" prot="public">
+          <name>Triangle</name>
+          <briefdescription>
+<para>unit triangle, vertices (0, 0), (1, 0), (0, 1) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037ab1aa854f21a681be6412a6df6340ab00" prot="public">
+          <name>Quadrilateral</name>
+          <briefdescription>
+<para>[-1, 1]^2 </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037ae029cf63d8d01a489974f9289b50dc80" prot="public">
+          <name>Tetrahedron</name>
+          <briefdescription>
+<para>unit tetrahedron, vertices (0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037a9f9ee7eff41b83c79fb8cce4168c5af6" prot="public">
+          <name>Hexahedron</name>
+          <briefdescription>
+<para>[-1, 1]^3 </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Reference domains on which shape functions and quadrature rules are defined. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The corners of a domain have a fixed order, the node order of its linear element (Bar2, Tri3, Quad4, Tetra4, Hexa8). The higher-order shapes list their corners first, in the same order, followed by their other nodes; the manifold-based mass lumping and the Newton-Cotes rules rely on this. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="105" column="3" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="105" bodyend="111"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
-      <memberdef kind="function" id="_marmot_finite_element_8h_1a4c2217bb190e17d97dcd97e5318ab45b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">ElementShapes</ref></type>
-        <definition>ElementShapes Marmot::Discretizations::Elements::getElementShapeByMetric</definition>
-        <argsstring>(int nDim, int nNodes)</argsstring>
-        <name>getElementShapeByMetric</name>
-        <qualifiedname>Marmot::Discretizations::Elements::getElementShapeByMetric</qualifiedname>
-        <param>
-          <type>int</type>
-          <declname>nDim</declname>
-        </param>
-        <param>
-          <type>int</type>
-          <declname>nNodes</declname>
-        </param>
-        <briefdescription>
-<para>Determine the element shape from spatial dimension and node count. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">nDim</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of spatial dimensions. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">nNodes</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of element nodes. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Matching <ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">Marmot::Discretizations::Elements::ElementShapes</ref> enumerator. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="60" column="17" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" declline="60" declcolumn="17"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_finite_element_8h_1acb650496b98651c0a532e189c54f1acb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::MatrixXd</type>
-        <definition>Eigen::MatrixXd Marmot::Discretizations::Elements::NB</definition>
-        <argsstring>(const Eigen::VectorXd &amp;N, const int nDoFPerNode)</argsstring>
-        <name>NB</name>
-        <qualifiedname>Marmot::Discretizations::Elements::NB</qualifiedname>
-        <param>
-          <type>const Eigen::VectorXd &amp;</type>
-          <declname>N</declname>
-        </param>
-        <param>
-          <type>const int</type>
-          <declname>nDoFPerNode</declname>
-        </param>
-        <briefdescription>
-<para>Compute the expanded interpolation operator N_B (dynamic version). </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">N</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Shape function row vector. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">nDoFPerNode</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of degrees of freedom per node. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Expanded matrix of size <computeroutput>nDoFPerNode</computeroutput> × (nNodes * nDoFPerNode). </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="68" column="19" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" declline="68" declcolumn="19"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_finite_element_8h_1aadc18ce31dc8208f8a8c009a5efb4680" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <templateparamlist>
-          <param>
-            <type>int</type>
-            <declname>nDim</declname>
-            <defname>nDim</defname>
-          </param>
-          <param>
-            <type>int</type>
-            <declname>nNodes</declname>
-            <defname>nNodes</defname>
-          </param>
-        </templateparamlist>
-        <type>Eigen::Matrix&lt; double, nDim, nDim *nNodes &gt;</type>
-        <definition>Eigen::Matrix&lt; double, nDim, nDim *nNodes &gt; Marmot::Discretizations::Elements::NB</definition>
-        <argsstring>(const Eigen::Matrix&lt; double, 1, nNodes &gt; &amp;N)</argsstring>
-        <name>NB</name>
-        <qualifiedname>Marmot::Discretizations::Elements::NB</qualifiedname>
-        <param>
-          <type>const Eigen::Matrix&lt; double, 1, nNodes &gt; &amp;</type>
-          <declname>N</declname>
-        </param>
-        <briefdescription>
-<para>Compute the expanded interpolation operator N_B (compile-time size version). </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="templateparam"><parameteritem>
-<parameternamelist>
-<parametername>nDim</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of spatial dimensions. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername>nNodes</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of element nodes. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">N</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Shape function row vector. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Expanded matrix of size <computeroutput>nDim</computeroutput> × (nDim * nNodes). </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="79" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="79" bodyend="89"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_finite_element_8h_1af2edfffc9fb728f9cb28cdec52490e6a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::MatrixXd</type>
-        <definition>Eigen::MatrixXd Marmot::Discretizations::Elements::Jacobian</definition>
-        <argsstring>(const Eigen::MatrixXd &amp;dN_dXi, const Eigen::VectorXd &amp;coordinates)</argsstring>
-        <name>Jacobian</name>
-        <qualifiedname>Marmot::Discretizations::Elements::Jacobian</qualifiedname>
-        <param>
-          <type>const Eigen::MatrixXd &amp;</type>
-          <declname>dN_dXi</declname>
-        </param>
-        <param>
-          <type>const Eigen::VectorXd &amp;</type>
-          <declname>coordinates</declname>
-        </param>
-        <briefdescription>
-<para>Compute the element Jacobian matrix (dynamic version). </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">dN_dXi</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Matrix of shape function natural derivatives. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">coordinates</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Flat vector of nodal coordinates. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Jacobian matrix. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="97" column="19" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" declline="97" declcolumn="19"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_finite_element_8h_1a963071c3bb1582ad43dcd54c2152d66c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <templateparamlist>
-          <param>
-            <type>int</type>
-            <declname>nDim</declname>
-            <defname>nDim</defname>
-          </param>
-          <param>
-            <type>int</type>
-            <declname>nNodes</declname>
-            <defname>nNodes</defname>
-          </param>
-        </templateparamlist>
-        <type>Eigen::Matrix&lt; double, nDim, nDim &gt;</type>
-        <definition>Eigen::Matrix&lt; double, nDim, nDim &gt; Marmot::Discretizations::Elements::Jacobian</definition>
-        <argsstring>(const Eigen::Matrix&lt; double, nDim, nNodes &gt; &amp;dNdXi, const Eigen::Matrix&lt; double, nDim *nNodes, 1 &gt; &amp;coordinates)</argsstring>
-        <name>Jacobian</name>
-        <qualifiedname>Marmot::Discretizations::Elements::Jacobian</qualifiedname>
-        <param>
-          <type>const Eigen::Matrix&lt; double, nDim, nNodes &gt; &amp;</type>
-          <declname>dNdXi</declname>
-        </param>
-        <param>
-          <type>const Eigen::Matrix&lt; double, nDim *nNodes, 1 &gt; &amp;</type>
-          <declname>coordinates</declname>
-        </param>
-        <briefdescription>
-<para>Compute the element Jacobian matrix (compile-time size version). </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="templateparam"><parameteritem>
-<parameternamelist>
-<parametername>nDim</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of spatial dimensions. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername>nNodes</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of element nodes. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">dNdXi</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Matrix of shape function natural derivatives. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">coordinates</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Flat nodal-coordinate vector. </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Square Jacobian matrix of size <computeroutput>nDim</computeroutput> × nDim. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="109" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="109" bodyend="120"/>
-      </memberdef>
-      <memberdef kind="function" id="_marmot_finite_element_8h_1aa3cdab971a5ca6cf606eb53ecbce0e47" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>Eigen::VectorXi</type>
-        <definition>Eigen::VectorXi Marmot::Discretizations::Elements::expandNodeIndicesToCoordinateIndices</definition>
-        <argsstring>(const Eigen::VectorXi &amp;nodeIndices, int nDim)</argsstring>
-        <name>expandNodeIndicesToCoordinateIndices</name>
-        <qualifiedname>Marmot::Discretizations::Elements::expandNodeIndicesToCoordinateIndices</qualifiedname>
-        <param>
-          <type>const Eigen::VectorXi &amp;</type>
-          <declname>nodeIndices</declname>
-        </param>
-        <param>
-          <type>int</type>
-          <declname>nDim</declname>
-        </param>
-        <briefdescription>
-<para>Expand scalar node indices to coordinate (DOF) indices. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername direction="in">nodeIndices</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Vector of node indices. </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername direction="in">nDim</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Number of spatial dimensions (DOFs per node). </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>Vector of coordinate indices. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="128" column="19" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" declline="128" declcolumn="19"/>
-      </memberdef>
       <memberdef kind="function" id="_marmot_dof_layout_tools_8h_1a98c08d5215757d34e1f1512070231093" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>const std::vector&lt; std::vector&lt; std::string &gt; &gt;</type>
         <definition>const std::vector&lt; std::vector&lt; std::string &gt; &gt; Marmot::Discretizations::Elements::makeNodeFieldLayout</definition>
@@ -507,11 +267,510 @@
         </inbodydescription>
         <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotDofLayoutTools.h" line="56" column="15" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotDofLayoutTools.h" declline="56" declcolumn="15"/>
       </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1ada5e3207066d4cafb1c0deeeb7eadaa7" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">ElementShapes</ref></type>
+        <definition>ElementShapes Marmot::Discretizations::Elements::getElementShapeByMetric</definition>
+        <argsstring>(int nDim, int nNodes)</argsstring>
+        <name>getElementShapeByMetric</name>
+        <qualifiedname>Marmot::Discretizations::Elements::getElementShapeByMetric</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>nDim</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>nNodes</declname>
+        </param>
+        <briefdescription>
+<para>Determine the element shape from spatial dimension and node count. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">nDim</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of spatial dimensions. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">nNodes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of element nodes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Matching <ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">Marmot::Discretizations::Elements::ElementShapes</ref> enumerator. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>std::invalid_argument</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>For an unknown combination; in a constant expression that is a compile error. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="63" column="27" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="63" bodyend="96"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1af4723cb90e4a3659f8a8fe0e3e8c546a" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" kindref="member">ReferenceDomain</ref></type>
+        <definition>ReferenceDomain Marmot::Discretizations::Elements::getReferenceDomain</definition>
+        <argsstring>(ElementShapes shape)</argsstring>
+        <name>getReferenceDomain</name>
+        <qualifiedname>Marmot::Discretizations::Elements::getReferenceDomain</qualifiedname>
+        <param>
+          <type><ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">ElementShapes</ref></type>
+          <declname>shape</declname>
+        </param>
+        <briefdescription>
+<para>The reference domain of an element shape. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">shape</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element" kindref="compound">Element</ref> shape. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Line for bars, Triangle, Quadrilateral, Tetrahedron or Hexahedron. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="118" column="29" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="118" bodyend="136"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1afc5444ef06b176eeeaef534ac63947a6" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int Marmot::Discretizations::Elements::getNumberOfCornerNodes</definition>
+        <argsstring>(ReferenceDomain domain)</argsstring>
+        <name>getNumberOfCornerNodes</name>
+        <qualifiedname>Marmot::Discretizations::Elements::getNumberOfCornerNodes</qualifiedname>
+        <param>
+          <type><ref refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" kindref="member">ReferenceDomain</ref></type>
+          <declname>domain</declname>
+        </param>
+        <briefdescription>
+<para>The number of corner nodes of a reference domain, i.e. the nodes of its linear element. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">domain</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Reference domain. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>2 for Line, 3 for Triangle, 4 for Quadrilateral and Tetrahedron, 8 for Hexahedron. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="143" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="143" bodyend="153"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1a9f90e571c4a9aa9ae7998cd96cfe33ec" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int Marmot::Discretizations::Elements::getInterpolationOrder</definition>
+        <argsstring>(ElementShapes shape)</argsstring>
+        <name>getInterpolationOrder</name>
+        <qualifiedname>Marmot::Discretizations::Elements::getInterpolationOrder</qualifiedname>
+        <param>
+          <type><ref refid="_marmot_finite_element_8h_1afc3a3457c25a0bbd01d1a5d2d07fb78d" kindref="member">ElementShapes</ref></type>
+          <declname>shape</declname>
+        </param>
+        <briefdescription>
+<para>The polynomial order p of the shape functions of an element shape. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">shape</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="class_marmot_1_1_discretizations_1_1_elements_1_1_element" kindref="compound">Element</ref> shape. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>1 for Bar2, Tri3, Quad4, Tetra4 and Hexa8; 2 for Bar3, Quad8, Quad9, Tetra10, Hexa20 and Hexa27; 3 for Quad16 and Hexa64. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="161" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="161" bodyend="179"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1a0cbecf044f3edd4f51ac0d1356b44c92" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool Marmot::Discretizations::Elements::isSimplex</definition>
+        <argsstring>(ReferenceDomain domain)</argsstring>
+        <name>isSimplex</name>
+        <qualifiedname>Marmot::Discretizations::Elements::isSimplex</qualifiedname>
+        <param>
+          <type><ref refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" kindref="member">ReferenceDomain</ref></type>
+          <declname>domain</declname>
+        </param>
+        <briefdescription>
+<para>Whether a reference domain is a simplex, the unit triangle or the unit tetrahedron. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">domain</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Reference domain. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true for Triangle and Tetrahedron; false for Line and for the cubes Quadrilateral and Hexahedron. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="186" column="18" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="186" bodyend="189"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1a84f7a732379ec65262c588d5011c3d81" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double Marmot::Discretizations::Elements::getReferenceMeasure</definition>
+        <argsstring>(ReferenceDomain domain)</argsstring>
+        <name>getReferenceMeasure</name>
+        <qualifiedname>Marmot::Discretizations::Elements::getReferenceMeasure</qualifiedname>
+        <param>
+          <type><ref refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" kindref="member">ReferenceDomain</ref></type>
+          <declname>domain</declname>
+        </param>
+        <briefdescription>
+<para>The length, area or volume of a reference domain. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">domain</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Reference domain. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>2 for Line, 4 for Quadrilateral and 8 for Hexahedron (the cube [-1, 1]^nDim); 1/2 for Triangle and 1/6 for Tetrahedron (the unit simplex, 1 / nDim!). An element&apos;s measure is this times det J, where J is constant. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="197" column="20" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="197" bodyend="207"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1a5d182befaee43f18a1b9b509be18ccb6" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>double</type>
+        <definition>double Marmot::Discretizations::Elements::getReferenceCentroidCoordinate</definition>
+        <argsstring>(ReferenceDomain domain)</argsstring>
+        <name>getReferenceCentroidCoordinate</name>
+        <qualifiedname>Marmot::Discretizations::Elements::getReferenceCentroidCoordinate</qualifiedname>
+        <param>
+          <type><ref refid="_marmot_finite_element_8h_1a86a49e202b86c13d6f37c65f1d870037" kindref="member">ReferenceDomain</ref></type>
+          <declname>domain</declname>
+        </param>
+        <briefdescription>
+<para>Each natural coordinate of the centroid of a reference domain; all of them are equal. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">domain</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Reference domain. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 for the cubes and the line, whose centroid is the origin; 1 / ( nDim + 1 ) for the unit simplex, i.e. 1/3 for Triangle and 1/4 for Tetrahedron, where all shape functions of the linear element are equal. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="215" column="20" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="215" bodyend="225"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1acb650496b98651c0a532e189c54f1acb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Eigen::MatrixXd</type>
+        <definition>Eigen::MatrixXd Marmot::Discretizations::Elements::NB</definition>
+        <argsstring>(const Eigen::VectorXd &amp;N, const int nDoFPerNode)</argsstring>
+        <name>NB</name>
+        <qualifiedname>Marmot::Discretizations::Elements::NB</qualifiedname>
+        <param>
+          <type>const Eigen::VectorXd &amp;</type>
+          <declname>N</declname>
+        </param>
+        <param>
+          <type>const int</type>
+          <declname>nDoFPerNode</declname>
+        </param>
+        <briefdescription>
+<para>Compute the expanded interpolation operator N_B (dynamic version). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">N</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Shape function row vector. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">nDoFPerNode</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of degrees of freedom per node. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Expanded matrix of size <computeroutput>nDoFPerNode</computeroutput> × (nNodes * nDoFPerNode). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="233" column="19" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" declline="233" declcolumn="19"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1aadc18ce31dc8208f8a8c009a5efb4680" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>int</type>
+            <declname>nDim</declname>
+            <defname>nDim</defname>
+          </param>
+          <param>
+            <type>int</type>
+            <declname>nNodes</declname>
+            <defname>nNodes</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Matrix&lt; double, nDim, nDim *nNodes &gt;</type>
+        <definition>Eigen::Matrix&lt; double, nDim, nDim *nNodes &gt; Marmot::Discretizations::Elements::NB</definition>
+        <argsstring>(const Eigen::Matrix&lt; double, 1, nNodes &gt; &amp;N)</argsstring>
+        <name>NB</name>
+        <qualifiedname>Marmot::Discretizations::Elements::NB</qualifiedname>
+        <param>
+          <type>const Eigen::Matrix&lt; double, 1, nNodes &gt; &amp;</type>
+          <declname>N</declname>
+        </param>
+        <briefdescription>
+<para>Compute the expanded interpolation operator N_B (compile-time size version). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>nDim</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of spatial dimensions. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>nNodes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of element nodes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">N</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Shape function row vector. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Expanded matrix of size <computeroutput>nDim</computeroutput> × (nDim * nNodes). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="244" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="244" bodyend="254"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1af2edfffc9fb728f9cb28cdec52490e6a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Eigen::MatrixXd</type>
+        <definition>Eigen::MatrixXd Marmot::Discretizations::Elements::Jacobian</definition>
+        <argsstring>(const Eigen::MatrixXd &amp;dN_dXi, const Eigen::VectorXd &amp;coordinates)</argsstring>
+        <name>Jacobian</name>
+        <qualifiedname>Marmot::Discretizations::Elements::Jacobian</qualifiedname>
+        <param>
+          <type>const Eigen::MatrixXd &amp;</type>
+          <declname>dN_dXi</declname>
+        </param>
+        <param>
+          <type>const Eigen::VectorXd &amp;</type>
+          <declname>coordinates</declname>
+        </param>
+        <briefdescription>
+<para>Compute the element Jacobian matrix (dynamic version). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dN_dXi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Matrix of shape function natural derivatives. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">coordinates</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Flat vector of nodal coordinates. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Jacobian matrix. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="262" column="19" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" declline="262" declcolumn="19"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1a963071c3bb1582ad43dcd54c2152d66c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>int</type>
+            <declname>nDim</declname>
+            <defname>nDim</defname>
+          </param>
+          <param>
+            <type>int</type>
+            <declname>nNodes</declname>
+            <defname>nNodes</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Matrix&lt; double, nDim, nDim &gt;</type>
+        <definition>Eigen::Matrix&lt; double, nDim, nDim &gt; Marmot::Discretizations::Elements::Jacobian</definition>
+        <argsstring>(const Eigen::Matrix&lt; double, nDim, nNodes &gt; &amp;dNdXi, const Eigen::Matrix&lt; double, nDim *nNodes, 1 &gt; &amp;coordinates)</argsstring>
+        <name>Jacobian</name>
+        <qualifiedname>Marmot::Discretizations::Elements::Jacobian</qualifiedname>
+        <param>
+          <type>const Eigen::Matrix&lt; double, nDim, nNodes &gt; &amp;</type>
+          <declname>dNdXi</declname>
+        </param>
+        <param>
+          <type>const Eigen::Matrix&lt; double, nDim *nNodes, 1 &gt; &amp;</type>
+          <declname>coordinates</declname>
+        </param>
+        <briefdescription>
+<para>Compute the element Jacobian matrix (compile-time size version). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>nDim</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of spatial dimensions. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>nNodes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of element nodes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dNdXi</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Matrix of shape function natural derivatives. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">coordinates</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Flat nodal-coordinate vector. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Square Jacobian matrix of size <computeroutput>nDim</computeroutput> × nDim. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="274" column="17" bodyfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" bodystart="274" bodyend="285"/>
+      </memberdef>
+      <memberdef kind="function" id="_marmot_finite_element_8h_1aa3cdab971a5ca6cf606eb53ecbce0e47" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Eigen::VectorXi</type>
+        <definition>Eigen::VectorXi Marmot::Discretizations::Elements::expandNodeIndicesToCoordinateIndices</definition>
+        <argsstring>(const Eigen::VectorXi &amp;nodeIndices, int nDim)</argsstring>
+        <name>expandNodeIndicesToCoordinateIndices</name>
+        <qualifiedname>Marmot::Discretizations::Elements::expandNodeIndicesToCoordinateIndices</qualifiedname>
+        <param>
+          <type>const Eigen::VectorXi &amp;</type>
+          <declname>nodeIndices</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>nDim</declname>
+        </param>
+        <briefdescription>
+<para>Expand scalar node indices to coordinate (DOF) indices. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">nodeIndices</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Vector of node indices. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">nDim</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of spatial dimensions (DOFs per node). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Vector of coordinate indices. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" line="293" column="19" declfile="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElement.h" declline="293" declcolumn="19"/>
+      </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotConsistentMass.h" line="58" column="1"/>
+    <location file="/home/runner/work/Marmot/Marmot/modules/core/MarmotFiniteElementCore/include/Marmot/MarmotFiniteElementSpatialWrapper.h" line="32" column="1"/>
   </compounddef>
 </doxygen>

@@ -53,6 +53,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../python_bindings.html">Python Bindings</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../features.html">Features</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="voigtnotation.html">Voigt Notation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="automaticdifferentiation.html">Automatic Differentiation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="solvers.html">Solvers</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="materials.html">Material models</a><ul class="current">
 <li class="toctree-l3 current"><a class="current reference internal" href="#">AT2 Phase Field Fracture</a><ul>
@@ -61,7 +62,7 @@
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="b4.html">B4 model</a></li>
-<li class="toctree-l3"><a class="reference internal" href="compressibleneohooke.html">Compressible Neo Hooke model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="compressiblehyperelasticity.html">Compressible hyperelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="adcompressibleneohooke.html">Compressible Neo Hooke model (Automatic Differentiation)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="compressiblefinitestrainlinearviscoelasticity.html">Compressible Finite-Strain Linear Viscoelasticity</a></li>
 <li class="toctree-l3"><a class="reference internal" href="finitestrainisotropicbiotviscoelasticity.html">Finite-Strain Isotropic Biot Viscoelasticity</a></li>
@@ -77,10 +78,16 @@
 <li class="toctree-l3"><a class="reference internal" href="gm7.html">Gradient-enhanced microplane model M7 (GM7)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vonmises.html">Von Mises model</a></li>
 <li class="toctree-l3"><a class="reference internal" href="advonmises.html">Von Mises model (Automatic Differentiation)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinesofteningplasticity.html">Rankine softening plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinedamageplasticity.html">Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientdamageplasticity.html">Gradient-enhanced Rankine damage-plasticity model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rankinegradientsofteningplasticity.html">Gradient-enhanced Rankine softening plasticity model</a></li>
 <li class="toctree-l3"><a class="reference internal" href="hugheswinget.html">Hughes-Winget wrapper</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedhugheswinget.html">Gradient-enhanced Hughes-Winget wrapper</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gradientenhancedcorotational.html">Gradient-enhanced corotational wrapper</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedcompressibleneohookedamage.html">Gradient-enhanced compressible Neo-Hooke damage</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedfinitestraindruckerprager.html">Gradient-enhanced finite-strain Drucker-Prager</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bondsliplaws.html">Bond-Slip Laws</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="elements.html">Finite elements</a></li>
@@ -310,8 +317,8 @@ This method must be implemented in derived classes to return the nonlocal viscos
 <dd><p>Get the micro-inertia <span class="math notranslate nohighlight">\(m_k\)</span> of each nonlocal variable. </p>
 <p>
 It multiplies the second time derivative of the nonlocal variable, turning its balance from the parabolic (viscous) equation <span class="math notranslate nohighlight">\( \eta\,\dot{\bar\varepsilon} + \bar\varepsilon - c\,\nabla^2\bar\varepsilon = \tilde\varepsilon \)</span> into the damped hyperbolic one  <span class="math notranslate nohighlight">\( m_k\,\ddot{\bar\varepsilon} + \eta\,\dot{\bar\varepsilon} + \bar\varepsilon -
-c\,\nabla^2\bar\varepsilon = \tilde\varepsilon \)</span>, whose stable increment falls off with <span class="math notranslate nohighlight">\(h\)</span> rather than with <span class="math notranslate nohighlight">\(h^2\)</span>. The nonlocal viscosity keeps its meaning exactly: what was the coefficient of the highest time derivative becomes the damping.</p>
-<p>It sits here, next to <a class="reference internal" href="#classMarmot_1_1Materials_1_1AT2PhaseField_1a324f9939436f37d385feea8553457ce5"><span class="std std-ref">getNonlocalViscosity()</span></a>, because the two are <strong>one parameter and not two</strong>: the zeroth-order reaction mode does not ring only while <span class="math notranslate nohighlight">\(m_k \le \eta^2/4\)</span>, and the largest admissible value is the best one because the stable increment grows with <span class="math notranslate nohighlight">\(\sqrt{m_k}\)</span>. Nothing could check that while the two lived at different levels of the stack, and the deck author computed <span class="math notranslate nohighlight">\(\eta^2/4\)</span> by hand; see validatedNonlocalMicroInertia(), which derived classes should return through.</p>
+c\,\nabla^2\bar\varepsilon = \tilde\varepsilon \)</span>, whose critical time step falls off with <span class="math notranslate nohighlight">\(h\)</span> rather than with <span class="math notranslate nohighlight">\(h^2\)</span>. The nonlocal viscosity keeps its meaning exactly: what was the coefficient of the highest time derivative becomes the damping.</p>
+<p>It sits here, next to <a class="reference internal" href="#classMarmot_1_1Materials_1_1AT2PhaseField_1a324f9939436f37d385feea8553457ce5"><span class="std std-ref">getNonlocalViscosity()</span></a>, because the two are <strong>one parameter and not two</strong>: the zeroth-order reaction mode does not ring only while <span class="math notranslate nohighlight">\(m_k \le \eta^2/4\)</span>, and the largest admissible value is the best one because the critical time step grows with <span class="math notranslate nohighlight">\(\sqrt{m_k}\)</span>. Nothing could check that while the two lived at different levels of the stack, and the deck author computed <span class="math notranslate nohighlight">\(\eta^2/4\)</span> by hand; see validatedNonlocalMicroInertia(), which derived classes should return through.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The default is zero for every nonlocal variable, which is the quasi-static model and the behaviour of every material that predates this interface: the field is then first order in time and is integrated by its viscosity alone. A derived class opts in by overriding this, and a run opts in by giving the material the property the override reads – so this is deliberately not pure virtual, unlike <a class="reference internal" href="#classMarmot_1_1Materials_1_1AT2PhaseField_1a324f9939436f37d385feea8553457ce5"><span class="std std-ref">getNonlocalViscosity()</span></a>, which a gradient-enhanced material must answer for any explicit path to exist at all. </p>

@@ -22,7 +22,7 @@
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Displacement Finite Element" href="displacementfiniteelement.html" />
-    <link rel="prev" title="Gradient-enhanced finite-strain Drucker-Prager" href="gradientenhancedfinitestraindruckerprager.html" /> 
+    <link rel="prev" title="Bond-Slip Laws" href="bondsliplaws.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -51,6 +51,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../python_bindings.html">Python Bindings</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../features.html">Features</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="voigtnotation.html">Voigt Notation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="automaticdifferentiation.html">Automatic Differentiation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="solvers.html">Solvers</a></li>
 <li class="toctree-l2"><a class="reference internal" href="materials.html">Material models</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">Finite elements</a><ul>
@@ -59,7 +60,11 @@
 <li class="toctree-l3"><a class="reference internal" href="generalgradientenhanceddisplacementfiniteelement.html">General Gradient-Enhanced Displacement Finite Element</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gradientenhancedfinitestraindisplacementelement.html">Gradient-Enhanced Finite-Strain Displacement Element</a></li>
 <li class="toctree-l3"><a class="reference internal" href="interfacefiniteelement.html">Interface Finite Element</a></li>
+<li class="toctree-l3"><a class="reference internal" href="beamelement.html">Beam Element</a></li>
+<li class="toctree-l3"><a class="reference internal" href="trusselement.html">Truss Element</a></li>
+<li class="toctree-l3"><a class="reference internal" href="embeddedbondelement.html">Embedded Bond Element</a></li>
 <li class="toctree-l3"><a class="reference internal" href="explicitdynamicsdevices.html">Explicit dynamics devices</a></li>
+<li class="toctree-l3"><a class="reference internal" href="energygradients.html">Energy gradients</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="meshfree.html">Meshfree methods</a></li>
@@ -97,6 +102,10 @@
   <section id="finite-elements">
 <h1>Finite elements<a class="headerlink" href="#finite-elements" title="Link to this heading"></a></h1>
 <p>This section contains the ready to use available Finite elements.</p>
+<p>Every element gives access to the states of its quadrature points by name, through <code class="docutils literal notranslate"><span class="pre">Element::getStateView(</span> <span class="pre">stateName,</span>
+<span class="pre">quadraturePoint</span> <span class="pre">)</span></code>. The index of the quadrature point is checked there, once for all elements: an index outside
+<code class="docutils literal notranslate"><span class="pre">0</span></code> to <code class="docutils literal notranslate"><span class="pre">getNumberOfQuadraturePoints()</span> <span class="pre">-</span> <span class="pre">1</span></code> throws <code class="docutils literal notranslate"><span class="pre">std::invalid_argument</span></code>. An element provides the view itself
+in the protected <code class="docutils literal notranslate"><span class="pre">getStateViewAtQuadraturePoint</span></code>, which is only called with a valid index.</p>
 <div class="toctree-wrapper compound">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="displacementfiniteelement.html">Displacement Finite Element</a></li>
@@ -104,7 +113,11 @@
 <li class="toctree-l1"><a class="reference internal" href="generalgradientenhanceddisplacementfiniteelement.html">General Gradient-Enhanced Displacement Finite Element</a></li>
 <li class="toctree-l1"><a class="reference internal" href="gradientenhancedfinitestraindisplacementelement.html">Gradient-Enhanced Finite-Strain Displacement Element</a></li>
 <li class="toctree-l1"><a class="reference internal" href="interfacefiniteelement.html">Interface Finite Element</a></li>
+<li class="toctree-l1"><a class="reference internal" href="beamelement.html">Beam Element</a></li>
+<li class="toctree-l1"><a class="reference internal" href="trusselement.html">Truss Element</a></li>
+<li class="toctree-l1"><a class="reference internal" href="embeddedbondelement.html">Embedded Bond Element</a></li>
 <li class="toctree-l1"><a class="reference internal" href="explicitdynamicsdevices.html">Explicit dynamics devices</a></li>
+<li class="toctree-l1"><a class="reference internal" href="energygradients.html">Energy gradients</a></li>
 </ul>
 </div>
 </section>
@@ -113,7 +126,7 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="gradientenhancedfinitestraindruckerprager.html" class="btn btn-neutral float-left" title="Gradient-enhanced finite-strain Drucker-Prager" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="bondsliplaws.html" class="btn btn-neutral float-left" title="Bond-Slip Laws" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="displacementfiniteelement.html" class="btn btn-neutral float-right" title="Displacement Finite Element" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
